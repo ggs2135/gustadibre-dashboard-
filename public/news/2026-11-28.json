@@ -1,0 +1,101 @@
+{
+  "generatedAt": "2026-11-28T15:56:38.126Z",
+  "items": [
+    {
+      "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+      "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives. (Image credit: Shafiullah Kakar)",
+      "category": "supply",
+      "minerals": [],
+      "source": "NPR",
+      "date": "2026-11-28",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
+    },
+    {
+      "headline": "SDHI’s LOVOL, Shantui & Weichai mining capabilities come together at bauma CHINA",
+      "summary": "To Western observers, the scale of offering of some of the major Chinese companies is not always appreciated until you see them all in one place. This was certainly the case for SDHI (Shandong Heavy Industry Group),…",
+      "category": "supply",
+      "minerals": [],
+      "source": "International Mining",
+      "date": "2026-11-28",
+      "link": "https://im-mining.com/2026/11/28/sdhis-lovol-shantui-weichai-mining-capabilities-come-together-at-bauma-china/"
+    },
+    {
+      "headline": "Op-Ed: The global reshuffle – who will control the next era of manganese?",
+      "summary": "Those who watch detective movies will be familiar with the clue board, joined by red string. The idea that seemingly unrelated facts will point to a hidden conspiracy. Turns out the global manganese supply chain is not…",
+      "category": "supply",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-11-27",
+      "link": "https://www.mining.com/op-ed-the-global-reshuffle-who-will-control-the-next-era-of-manganese/"
+    },
+    {
+      "headline": "Barrick gives mine managers more say on targets",
+      "summary": "Barrick Mining (TSX: ABX; NYSE: B) has given mine managers more responsibility in setting and meeting production targets after years of missed forecasts eroded investor... The post Barrick gives mine managers more say…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-11-27",
+      "link": "https://www.northernminer.com/news/barrick-gives-mine-managers-more-say-on-targets/1003898385/"
+    },
+    {
+      "headline": "Cyclic Materials picks Germany for first European plant",
+      "summary": "Canadian rare earth recycler Cyclic Materials has selected a German site for its first European magnet recovery plant as it expands beyond North America. The... The post Cyclic Materials picks Germany for first…",
+      "category": "science",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-11-27",
+      "link": "https://www.northernminer.com/news/cyclic-materials-picks-germany-for-first-european-plant/1003898342/"
+    },
+    {
+      "headline": "Gold, Silver Rally as Market Sentiment Improves",
+      "summary": "Gold and silver prices rose sharply, likely supported by improving market sentiment as Asian equities and U.S. stock futures advanced.",
+      "category": "economic",
+      "minerals": [
+        "Silver"
+      ],
+      "source": "WSJ — Markets",
+      "date": "2026-11-27",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-fortunes-tied-to-stocks-in-near-term-42ce98be?mod=rss_markets_main"
+    },
+    {
+      "headline": "Op-Ed: US midterms won’t change mining policy. They’ll change who gets subpoenaed",
+      "summary": "The 2026 U.S. midterm elections are unlikely to produce sweeping statutory changes for the mining sector, as the executive branch maintains control over permitting, public land management, trade policy, tariffs, or…",
+      "category": "economic",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-11-26",
+      "link": "https://www.mining.com/op-ed-us-midterms-wont-change-mining-policy-theyll-change-who-gets-subpoenaed/"
+    },
+    {
+      "headline": "Cobalt price jumps 33% ahead of Congo export ban",
+      "summary": "Cobalt prices have soared this week after the Democratic Republic of Congo announced its second export ban in less than two years, BMO Capital Markets... The post Cobalt price jumps 33% ahead of Congo export ban…",
+      "category": "politics",
+      "minerals": [
+        "Cobalt"
+      ],
+      "source": "The Northern Miner",
+      "date": "2026-11-26",
+      "link": "https://www.northernminer.com/news/cobalt-jumps-33-ahead-of-congo-export-ban/1003898316/"
+    },
+    {
+      "headline": "Cobalt jumps 33% ahead of Congo export ban",
+      "summary": "Cobalt prices have soared this week after the Democratic Republic of Congo announced its second export ban in less than two years, […] The post Cobalt jumps 33% ahead of Congo export ban appeared first on Canadian…",
+      "category": "politics",
+      "minerals": [
+        "Cobalt"
+      ],
+      "source": "Canadian Mining Journal",
+      "date": "2026-11-26",
+      "link": "https://www.canadianminingjournal.com/news/cobalt-jumps-33-ahead-of-congo-export-ban/"
+    },
+    {
+      "headline": "Cyclic Materials picks Germany for first European plant",
+      "summary": "The Canadian recycler aims to recover critical minerals from discarded electronics as the West seeks to curb reliance on China. The post Cyclic Materials picks Germany for first European plant appeared first on…",
+      "category": "science",
+      "minerals": [],
+      "source": "Canadian Mining Journal",
+      "date": "2026-11-26",
+      "link": "https://www.canadianminingjournal.com/news/cyclic-materials-picks-germany-for-first-european-plant/"
+    }
+  ]
+}

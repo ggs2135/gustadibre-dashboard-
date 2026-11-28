@@ -1,44 +1,41 @@
 {
-  "generatedAt": "2026-11-27T17:11:18.902Z",
+  "generatedAt": "2026-11-28T15:56:38.126Z",
   "items": [
     {
-      "headline": "EIB backs African minerals with $327M facility",
-      "summary": "The European Investment Bank (EIB) and South Africa’s Industrial Development Corporation (IDC) agreed to jointly provide up to €300 million (US$327 million) to advance African... The post EIB backs African minerals…",
+      "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+      "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives. (Image credit: Shafiullah Kakar)",
+      "category": "supply",
+      "minerals": [],
+      "source": "NPR",
+      "date": "2026-11-28",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
+    },
+    {
+      "headline": "SDHI’s LOVOL, Shantui & Weichai mining capabilities come together at bauma CHINA",
+      "summary": "To Western observers, the scale of offering of some of the major Chinese companies is not always appreciated until you see them all in one place. This was certainly the case for SDHI (Shandong Heavy Industry Group),…",
+      "category": "supply",
+      "minerals": [],
+      "source": "International Mining",
+      "date": "2026-11-28",
+      "link": "https://im-mining.com/2026/11/28/sdhis-lovol-shantui-weichai-mining-capabilities-come-together-at-bauma-china/"
+    },
+    {
+      "headline": "Op-Ed: The global reshuffle – who will control the next era of manganese?",
+      "summary": "Those who watch detective movies will be familiar with the clue board, joined by red string. The idea that seemingly unrelated facts will point to a hidden conspiracy. Turns out the global manganese supply chain is not…",
+      "category": "supply",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-11-27",
+      "link": "https://www.mining.com/op-ed-the-global-reshuffle-who-will-control-the-next-era-of-manganese/"
+    },
+    {
+      "headline": "Barrick gives mine managers more say on targets",
+      "summary": "Barrick Mining (TSX: ABX; NYSE: B) has given mine managers more responsibility in setting and meeting production targets after years of missed forecasts eroded investor... The post Barrick gives mine managers more say…",
       "category": "supply",
       "minerals": [],
       "source": "The Northern Miner",
       "date": "2026-11-27",
-      "link": "https://www.northernminer.com/news/eib-backs-african-minerals-with-327m-facility/1003898362/"
-    },
-    {
-      "headline": "Ero Copper halts Brazil mine after water overflows",
-      "summary": "Ero Copper (TSX, NYSE: ERO) halted mining and processing at its Tucumã operation in Brazil after heavy rains overwhelmed a water collection system and state... The post Ero Copper halts Brazil mine after water…",
-      "category": "supply",
-      "minerals": [
-        "Copper",
-        "Brazil"
-      ],
-      "source": "The Northern Miner",
-      "date": "2026-11-27",
-      "link": "https://www.northernminer.com/news/ero-copper-halts-brazil-mine-after-water-overflows/1003898359/"
-    },
-    {
-      "headline": "Rio Tinto ships first Simandou iron ore cargo to Europe",
-      "summary": "Rio Tinto (NYSE, LSE, ASX: RIO) has shipped the first Europe-bound iron ore cargo from Guinea’s giant Simandou project, expanding its market beyond China. The... The post Rio Tinto ships first Simandou iron ore cargo…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-11-27",
-      "link": "https://www.northernminer.com/news/rio-tinto-ships-first-simandou-iron-ore-cargo-to-europe/1003898366/"
-    },
-    {
-      "headline": "Nyrstar halts Dutch zinc smelter over energy costs",
-      "summary": "Zinc and lead producer Nyrstar is to halt production at its Budel zinc smelter in the Netherlands on Nov. 30 as rising energy costs make... The post Nyrstar halts Dutch zinc smelter over energy costs appeared first on…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-11-27",
-      "link": "https://www.northernminer.com/news/nyrstar-halts-dutch-zinc-smelter-over-energy-costs/1003898353/"
+      "link": "https://www.northernminer.com/news/barrick-gives-mine-managers-more-say-on-targets/1003898385/"
     },
     {
       "headline": "Cyclic Materials picks Germany for first European plant",

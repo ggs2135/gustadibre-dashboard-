@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T17:11:21.713Z",
+  "generatedAt": "2026-11-28T15:56:40.088Z",
   "items": [
     {
       "title": "Modernising Environmental Management in ISA: From Impact Assessment to Adoptive Governance",
@@ -96,6 +96,28 @@
       "source": "OpenAlex"
     },
     {
+      "title": "Diversification Without Resilience? Processing Bottlenecks in Critical Mineral Supply Chains",
+      "authors": [
+        "Klavdij Logožar"
+      ],
+      "venue": "Journal of Sustainability",
+      "date": "2026-11-27",
+      "abstract": "Diversifying critical mineral supply chains is widely presented as a route to resilience and a secure transition to sustainability. Yet additional mining locations or suppliers may leave vulnerabilities intact when extraction depends on concentrated processing capacity. This Perspective argues that diversification…",
+      "link": "https://doi.org/10.55845/pwc25c19",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Limits to Cooperation",
+      "authors": [
+        "June Teufel Dreyer"
+      ],
+      "venue": "Routledge eBooks",
+      "date": "2026-11-27",
+      "abstract": "This chapter examines the limits of cooperation among the United States, its allies, and other countries in the competition for rare earths and critical minerals. Despite shared democratic values, European countries increasingly view U.S. and Chinese investment advantages as threats to their own economic interests,…",
+      "link": "https://doi.org/10.4324/9781042040155-5",
+      "source": "OpenAlex"
+    },
+    {
       "title": "Effect of Phase Modifier on the Selectivity of REEs Extraction over Iron(III) Using TODGA",
       "authors": [
         "Chloé Capdevielle",
@@ -107,6 +129,19 @@
       "date": "2026-11-26",
       "abstract": "Alcohols, notably 1-octanol, are widely used as phase modifiers in rare earth elements (REEs) extraction by diglycolamides (DGA). This work examines, in the frame of rare earth recycling from end of life magnets, the effect of alcohols on the selectivity between neodymium, praseodymium, dysprosium, iron(III) and…",
       "link": "https://doi.org/10.6084/m9.figshare.35129344",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Noble-metal-free MXene–aptamer biointerface for electrochemical recognition of Nd3+",
+      "authors": [
+        "Somya Sadaf",
+        "Jaydeep Kanungo",
+        "Chinmay Ghoroi"
+      ],
+      "venue": "Materials Chemistry and Physics",
+      "date": "2026-11-26",
+      "abstract": "",
+      "link": "https://doi.org/10.1016/j.matchemphys.2026.133413",
       "source": "OpenAlex"
     },
     {
@@ -131,18 +166,6 @@
       "abstract": "Critical-mineral recovery from manufacturing scrap, end-of-life products, mine wastes, industrial residues, and mineral-rich aqueous streams can diversify supply while reducing waste disposal and dependence on primary extraction. However, translating high extraction efficiencies achieved in the laboratory into…",
       "link": "https://doi.org/10.1016/j.rser.2026.117729",
       "source": "OpenAlex"
-    },
-    {
-      "title": "Economic Security as the New Anchor of Critical Minerals Governance and Global Energy Transition",
-      "authors": [
-        "Jewellord T. Nem Singh",
-        "Hao Zhang"
-      ],
-      "venue": "Environment and Security",
-      "date": "2026-11-24",
-      "abstract": "The race for critical minerals has become inseparable from geopolitical tension and the clean energy transition. This study argues that an emerging doctrine of economic security has become the organising principle of critical minerals governance among major economies, reconfiguring the market-led multilateral…",
-      "link": "https://doi.org/10.1177/27538796261502969",
-      "source": "Semantic Scholar"
     },
     {
       "title": "A price-weighted and lifecycle-adjusted framework for critical-mineral supply-chain exposure in low-carbon energy technologies",
@@ -207,18 +230,6 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Operations research models for critical-mineral supply chains: a systematic review and an integrated stochastic programming and system dynamics framework for capacity investment",
-      "authors": [
-        "Denny Noviansyah",
-        "Abdullah Ade Suryobuwono"
-      ],
-      "venue": "Research Square",
-      "date": "2026-11-19",
-      "abstract": "Critical-mineral supply chains behave differently from the manufacturing networks for which most supply chain models were developed. Companion metals are produced as by-products of host metals, separation and refining capacity takes years to build, and secondary supply returns only when products reach the end of…",
-      "link": "https://doi.org/10.21203/rs.3.rs-11781942/v1",
-      "source": "OpenAlex"
-    },
-    {
       "title": "Four common lithium battery recycling methods: a mini review",
       "authors": [
         "Yanping Wang"
@@ -264,19 +275,6 @@
       "date": "2026-11-04",
       "abstract": "：The discharging wastewater from spent lithium-ion batteries is characterized by complex composition， high salinity， and substantial organic load， making its efficient treatment and resource recovery a critical challenge in the lithium battery recycling chain. This study investigated the feasibility of applying…",
       "link": "https://doi.org/10.57760/sciencedb.018o7",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Noble-Metal-Free MXene–Aptamer Biointerface for Electrochemical Recognition of Nd3+",
-      "authors": [
-        "Somya Sadaf",
-        "Jaydeep Kanungo",
-        "Chinmay Ghoroi"
-      ],
-      "venue": "Materials Chemistry and Physics",
-      "date": "2026-11-01",
-      "abstract": "",
-      "link": "https://doi.org/10.1016/j.matchemphys.2026.133413",
       "source": "OpenAlex"
     },
     {
