@@ -1,15 +1,6 @@
 {
-  "generatedAt": "2026-11-28T15:56:38.126Z",
+  "generatedAt": "2026-11-29T15:58:36.866Z",
   "items": [
-    {
-      "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-      "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives. (Image credit: Shafiullah Kakar)",
-      "category": "supply",
-      "minerals": [],
-      "source": "NPR",
-      "date": "2026-11-28",
-      "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
-    },
     {
       "headline": "SDHI’s LOVOL, Shantui & Weichai mining capabilities come together at bauma CHINA",
       "summary": "To Western observers, the scale of offering of some of the major Chinese companies is not always appreciated until you see them all in one place. This was certainly the case for SDHI (Shandong Heavy Industry Group),…",
@@ -36,6 +27,15 @@
       "source": "The Northern Miner",
       "date": "2026-11-27",
       "link": "https://www.northernminer.com/news/barrick-gives-mine-managers-more-say-on-targets/1003898385/"
+    },
+    {
+      "headline": "Rio Tinto ships first Simandou iron ore cargo to Europe",
+      "summary": "Rio Tinto (NYSE, LSE, ASX: RIO) has shipped the first Europe-bound iron ore cargo from Guinea’s giant Simandou project, expanding its market beyond China. The... The post Rio Tinto ships first Simandou iron ore cargo…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-11-27",
+      "link": "https://www.northernminer.com/news/rio-tinto-ships-first-simandou-iron-ore-cargo-to-europe/1003898366/"
     },
     {
       "headline": "Cyclic Materials picks Germany for first European plant",
@@ -87,15 +87,6 @@
       "source": "Canadian Mining Journal",
       "date": "2026-11-26",
       "link": "https://www.canadianminingjournal.com/news/cobalt-jumps-33-ahead-of-congo-export-ban/"
-    },
-    {
-      "headline": "Cyclic Materials picks Germany for first European plant",
-      "summary": "The Canadian recycler aims to recover critical minerals from discarded electronics as the West seeks to curb reliance on China. The post Cyclic Materials picks Germany for first European plant appeared first on…",
-      "category": "science",
-      "minerals": [],
-      "source": "Canadian Mining Journal",
-      "date": "2026-11-26",
-      "link": "https://www.canadianminingjournal.com/news/cyclic-materials-picks-germany-for-first-european-plant/"
     }
   ]
 }

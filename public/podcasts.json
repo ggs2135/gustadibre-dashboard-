@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T15:56:38.945Z",
+  "generatedAt": "2026-11-29T15:58:38.035Z",
   "shows": [
     {
       "name": "Café da Manhã",
       "showUrl": "https://open.spotify.com/show/6WRTzGhq3uFxMrxHrHh1lo",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
       "latestEpisode": {
         "title": "Trabuco na Fazenda de Lula 4",
         "date": "2026-11-27",
@@ -17,32 +17,32 @@
       "showUrl": "https://open.spotify.com/show/5P157mPqe1KiFcrNX56YBz",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8aa9b2e3677a29a2e1d4ed5d08",
       "latestEpisode": {
-        "title": "De Carona #24: Arnaldo e Tironi falam de estaduais, fila do São Paulo e Corinthians e a rivalidade Palmeiras x Flamengo",
-        "date": "2026-11-27",
-        "url": "https://open.spotify.com/episode/0OEnYeY3hm1EqueZpRO4DT",
+        "title": "#724: Palmeiras é tetracampeão da Libertadores! Quem foi o nome do título?",
+        "date": "2026-11-29",
+        "url": "https://open.spotify.com/episode/6eT498l9jVYz5l7EMrJURS",
         "isNew": true
       }
     },
     {
       "name": "WSJ What's News",
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
         "title": "The Growing Cost of Caring for America’s Aging Population",
         "date": "2026-11-25",
         "url": "https://open.spotify.com/episode/7luDn36P5clyucz7OgjZM7",
-        "isNew": true
+        "isNew": false
       }
     },
     {
       "name": "Chain Reaction by ACS",
       "showUrl": "https://open.spotify.com/show/7dSHR4UqvZjX3I9mZ4rBlu",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af46957f9ffdf22624d5fc284",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af46957f9ffdf22624d5fc284",
       "latestEpisode": {
         "title": "Teaser: The Fuels That Drive Us",
         "date": "2026-11-26",
         "url": "https://open.spotify.com/episode/328RyP7rar93lcP7DBizAy",
-        "isNew": true
+        "isNew": false
       }
     },
     {
