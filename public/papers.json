@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:58:39.469Z",
+  "generatedAt": "2026-11-30T19:54:59.031Z",
   "items": [
     {
       "title": "Modernising Environmental Management in ISA: From Impact Assessment to Adoptive Governance",
@@ -180,20 +180,6 @@
       "source": "OpenAlex"
     },
     {
-      "title": "A review of metallurgical approaches for recycling rare earth elements from NdFeB and SmCo permanent magnets.",
-      "authors": [
-        "Emircan Uysal",
-        "Elif Emil-Kaya",
-        "Halide Nur Dursun",
-        "Furkan Nazlı"
-      ],
-      "venue": "Waste Management",
-      "date": "2026-11-22",
-      "abstract": "Technological progress, coupled with the rising demand for high-performance materials, has resulted in a considerable expansion of the applications of rare earth elements (REEs). As indicated in the report initially published by the European Commission in 2011 and most recently updated in 2023, REEs are among the…",
-      "link": "https://doi.org/10.1016/j.wasman.2026.115979",
-      "source": "Semantic Scholar"
-    },
-    {
       "title": "The Clean Transition and Polycrisis Resilience: Energy Security, Decarbonization, Pollution Reduction and Industrial Transformation",
       "authors": [
         "Hunter Hughes"
@@ -289,6 +275,20 @@
       "date": "2026-11-04",
       "abstract": "：The discharging wastewater from spent lithium-ion batteries is characterized by complex composition， high salinity， and substantial organic load， making its efficient treatment and resource recovery a critical challenge in the lithium battery recycling chain. This study investigated the feasibility of applying…",
       "link": "https://doi.org/10.57760/sciencedb.018o7",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Life Cycle Assessment of Recovery of Rare Earth Oxide from Magnets of Waste Hard Disk Drives via Leaching and Selective Precipitation Methods: A Vietnamese Case Study",
+      "authors": [
+        "Chun‐Yang Yin",
+        "Pham Khanh Huy",
+        "Nguyen Tien Viet",
+        "Mohanad El‐Harbawi"
+      ],
+      "venue": "Journal of Sustainable Metallurgy",
+      "date": "2026-10-27",
+      "abstract": "",
+      "link": "https://doi.org/10.1007/s40831-026-01728-0",
       "source": "OpenAlex"
     }
   ]
