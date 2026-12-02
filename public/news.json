@@ -1,43 +1,65 @@
 {
-  "generatedAt": "2026-11-30T19:54:57.012Z",
+  "generatedAt": "2026-12-02T03:54:27.030Z",
   "items": [
     {
-      "headline": "Cat R1300 LHD finds its way underground thanks to Redpath USA, Resolution Copper collaboration",
-      "summary": "Moving a 52,000-pound (23,587 kg) loader is a big job, but getting it nearly 7,000 ft (2,134 m) underground takes a little more planning. That’s what crews from Redpath USA and Resolution Copper recently accomplished,…",
+      "headline": "Cortizo to build $42 million aluminum plant in Georgia",
+      "summary": "Georgia Governor Brian Kemp announced Tuesday that industrial supplier Cortizo will invest $42 million in its first U.S. facility in Waycross, creating 150 new jobs in Ware County. Based in Spain, Cortizo designs and…",
+      "category": "supply",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-12-01",
+      "link": "https://www.mining.com/cortizo-to-build-42-million-aluminum-plant-in-georgia/"
+    },
+    {
+      "headline": "Generation seals $1.3B financing for Marathon",
+      "summary": "Generation Mining (TSX: GENM; US-OTC: GENMF) has signed agreements for the final $958 million (US$670 million) in financing for its Marathon copper-palladium project in northwestern... The post Generation seals $1.3B…",
       "category": "supply",
       "minerals": [
-        "Copper"
+        "Copper",
+        "Palladium"
       ],
-      "source": "International Mining",
-      "date": "2026-11-30",
-      "link": "https://im-mining.com/2026/11/30/cat-r1300-lhd-finds-its-way-underground-thanks-to-redpath-usa-resolution-copper-collaboration/"
+      "source": "The Northern Miner",
+      "date": "2026-12-01",
+      "link": "https://www.northernminer.com/news/generation-seals-1-3b-financing-for-marathon/1003898497/"
     },
     {
-      "headline": "Sponsored Q&A: Are crew change delays costing your mine its workers?",
-      "summary": "When crews finish a rotation at one of Canada’s remote mines, they can still be a bus ride and two flights from […] The post Sponsored Q&A: Are crew change delays costing your mine its workers? appeared first on…",
-      "category": "supply",
-      "minerals": [],
-      "source": "Canadian Mining Journal",
-      "date": "2026-11-30",
-      "link": "https://www.canadianminingjournal.com/news/sponsored-qa-are-crew-change-delays-costing-your-mine-its-workers/"
-    },
-    {
-      "headline": "Dynasty reports broad gold intercept at Thundercloud",
-      "summary": "Dynasty Gold (TSXV: DYG) has reported assay results from its drill program at its Thundercloud property in northwestern Ontario. The stock rose. […] The post Dynasty reports broad gold intercept at Thundercloud…",
-      "category": "supply",
-      "minerals": [],
-      "source": "Canadian Mining Journal",
-      "date": "2026-11-30",
-      "link": "https://www.canadianminingjournal.com/news/dynasty-reports-broad-gold-intercept-at-thundercloud/"
-    },
-    {
-      "headline": "Snowline expands Yukon footprint by 42%",
-      "summary": "Developer Snowline Gold (TSX: SGD; US-OTC: SNWGF) agreed to buy two Yukon claims portfolios that – together with recent staking – would expand the company’s... The post Snowline expands Yukon footprint by 42% appeared…",
+      "headline": "Banyan puts $3.3B value on Yukon gold project",
+      "summary": "A new economic study from Banyan Gold (TSXV: BYN; US-OTC: BYAGF) pins an after-tax net present value of $3.3 billion (US$2.3 billion) on the company’s... The post Banyan puts $3.3B value on Yukon gold project appeared…",
       "category": "supply",
       "minerals": [],
       "source": "The Northern Miner",
-      "date": "2026-11-30",
-      "link": "https://www.northernminer.com/news/snowline-expands-yukon-footprint-by-42/1003898438/"
+      "date": "2026-12-01",
+      "link": "https://www.northernminer.com/news/banyan-puts-3-3b-value-on-yukon-gold-project/1003898473/"
+    },
+    {
+      "headline": "New Treasure Hunt Bonus Prize clue is out",
+      "summary": "The Northern Miner is excited to share that the latest Bonus Prize clue has just been emailed to all subscribers! The latest instalment of our... The post New Treasure Hunt Bonus Prize clue is out appeared first on The…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-01",
+      "link": "https://www.northernminer.com/treasure-hunt/new-treasure-hunt-bonus-prize-clue-is-out/1003898502/"
+    },
+    {
+      "headline": "US licenses first uranium enrichment plant in 15 years",
+      "summary": "The US has approved its first new uranium enrichment facility in nearly 15 years as Washington seeks to break its reliance on Moscow for nuclear reactor fuel. The Nuclear Regulatory Commission (NRC) on Monday granted…",
+      "category": "funding",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-12-01",
+      "link": "https://www.mining.com/us-licenses-first-uranium-enrichment-plant-in-15-years/"
+    },
+    {
+      "headline": "Glomar Minerals strikes deal with Cobalt Blue on processing technology, refinery",
+      "summary": "Glomar Minerals announced late Monday it has agreed on terms with Cobalt Blue Holdings (ASX: COB) to acquire Cobalt Blue’s patented hydrometallurgical processing and recycling technology and an option to lead…",
+      "category": "science",
+      "minerals": [
+        "Cobalt",
+        "Recycling"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-01",
+      "link": "https://www.mining.com/glomar-minerals-strikes-deal-with-cobalt-blue-on-processing-technology-refinery/"
     },
     {
       "headline": "Manganese X doubles Battery Hill valuation",
@@ -47,15 +69,6 @@
       "source": "The Northern Miner",
       "date": "2026-11-30",
       "link": "https://www.northernminer.com/news/manganese-x-doubles-battery-hill-valuation/1003898405/"
-    },
-    {
-      "headline": "Cyclic Materials picks Germany for first European plant",
-      "summary": "Canadian rare earth recycler Cyclic Materials has selected a German site for its first European magnet recovery plant as it expands beyond North America. The... The post Cyclic Materials picks Germany for first…",
-      "category": "science",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-11-27",
-      "link": "https://www.northernminer.com/news/cyclic-materials-picks-germany-for-first-european-plant/1003898342/"
     }
   ]
 }
