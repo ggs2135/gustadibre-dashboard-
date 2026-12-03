@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-02T03:54:27.951Z",
+  "generatedAt": "2026-12-03T08:38:15.462Z",
   "shows": [
     {
       "name": "Café da Manhã",
       "showUrl": "https://open.spotify.com/show/6WRTzGhq3uFxMrxHrHh1lo",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
       "latestEpisode": {
-        "title": "A quase reunião de Lula e Valdemar",
-        "date": "2026-12-01",
-        "url": "https://open.spotify.com/episode/5VSvK5PrC8fM717Qdps0DX",
+        "title": "Por que Lula não consegue indicar alguém ao STF",
+        "date": "2026-12-03",
+        "url": "https://open.spotify.com/episode/3rghIKJxfatv33GVW01mkc",
         "isNew": true
       }
     },
     {
       "name": "Posse de Bola",
       "showUrl": "https://open.spotify.com/show/5P157mPqe1KiFcrNX56YBz",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
       "latestEpisode": {
         "title": "#725: Palmeiras deve priorizar o Mundial à Copa do Brasil? Corinthians salvo do rebaixamento!",
         "date": "2026-11-30",
@@ -26,11 +26,11 @@
     {
       "name": "WSJ What's News",
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "Warren Buffett Is Dead at 96",
+        "title": "Could the AR-15 Change How the Supreme Court Sees Gun Rights?",
         "date": "2026-12-02",
-        "url": "https://open.spotify.com/episode/4SM3u6hGFV9W2hG7v0PW12",
+        "url": "https://open.spotify.com/episode/0yBLfgA845Ii8HjsAFyDZq",
         "isNew": true
       }
     },
@@ -39,10 +39,10 @@
       "showUrl": "https://open.spotify.com/show/7dSHR4UqvZjX3I9mZ4rBlu",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af46957f9ffdf22624d5fc284",
       "latestEpisode": {
-        "title": "Teaser: The Fuels That Drive Us",
-        "date": "2026-11-26",
-        "url": "https://open.spotify.com/episode/328RyP7rar93lcP7DBizAy",
-        "isNew": false
+        "title": "Coal, Oil, and the Modern World: The Fuels That Drive Us, Episode 1",
+        "date": "2026-12-03",
+        "url": "https://open.spotify.com/episode/5Af0VTil6SWoXGVTiBJyaz",
+        "isNew": true
       }
     },
     {
