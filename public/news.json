@@ -1,75 +1,83 @@
 {
-  "generatedAt": "2026-12-03T08:38:14.740Z",
+  "generatedAt": "2026-12-04T15:38:20.376Z",
   "items": [
     {
-      "headline": "Podcast: Gold bull market will be ‘Pyrrhic victory,’ ft Don Durrett",
-      "summary": "This week’s episode features Don Durrett, founder of GoldStockData.com, in conversation with host Adrian Pocobelli on the sidelines of the International Metals Symposium in London.... The post Podcast: Gold bull market…",
+      "headline": "MIWB seeks mining tech innovators for Brazil summit",
+      "summary": "Mining Innovation Without Borders (MIWB) is inviting companies from Canada, Brazil, Chile, Peru and Australia to present at its summit in Brazil. […] The post MIWB seeks mining tech innovators for Brazil summit…",
+      "category": "supply",
+      "minerals": [
+        "Brazil"
+      ],
+      "source": "Canadian Mining Journal",
+      "date": "2026-12-04",
+      "link": "https://www.canadianminingjournal.com/news/miwb-seeks-mining-tech-innovators-for-brazil-summit/"
+    },
+    {
+      "headline": "London Symposium: Gold to gain from global rearmament",
+      "summary": "LONDON — Rising defence spending and mounting government debt could drive gold prices higher for years to come, says Paul Brink, CEO of Franco-Nevada (TSX:... The post London Symposium: Gold to gain from global…",
       "category": "supply",
       "minerals": [],
       "source": "The Northern Miner",
-      "date": "2026-12-03",
-      "link": "https://www.northernminer.com/news/podcast-gold-bull-market-will-be-pyrrhic-victory-ft-don-durrett/1003898511/"
+      "date": "2026-12-04",
+      "link": "https://www.northernminer.com/news/london-symposium-gold-to-gain-from-global-rearmament/1003898666/"
     },
     {
-      "headline": "MACA takes full ownership of Interquip engineering and construction business",
-      "summary": "MACA, a subsidiary of Thiess Group, has acquired the remaining 40% of Interquip, moving to full ownership of the engineering and construction business. MACA first acquired a 60% interest in Interquip in 2016. Since…",
+      "headline": "Santacruz keys on Mexico with Southern Silver deal",
+      "summary": "Santacruz Silver Mining (TSX: SCZ; Nasdaq: SCZM) agreed to buy Southern Silver Exploration (TSXV: SSV; US-OTC: SSVFF) for about $205 million (US$143 million) in stock,... The post Santacruz keys on Mexico with Southern…",
+      "category": "supply",
+      "minerals": [
+        "Silver"
+      ],
+      "source": "The Northern Miner",
+      "date": "2026-12-04",
+      "link": "https://www.northernminer.com/news/santacruz-expands-mexico-push-with-205m-southern-silver-deal/1003898640/"
+    },
+    {
+      "headline": "Gold Fields hits back at Northern Star’s deal claims",
+      "summary": "Gold Fields (JSE, NYSE: GFI) has disputed takeover target Northern Star Resources’ (ASX: NST) account of its attempts to engage with the Australian gold miner’s... The post Gold Fields hits back at Northern Star’s deal…",
       "category": "supply",
       "minerals": [],
-      "source": "International Mining",
-      "date": "2026-12-03",
-      "link": "https://im-mining.com/2026/12/03/maca-takes-full-ownership-of-interquip-engineering-and-construction-business/"
+      "source": "The Northern Miner",
+      "date": "2026-12-04",
+      "link": "https://www.northernminer.com/news/gold-fields-hits-back-at-northern-stars-deal-claims/1003898670/"
     },
     {
-      "headline": "BHP, Lundin Mining commit $8.7 billion towards Stage 1 of Vicuña copper-gold project",
-      "summary": "BHP has approved a final investment decision and $4.3 billion for its 50% share of Stage 1 of the Vicuña copper-gold project (Stage 1), located in one of the world’s most significant emerging copper districts in…",
-      "category": "supply",
+      "headline": "Uranium gains ground as battery metals diverge",
+      "summary": "Two U.S. utilities have agreed to buy uranium through 2032 at the spot price on delivery. The deals show how far ahead utilities are buying... The post Uranium gains ground as battery metals diverge appeared first on…",
+      "category": "economic",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-04",
+      "link": "https://www.northernminer.com/analysis/uranium-gains-ground-as-battery-metals-diverge/1003898657/"
+    },
+    {
+      "headline": "BG Gold raises $52.4M in IPO, debuts on TSX",
+      "summary": "BG Gold (TSX: BGG) has raised $52.4 million (US$36.8 million) in its initial public offering (IPO) to advance its Whale Cove gold project in Nunavut.... The post BG Gold raises $52.4M in IPO, debuts on TSX appeared…",
+      "category": "funding",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-04",
+      "link": "https://www.northernminer.com/news/bg-gold-raises-52-4m-in-ipo-debuts-on-tsx/1003898635/"
+    },
+    {
+      "headline": "Investors slash copper bets by $9.7 billion in eight weeks",
+      "summary": "Investment funds have unwound more than two-thirds of their largest financial bet on copper in two decades as prices for the industrial metal retreated, a new report found. Net exposure to copper futures on New York’s…",
+      "category": "economic",
       "minerals": [
         "Copper"
       ],
-      "source": "International Mining",
-      "date": "2026-12-03",
-      "link": "https://im-mining.com/2026/12/03/bhp-lundin-mining-commit-8-7-billion-towards-stage-1-of-vicuna-copper-gold-project/"
+      "source": "MINING.com",
+      "date": "2026-12-04",
+      "link": "https://www.mining.com/investors-slash-copper-bets-by-9-7-billion-in-eight-weeks/"
     },
     {
-      "headline": "How clay particles could have connected the chemistry that preceded life",
-      "summary": "Imagine that a reaction on early Earth produced an organic molecule in cold water near the surface. Its next reaction might have required warmer water or contact with a different mineral. How could that molecule reach…",
-      "category": "supply",
-      "minerals": [],
-      "source": "Phys.org Chemistry",
-      "date": "2026-12-03",
-      "link": "https://phys.org/news/2026-12-clay-particles-chemistry-life.html"
-    },
-    {
-      "headline": "A cheaper, cleaner path to recycling stubborn nylon",
-      "summary": "Recycling plastic inside a laboratory is one thing. Recycling mountains of discarded clothing, tangled fishing nets and worn-out carpeting is another. Now, Northwestern University chemists have taken a major step…",
-      "category": "science",
-      "minerals": [
-        "Recycling"
-      ],
-      "source": "Phys.org Chemistry",
-      "date": "2026-12-02",
-      "link": "https://phys.org/news/2026-12-cheaper-cleaner-path-recycling-stubborn.html"
-    },
-    {
-      "headline": "US licenses first uranium enrichment plant in 15 years",
-      "summary": "The US has approved its first new uranium enrichment facility in nearly 15 years as Washington seeks to break its reliance on Moscow for nuclear reactor fuel. The Nuclear Regulatory Commission (NRC) on Monday granted…",
+      "headline": "BG Gold raises $52.4M in IPO, begins TSX trading",
+      "summary": "BG Gold has raised $52.4 million (US$36.75 million) in its initial public offering (IPO) and began trading Thursday on the Toronto Stock […] The post BG Gold raises $52.4M in IPO, begins TSX trading appeared first on…",
       "category": "funding",
       "minerals": [],
-      "source": "MINING.com",
-      "date": "2026-12-01",
-      "link": "https://www.mining.com/us-licenses-first-uranium-enrichment-plant-in-15-years/"
-    },
-    {
-      "headline": "Glomar Minerals strikes deal with Cobalt Blue on processing technology, refinery",
-      "summary": "Glomar Minerals announced late Monday it has agreed on terms with Cobalt Blue Holdings (ASX: COB) to acquire Cobalt Blue’s patented hydrometallurgical processing and recycling technology and an option to lead…",
-      "category": "science",
-      "minerals": [
-        "Cobalt",
-        "Recycling"
-      ],
-      "source": "MINING.com",
-      "date": "2026-12-01",
-      "link": "https://www.mining.com/glomar-minerals-strikes-deal-with-cobalt-blue-on-processing-technology-refinery/"
+      "source": "Canadian Mining Journal",
+      "date": "2026-12-03",
+      "link": "https://www.canadianminingjournal.com/news/bg-gold-raises-52-4m-in-ipo-begins-tsx-trading/"
     }
   ]
 }

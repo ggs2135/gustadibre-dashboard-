@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:38:17.592Z",
+  "generatedAt": "2026-12-04T15:38:21.942Z",
   "items": [
     {
       "title": "Modernising Environmental Management in ISA: From Impact Assessment to Adoptive Governance",
@@ -59,6 +59,17 @@
       "source": "OpenAlex"
     },
     {
+      "title": "الجغرافيا السياسية للمعادن الحرجة: التنافس الأمريكي-الصيني وانعكاساته على مستقبل النظام الدولي",
+      "authors": [
+        "م.م. حسين عمران رحمان"
+      ],
+      "venue": "المجلة العراقية للعلوم السياسية",
+      "date": "2026-12-30",
+      "abstract": "الملخص تهدف الدراسة إلى تحليل التنافس الأمريكي-الصيني على المعادن الحرجة، وأثره في هيكل النظام الدولي، عبر استكشاف استراتيجيات الطرفين، وما يترتب عليها من تغيّر في موازين القوى الدولية، واعتمد الباحث المنهج الوصفي التحليلي والمقاربة المقارنة، مع تحليل البيانات الكمية، والنوعية، وأظهرت النتائج أنَّ تحكّم الصين في…",
+      "link": "https://doi.org/10.67520/212026507",
+      "source": "OpenAlex"
+    },
+    {
       "title": "Atıklardan Membran Teknolojileri ile Nadir Toprak Elementlerinin Geri Kazanımı",
       "authors": [
         "Ayşe Yüksekdağ",
@@ -85,14 +96,14 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Advancing Group 13 chemistry in the context of critical minerals: recovery and functional materials",
+      "title": "Critical Minerals, International Trade and Economic Security",
       "authors": [
-        "Beth Jane Murray"
+        "OECD"
       ],
-      "venue": "Research Portal (Queen's University Belfast)",
-      "date": "2026-12-01",
-      "abstract": "The aim of this work was to advance Group 13 chemistry in the context of critical minerals, focusing on gallium recovery and functional materials based on indium and aluminium. Deep eutectic solvents (DESs) and liquid coordination complexes (LCCs) were investigated for metal separation, nanomaterial synthesis and…",
-      "link": "https://pure.qub.ac.uk/en/studentTheses/80d78259-0fbf-4308-b6a6-7461910e2f96",
+      "venue": "OECD eBooks",
+      "date": "2026-12-07",
+      "abstract": "International trade is essential to matching rising demand for critical minerals with available supply, but growing concentration, export restrictions, geopolitical tensions, and non-market policies are increasing vulnerabilities in global supply chains. This report examines the implications of these developments for…",
+      "link": "https://doi.org/10.1787/78f969ed-en",
       "source": "OpenAlex"
     },
     {
@@ -216,17 +227,6 @@
       "date": "2026-11-20",
       "abstract": "As the global energy transition accelerates, lithium supply security is increasingly shaped by structural dependence and temporal persistence within interconnected trade networks. Using bilateral trade data on lithium carbonate and lithium hydroxide from 2013 to 2024, this study combines complex network analysis with…",
       "link": "https://doi.org/10.3390/systems14111503",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Pax Silica Readiness Brief: Central Luzon Workforce Supply, Wage Benchmarks, and Employer-of-Record Compliance",
-      "authors": [
-        "Matt Narciso"
-      ],
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-11-19",
-      "abstract": "Source and free download: https://agentictrainers.com/blog/pax-silica-readiness-brief Pax Silica is a U.S.-led initiative to align semiconductor, artificial intelligence and critical-minerals supply chains among partner governments. The Philippines joined in April 2026 and plans a proposed 1,620-hectare economic…",
-      "link": "https://doi.org/10.5281/zenodo.24351947",
       "source": "OpenAlex"
     },
     {
