@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:38:21.072Z",
+  "generatedAt": "2026-12-05T16:04:03.864Z",
   "shows": [
     {
       "name": "Café da Manhã",
@@ -17,20 +17,20 @@
       "showUrl": "https://open.spotify.com/show/5P157mPqe1KiFcrNX56YBz",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
       "latestEpisode": {
-        "title": "De Carona #25: Arnaldo e Tironi analisam Botafogo, Inter e o transfer ban do Corinthians",
-        "date": "2026-12-03",
-        "url": "https://open.spotify.com/episode/5Efl8QJyvdKuYXFDqC2WQX",
+        "title": "#726: Faltou ética a Grêmio e Mirassol? Yuri Alberto pede rescisão do Corinthians!",
+        "date": "2026-12-04",
+        "url": "https://open.spotify.com/episode/7kvaDrv5Uleb0oS5bUR3QK",
         "isNew": true
       }
     },
     {
       "name": "WSJ What's News",
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "The State Going All-In on Data Centers",
-        "date": "2026-12-04",
-        "url": "https://open.spotify.com/episode/3amAe27LfrhwPZKxaC6UPI",
+        "title": "What’s News in Markets: Nvidia Chief Faces Congress, AI Warning Weighs on Crypto, SpaceX and Tesla to Merge?",
+        "date": "2026-12-05",
+        "url": "https://open.spotify.com/episode/2oEBmqq73aaT9tBm5he47m",
         "isNew": true
       }
     },

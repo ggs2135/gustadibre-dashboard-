@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:38:21.942Z",
+  "generatedAt": "2026-12-05T16:04:05.226Z",
   "items": [
     {
       "title": "Modernising Environmental Management in ISA: From Impact Assessment to Adoptive Governance",
@@ -104,6 +104,19 @@
       "date": "2026-12-07",
       "abstract": "International trade is essential to matching rising demand for critical minerals with available supply, but growing concentration, export restrictions, geopolitical tensions, and non-market policies are increasing vulnerabilities in global supply chains. This report examines the implications of these developments for…",
       "link": "https://doi.org/10.1787/78f969ed-en",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Industrial Policy and Critical Minerals: Trade and Investment Dynamics in Asia and the Pacific",
+      "authors": [
+        "Simon J. Evenett",
+        "Fernando Martin",
+        "Ana Elena Sancho"
+      ],
+      "venue": null,
+      "date": "2026-12-01",
+      "abstract": "Economies in Asia and the Pacific are reshaping critical‑mineral supply chains. Using new evidence from trade, foreign direct investment/mergers and acquisitions, and econometric data, this paper shows subsidies work with lags, facilitation works fast, and export controls attract foreign investment only when…",
+      "link": "https://doi.org/10.22617/wps260561-2",
       "source": "OpenAlex"
     },
     {
@@ -213,20 +226,6 @@
       "date": "2026-11-21",
       "abstract": "Energy security has increasingly emerged as a critical dimension of geopolitical power as states seek to secure energy supplies while using resources, infrastructure, markets, and supply chains to advance strategic interests. This study examines energy security as an instrument of geopolitical power, focusing on how…",
       "link": "https://doi.org/10.71317/jgst.2.11.2026.1100",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Path-Dependent Dynamics and Potential Strategic Lock-In in Global Lithium Trade Networks: Evidence from a TERGM",
-      "authors": [
-        "Wei Cui",
-        "Xiangmei Jin",
-        "Dongxue Wu",
-        "Haiyan Cheng"
-      ],
-      "venue": "Systems",
-      "date": "2026-11-20",
-      "abstract": "As the global energy transition accelerates, lithium supply security is increasingly shaped by structural dependence and temporal persistence within interconnected trade networks. Using bilateral trade data on lithium carbonate and lithium hydroxide from 2013 to 2024, this study combines complex network analysis with…",
-      "link": "https://doi.org/10.3390/systems14111503",
       "source": "OpenAlex"
     },
     {

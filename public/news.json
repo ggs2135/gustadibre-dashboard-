@@ -1,54 +1,43 @@
 {
-  "generatedAt": "2026-12-04T15:38:20.376Z",
+  "generatedAt": "2026-12-05T16:04:03.042Z",
   "items": [
     {
-      "headline": "MIWB seeks mining tech innovators for Brazil summit",
-      "summary": "Mining Innovation Without Borders (MIWB) is inviting companies from Canada, Brazil, Chile, Peru and Australia to present at its summit in Brazil. […] The post MIWB seeks mining tech innovators for Brazil summit…",
+      "headline": "Attack on Barrick’s Pakistan site leaves at least 5 dead",
+      "summary": "At least four civilians and one security forces member have been killed and 14 injured after militants stormed a camp at Barrick Mining’s (TSX: ABX,... The post Attack on Barrick’s Pakistan site leaves at least 5 dead…",
       "category": "supply",
-      "minerals": [
-        "Brazil"
-      ],
-      "source": "Canadian Mining Journal",
-      "date": "2026-12-04",
-      "link": "https://www.canadianminingjournal.com/news/miwb-seeks-mining-tech-innovators-for-brazil-summit/"
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-05",
+      "link": "https://www.northernminer.com/news/attack-on-barricks-pakistan-site-leaves-at-least-5-dead/1003898693/"
     },
     {
-      "headline": "London Symposium: Gold to gain from global rearmament",
-      "summary": "LONDON — Rising defence spending and mounting government debt could drive gold prices higher for years to come, says Paul Brink, CEO of Franco-Nevada (TSX:... The post London Symposium: Gold to gain from global…",
+      "headline": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+      "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held…",
+      "category": "supply",
+      "minerals": [],
+      "source": "NPR",
+      "date": "2026-12-05",
+      "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+    },
+    {
+      "headline": "World’s biggest mining companies lose $617 billion in three months as copper joins the rout",
+      "summary": "November took $127 billion off the MINING.COM TOP 50, a 6.2% decline and the third losing month in a row, the longest such run since the end of 2024. The fifty were worth a combined $1.91 trillion at the close on…",
+      "category": "supply",
+      "minerals": [
+        "Copper"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-05",
+      "link": "https://www.mining.com/worlds-biggest-mining-companies-lose-617-billion-in-three-months-as-copper-joins-the-rout/"
+    },
+    {
+      "headline": "London Symposium: Gold to gain from rearmament",
+      "summary": "LONDON — Rising defence spending and mounting government debt could drive gold prices higher for years to come, says Paul Brink, CEO of Franco-Nevada (TSX:... The post London Symposium: Gold to gain from rearmament…",
       "category": "supply",
       "minerals": [],
       "source": "The Northern Miner",
       "date": "2026-12-04",
       "link": "https://www.northernminer.com/news/london-symposium-gold-to-gain-from-global-rearmament/1003898666/"
-    },
-    {
-      "headline": "Santacruz keys on Mexico with Southern Silver deal",
-      "summary": "Santacruz Silver Mining (TSX: SCZ; Nasdaq: SCZM) agreed to buy Southern Silver Exploration (TSXV: SSV; US-OTC: SSVFF) for about $205 million (US$143 million) in stock,... The post Santacruz keys on Mexico with Southern…",
-      "category": "supply",
-      "minerals": [
-        "Silver"
-      ],
-      "source": "The Northern Miner",
-      "date": "2026-12-04",
-      "link": "https://www.northernminer.com/news/santacruz-expands-mexico-push-with-205m-southern-silver-deal/1003898640/"
-    },
-    {
-      "headline": "Gold Fields hits back at Northern Star’s deal claims",
-      "summary": "Gold Fields (JSE, NYSE: GFI) has disputed takeover target Northern Star Resources’ (ASX: NST) account of its attempts to engage with the Australian gold miner’s... The post Gold Fields hits back at Northern Star’s deal…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-04",
-      "link": "https://www.northernminer.com/news/gold-fields-hits-back-at-northern-stars-deal-claims/1003898670/"
-    },
-    {
-      "headline": "Uranium gains ground as battery metals diverge",
-      "summary": "Two U.S. utilities have agreed to buy uranium through 2032 at the spot price on delivery. The deals show how far ahead utilities are buying... The post Uranium gains ground as battery metals diverge appeared first on…",
-      "category": "economic",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-04",
-      "link": "https://www.northernminer.com/analysis/uranium-gains-ground-as-battery-metals-diverge/1003898657/"
     },
     {
       "headline": "BG Gold raises $52.4M in IPO, debuts on TSX",
@@ -58,6 +47,33 @@
       "source": "The Northern Miner",
       "date": "2026-12-04",
       "link": "https://www.northernminer.com/news/bg-gold-raises-52-4m-in-ipo-debuts-on-tsx/1003898635/"
+    },
+    {
+      "headline": "When Congress comes calling for critical minerals companies",
+      "summary": "A letter from Capitol Hill can ask a mining company to save its emails, hand over its financing agreements or explain who helped it secure a federal loan. For companies that received backing from the Trump…",
+      "category": "politics",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-12-04",
+      "link": "https://www.mining.com/when-congress-comes-calling-for-critical-minerals-companies/"
+    },
+    {
+      "headline": "Critical Metals completes pilot plant build at Tanbreez rare earth project in Greenland",
+      "summary": "Critical Metals (Nasdaq: CRML) announced Friday it has completed construction and installation of its proof-of-concept pilot plant and has begun operations at its metallurgical laboratory, as it advances its Tanbreez…",
+      "category": "science",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-12-04",
+      "link": "https://www.mining.com/critical-metals-completes-pilot-plant-build-at-tanbreez-rare-earth-project-in-greenland/"
+    },
+    {
+      "headline": "Uranium gains ground as battery metals diverge",
+      "summary": "Two U.S. utilities have agreed to buy uranium through 2032 at the spot price on delivery. The deals show how far ahead utilities are buying... The post Uranium gains ground as battery metals diverge appeared first on…",
+      "category": "economic",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-04",
+      "link": "https://www.northernminer.com/analysis/uranium-gains-ground-as-battery-metals-diverge/1003898657/"
     },
     {
       "headline": "Investors slash copper bets by $9.7 billion in eight weeks",
