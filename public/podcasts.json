@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T16:04:03.864Z",
+  "generatedAt": "2026-12-06T16:06:46.607Z",
   "shows": [
     {
       "name": "Café da Manhã",
       "showUrl": "https://open.spotify.com/show/6WRTzGhq3uFxMrxHrHh1lo",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
       "latestEpisode": {
         "title": "IA, conselheira amorosa",
         "date": "2026-12-04",
@@ -15,7 +15,7 @@
     {
       "name": "Posse de Bola",
       "showUrl": "https://open.spotify.com/show/5P157mPqe1KiFcrNX56YBz",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
       "latestEpisode": {
         "title": "#726: Faltou ética a Grêmio e Mirassol? Yuri Alberto pede rescisão do Corinthians!",
         "date": "2026-12-04",
@@ -28,32 +28,32 @@
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "What’s News in Markets: Nvidia Chief Faces Congress, AI Warning Weighs on Crypto, SpaceX and Tesla to Merge?",
-        "date": "2026-12-05",
-        "url": "https://open.spotify.com/episode/2oEBmqq73aaT9tBm5he47m",
+        "title": "The Stories Behind Years of Covering Warren Buffett",
+        "date": "2026-12-06",
+        "url": "https://open.spotify.com/episode/6VYXz6ZywaIQHjiPgtjyvB",
         "isNew": true
       }
     },
     {
       "name": "Chain Reaction by ACS",
       "showUrl": "https://open.spotify.com/show/7dSHR4UqvZjX3I9mZ4rBlu",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af46957f9ffdf22624d5fc284",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af46957f9ffdf22624d5fc284",
       "latestEpisode": {
         "title": "Coal, Oil, and the Modern World: The Fuels That Drive Us, Episode 1",
         "date": "2026-12-03",
         "url": "https://open.spotify.com/episode/5Af0VTil6SWoXGVTiBJyaz",
-        "isNew": true
+        "isNew": false
       }
     },
     {
       "name": "Stereo Chemistry",
       "showUrl": "https://open.spotify.com/show/7LuXGgxffat3bQZ5uEHL3i",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a955863cfcb8371ef11f4142a",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a955863cfcb8371ef11f4142a",
       "latestEpisode": {
         "title": "Uncovered: Will Nanomaterials Make Data Centers Cool Enough?",
         "date": "2026-12-03",
         "url": "https://open.spotify.com/episode/37q1Z3281usEpyxAtsDN2h",
-        "isNew": true
+        "isNew": false
       }
     }
   ]

@@ -1,23 +1,36 @@
 {
-  "generatedAt": "2026-12-05T16:04:03.042Z",
+  "generatedAt": "2026-12-06T16:06:45.431Z",
   "items": [
     {
-      "headline": "Attack on Barrick’s Pakistan site leaves at least 5 dead",
-      "summary": "At least four civilians and one security forces member have been killed and 14 injured after militants stormed a camp at Barrick Mining’s (TSX: ABX,... The post Attack on Barrick’s Pakistan site leaves at least 5 dead…",
+      "headline": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+      "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans (Image credit: Arshad…",
+      "category": "supply",
+      "minerals": [
+        "Copper"
+      ],
+      "source": "NPR",
+      "date": "2026-12-06",
+      "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+    },
+    {
+      "headline": "Reko Diq hostage crisis puts Pakistan’s mining security pledge on trial at Barrick’s gate",
+      "summary": "Less than a week after eleven coal miners were killed on a road in Kohlu, Pakistan’s promise to protect its mining sector is being measured again. This time it is inside the fence of the project the promise was largely…",
       "category": "supply",
       "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-12-05",
+      "link": "https://www.mining.com/reko-diq-hostage-crisis-puts-pakistans-mining-security-pledge-on-trial-at-barricks-gate/"
+    },
+    {
+      "headline": "Barrick halts Reko Diq after eight workers killed",
+      "summary": "Barrick Mining (TSX: ABX; NYSE: B) has suspended all operations at its Reko Diq copper-gold project in southwestern Pakistan after eight workers were killed in... The post Barrick halts Reko Diq after eight workers…",
+      "category": "supply",
+      "minerals": [
+        "Copper"
+      ],
       "source": "The Northern Miner",
       "date": "2026-12-05",
       "link": "https://www.northernminer.com/news/attack-on-barricks-pakistan-site-leaves-at-least-5-dead/1003898693/"
-    },
-    {
-      "headline": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-      "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held…",
-      "category": "supply",
-      "minerals": [],
-      "source": "NPR",
-      "date": "2026-12-05",
-      "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
     },
     {
       "headline": "World’s biggest mining companies lose $617 billion in three months as copper joins the rout",
@@ -29,15 +42,6 @@
       "source": "MINING.com",
       "date": "2026-12-05",
       "link": "https://www.mining.com/worlds-biggest-mining-companies-lose-617-billion-in-three-months-as-copper-joins-the-rout/"
-    },
-    {
-      "headline": "London Symposium: Gold to gain from rearmament",
-      "summary": "LONDON — Rising defence spending and mounting government debt could drive gold prices higher for years to come, says Paul Brink, CEO of Franco-Nevada (TSX:... The post London Symposium: Gold to gain from rearmament…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-04",
-      "link": "https://www.northernminer.com/news/london-symposium-gold-to-gain-from-global-rearmament/1003898666/"
     },
     {
       "headline": "BG Gold raises $52.4M in IPO, debuts on TSX",

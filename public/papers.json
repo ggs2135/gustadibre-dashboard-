@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:04:05.226Z",
+  "generatedAt": "2026-12-06T16:06:47.803Z",
   "items": [
     {
       "title": "Modernising Environmental Management in ISA: From Impact Assessment to Adoptive Governance",
@@ -104,6 +104,19 @@
       "date": "2026-12-07",
       "abstract": "International trade is essential to matching rising demand for critical minerals with available supply, but growing concentration, export restrictions, geopolitical tensions, and non-market policies are increasing vulnerabilities in global supply chains. This report examines the implications of these developments for…",
       "link": "https://doi.org/10.1787/78f969ed-en",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Global responsibility and governance of nickel mining in Indonesia under the sustainable development goals",
+      "authors": [
+        "Arini Dyah Sarashwati",
+        "Tarsisius Murwadji",
+        "Enni Soerjati Priowirjanto"
+      ],
+      "venue": "Discover Sustainability",
+      "date": "2026-12-05",
+      "abstract": "Nickel has emerged as a critical mineral in the global energy transition, shifting from a conventional industrial input to an essential component in lithium-ion battery production. Indonesia holds approximately 42% of global nickel reserves and has implemented an aggressive downstream industrial strategy, including…",
+      "link": "https://doi.org/10.1007/s43621-026-04972-2",
       "source": "OpenAlex"
     },
     {
@@ -212,20 +225,6 @@
       "date": "2026-11-21",
       "abstract": "Energy systems sit at the centre of many of the pressures that make up the contemporary polycrisis. Fossil-fuel combustion drives climate change and most outdoor air pollution; dependence on imported fuels transmits price and supply shocks into food, debt and household budgets; and the absence of affordable, reliable…",
       "link": "https://doi.org/10.5281/zenodo.24707960",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Energy Security as an Instrument of Geopolitical Power: Energy Dependence, Strategic Leverage, and the Politics of Resilience",
-      "authors": [
-        "Khalid Iqbal Sandhu",
-        "Sohail Aziz",
-        "Muhammad Ali",
-        "Waseem Haider"
-      ],
-      "venue": "Journal of Global Social Transformation",
-      "date": "2026-11-21",
-      "abstract": "Energy security has increasingly emerged as a critical dimension of geopolitical power as states seek to secure energy supplies while using resources, infrastructure, markets, and supply chains to advance strategic interests. This study examines energy security as an instrument of geopolitical power, focusing on how…",
-      "link": "https://doi.org/10.71317/jgst.2.11.2026.1100",
       "source": "OpenAlex"
     },
     {
