@@ -1,103 +1,63 @@
 {
-  "generatedAt": "2026-12-06T16:06:45.431Z",
+  "generatedAt": "2026-12-07T20:28:15.245Z",
   "items": [
     {
-      "headline": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-      "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans (Image credit: Arshad…",
-      "category": "supply",
-      "minerals": [
-        "Copper"
-      ],
-      "source": "NPR",
-      "date": "2026-12-06",
-      "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
-    },
-    {
-      "headline": "Reko Diq hostage crisis puts Pakistan’s mining security pledge on trial at Barrick’s gate",
-      "summary": "Less than a week after eleven coal miners were killed on a road in Kohlu, Pakistan’s promise to protect its mining sector is being measured again. This time it is inside the fence of the project the promise was largely…",
-      "category": "supply",
-      "minerals": [],
-      "source": "MINING.com",
-      "date": "2026-12-05",
-      "link": "https://www.mining.com/reko-diq-hostage-crisis-puts-pakistans-mining-security-pledge-on-trial-at-barricks-gate/"
-    },
-    {
-      "headline": "Barrick halts Reko Diq after eight workers killed",
-      "summary": "Barrick Mining (TSX: ABX; NYSE: B) has suspended all operations at its Reko Diq copper-gold project in southwestern Pakistan after eight workers were killed in... The post Barrick halts Reko Diq after eight workers…",
+      "headline": "Barrick attack followed weeks of mounting threats to Pakistan miners",
+      "summary": "The deadly attack on Barrick Mining’s (TSX: ABX; NYSE: B) Reko Diq copper-gold project in Pakistan followed weeks of increasing violence against the mining industry,... The post Barrick attack followed weeks of…",
       "category": "supply",
       "minerals": [
         "Copper"
       ],
       "source": "The Northern Miner",
-      "date": "2026-12-05",
-      "link": "https://www.northernminer.com/news/attack-on-barricks-pakistan-site-leaves-at-least-5-dead/1003898693/"
+      "date": "2026-12-07",
+      "link": "https://www.northernminer.com/news/barrick-attack-followed-weeks-of-mounting-threats-to-pakistan-miners/1003898747/"
     },
     {
-      "headline": "World’s biggest mining companies lose $617 billion in three months as copper joins the rout",
-      "summary": "November took $127 billion off the MINING.COM TOP 50, a 6.2% decline and the third losing month in a row, the longest such run since the end of 2024. The fifty were worth a combined $1.91 trillion at the close on…",
+      "headline": "IMII, Mitacs ink MOU to support Sask. workforce development",
+      "summary": "The International Minerals Innovation Institute (IMII) and Mitacs have signed a Memorandum of Understanding (MOU) aimed at advancing applied research, innovation and […] The post IMII, Mitacs ink MOU to support Sask.…",
       "category": "supply",
-      "minerals": [
-        "Copper"
-      ],
-      "source": "MINING.com",
-      "date": "2026-12-05",
-      "link": "https://www.mining.com/worlds-biggest-mining-companies-lose-617-billion-in-three-months-as-copper-joins-the-rout/"
-    },
-    {
-      "headline": "BG Gold raises $52.4M in IPO, debuts on TSX",
-      "summary": "BG Gold (TSX: BGG) has raised $52.4 million (US$36.8 million) in its initial public offering (IPO) to advance its Whale Cove gold project in Nunavut.... The post BG Gold raises $52.4M in IPO, debuts on TSX appeared…",
-      "category": "funding",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-04",
-      "link": "https://www.northernminer.com/news/bg-gold-raises-52-4m-in-ipo-debuts-on-tsx/1003898635/"
-    },
-    {
-      "headline": "When Congress comes calling for critical minerals companies",
-      "summary": "A letter from Capitol Hill can ask a mining company to save its emails, hand over its financing agreements or explain who helped it secure a federal loan. For companies that received backing from the Trump…",
-      "category": "politics",
-      "minerals": [],
-      "source": "MINING.com",
-      "date": "2026-12-04",
-      "link": "https://www.mining.com/when-congress-comes-calling-for-critical-minerals-companies/"
-    },
-    {
-      "headline": "Critical Metals completes pilot plant build at Tanbreez rare earth project in Greenland",
-      "summary": "Critical Metals (Nasdaq: CRML) announced Friday it has completed construction and installation of its proof-of-concept pilot plant and has begun operations at its metallurgical laboratory, as it advances its Tanbreez…",
-      "category": "science",
-      "minerals": [],
-      "source": "MINING.com",
-      "date": "2026-12-04",
-      "link": "https://www.mining.com/critical-metals-completes-pilot-plant-build-at-tanbreez-rare-earth-project-in-greenland/"
-    },
-    {
-      "headline": "Uranium gains ground as battery metals diverge",
-      "summary": "Two U.S. utilities have agreed to buy uranium through 2032 at the spot price on delivery. The deals show how far ahead utilities are buying... The post Uranium gains ground as battery metals diverge appeared first on…",
-      "category": "economic",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-04",
-      "link": "https://www.northernminer.com/analysis/uranium-gains-ground-as-battery-metals-diverge/1003898657/"
-    },
-    {
-      "headline": "Investors slash copper bets by $9.7 billion in eight weeks",
-      "summary": "Investment funds have unwound more than two-thirds of their largest financial bet on copper in two decades as prices for the industrial metal retreated, a new report found. Net exposure to copper futures on New York’s…",
-      "category": "economic",
-      "minerals": [
-        "Copper"
-      ],
-      "source": "MINING.com",
-      "date": "2026-12-04",
-      "link": "https://www.mining.com/investors-slash-copper-bets-by-9-7-billion-in-eight-weeks/"
-    },
-    {
-      "headline": "BG Gold raises $52.4M in IPO, begins TSX trading",
-      "summary": "BG Gold has raised $52.4 million (US$36.75 million) in its initial public offering (IPO) and began trading Thursday on the Toronto Stock […] The post BG Gold raises $52.4M in IPO, begins TSX trading appeared first on…",
-      "category": "funding",
       "minerals": [],
       "source": "Canadian Mining Journal",
-      "date": "2026-12-03",
-      "link": "https://www.canadianminingjournal.com/news/bg-gold-raises-52-4m-in-ipo-begins-tsx-trading/"
+      "date": "2026-12-07",
+      "link": "https://www.canadianminingjournal.com/news/imii-mitacs-ink-mou-to-support-sask-workforce-development/"
+    },
+    {
+      "headline": "Rio Tinto unveils $26 million-plus environmental strategy for Pilbara",
+      "summary": "After 60 years of mining in Western Australia’s iron ore heartland, the miner aims to protect and restore the environment over the mining lifecycle. The post Rio Tinto unveils $26 million-plus environmental strategy…",
+      "category": "supply",
+      "minerals": [],
+      "source": "Canadian Mining Journal",
+      "date": "2026-12-07",
+      "link": "https://www.canadianminingjournal.com/news/rio-tinto-unveils-26-million-plus-environmental-strategy-for-pilbara/"
+    },
+    {
+      "headline": "Burkina Faso withdraws from EITI, creates its own oversight body",
+      "summary": "Burkina Faso announced Thursday that it is withdrawing from the Extractive Industries Transparency Initiative (EITI), a global standard that promotes accountability and […] The post Burkina Faso withdraws from EITI,…",
+      "category": "supply",
+      "minerals": [],
+      "source": "Canadian Mining Journal",
+      "date": "2026-12-07",
+      "link": "https://www.canadianminingjournal.com/news/burkina-faso-withdraws-from-eiti-creates-its-own-oversight-body/"
+    },
+    {
+      "headline": "China’s minerals grip looks hard to break in 2027",
+      "summary": "China is likely to retain its grip on key mineral supply chains in 2027 as efforts to build alternatives confront a problem that trade deals... The post China’s minerals grip looks hard to break in 2027 appeared first…",
+      "category": "politics",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-07",
+      "link": "https://www.northernminer.com/commodities-markets/chinas-minerals-grip-looks-hard-to-break-in-2027/1003898715/"
+    },
+    {
+      "headline": "London Symposium: Ontario taps mining tech boom",
+      "summary": "LONDON – Ontario is courting mining technology investment as Canadian venture capital firm Evok Innovations nears the first close of a planned $500-million (US$400-million) fund.... The post London Symposium: Ontario…",
+      "category": "funding",
+      "minerals": [
+        "Venture capital"
+      ],
+      "source": "The Northern Miner",
+      "date": "2026-12-07",
+      "link": "https://www.northernminer.com/news/london-symposium-ontario-taps-mining-tech-boom/1003898704/"
     }
   ]
 }

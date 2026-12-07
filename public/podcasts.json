@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-06T16:06:46.607Z",
+  "generatedAt": "2026-12-07T20:28:16.498Z",
   "shows": [
     {
       "name": "Café da Manhã",
       "showUrl": "https://open.spotify.com/show/6WRTzGhq3uFxMrxHrHh1lo",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
       "latestEpisode": {
-        "title": "IA, conselheira amorosa",
-        "date": "2026-12-04",
-        "url": "https://open.spotify.com/episode/4gpS7YqCX5WZKgkIJ2uGbb",
+        "title": "O que leva os jovens para as ruas",
+        "date": "2026-12-07",
+        "url": "https://open.spotify.com/episode/1VhqQan0ATn0J9DJV58IKU",
         "isNew": true
       }
     },
     {
       "name": "Posse de Bola",
       "showUrl": "https://open.spotify.com/show/5P157mPqe1KiFcrNX56YBz",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
       "latestEpisode": {
-        "title": "#726: Faltou ética a Grêmio e Mirassol? Yuri Alberto pede rescisão do Corinthians!",
-        "date": "2026-12-04",
-        "url": "https://open.spotify.com/episode/7kvaDrv5Uleb0oS5bUR3QK",
+        "title": "#728: Palmeiras chega como para o Mundial após o título da Copa do Brasil?",
+        "date": "2026-12-07",
+        "url": "https://open.spotify.com/episode/77THgiTPmXXT1Pks6jXT6F",
         "isNew": true
       }
     },
     {
       "name": "WSJ What's News",
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "The Stories Behind Years of Covering Warren Buffett",
-        "date": "2026-12-06",
-        "url": "https://open.spotify.com/episode/6VYXz6ZywaIQHjiPgtjyvB",
+        "title": "The End of the Road for Netanyahu?",
+        "date": "2026-12-07",
+        "url": "https://open.spotify.com/episode/1A1xC5ASGh002e2Al82woh",
         "isNew": true
       }
     },
@@ -48,7 +48,7 @@
     {
       "name": "Stereo Chemistry",
       "showUrl": "https://open.spotify.com/show/7LuXGgxffat3bQZ5uEHL3i",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a955863cfcb8371ef11f4142a",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a955863cfcb8371ef11f4142a",
       "latestEpisode": {
         "title": "Uncovered: Will Nanomaterials Make Data Centers Cool Enough?",
         "date": "2026-12-03",
