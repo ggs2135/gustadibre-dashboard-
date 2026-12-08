@@ -1,52 +1,43 @@
 {
-  "generatedAt": "2026-12-07T20:28:15.245Z",
+  "generatedAt": "2026-12-08T19:16:31.465Z",
   "items": [
     {
-      "headline": "Barrick attack followed weeks of mounting threats to Pakistan miners",
-      "summary": "The deadly attack on Barrick Mining’s (TSX: ABX; NYSE: B) Reko Diq copper-gold project in Pakistan followed weeks of increasing violence against the mining industry,... The post Barrick attack followed weeks of…",
+      "headline": "Glencore commits $400M to Quebec’s Horne smelter",
+      "summary": "Glencore (LSE: GLEN; US-OTC: GLNCY) unveiled plans to spend about $400 million (US$282 million) to cut emissions at Quebec’s Horne smelter, six months after the... The post Glencore commits $400M to Quebec’s Horne…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-08",
+      "link": "https://www.northernminer.com/news/glencore-commits-400m-to-quebecs-horne-smelter/1003898794/"
+    },
+    {
+      "headline": "Eldorado ships first Skouries copper-gold concentrate to Bulgaria",
+      "summary": "Eldorado Gold (TSX: ELD, NYSE: EGO) has commenced shipments of copper-gold concentrate from its Skouries mine in northern Greece to a European […] The post Eldorado ships first Skouries copper-gold concentrate to…",
       "category": "supply",
       "minerals": [
         "Copper"
       ],
-      "source": "The Northern Miner",
-      "date": "2026-12-07",
-      "link": "https://www.northernminer.com/news/barrick-attack-followed-weeks-of-mounting-threats-to-pakistan-miners/1003898747/"
+      "source": "Canadian Mining Journal",
+      "date": "2026-12-08",
+      "link": "https://www.canadianminingjournal.com/news/eldorado-ships-first-skouries-copper-gold-concentrate-to-bulgaria/"
     },
     {
-      "headline": "IMII, Mitacs ink MOU to support Sask. workforce development",
-      "summary": "The International Minerals Innovation Institute (IMII) and Mitacs have signed a Memorandum of Understanding (MOU) aimed at advancing applied research, innovation and […] The post IMII, Mitacs ink MOU to support Sask.…",
+      "headline": "Hycroft selects POX processing for sulfide resource",
+      "summary": "Hycroft Mining (Nasdaq: HYMC) announced it will use pressure oxidation (POX) as its processing method for the Hycroft Mine’s sulfide resource in […] The post Hycroft selects POX processing for sulfide resource appeared…",
       "category": "supply",
       "minerals": [],
       "source": "Canadian Mining Journal",
-      "date": "2026-12-07",
-      "link": "https://www.canadianminingjournal.com/news/imii-mitacs-ink-mou-to-support-sask-workforce-development/"
+      "date": "2026-12-08",
+      "link": "https://www.canadianminingjournal.com/news/hycroft-selects-pox-processing-for-sulfide-resource/"
     },
     {
-      "headline": "Rio Tinto unveils $26 million-plus environmental strategy for Pilbara",
-      "summary": "After 60 years of mining in Western Australia’s iron ore heartland, the miner aims to protect and restore the environment over the mining lifecycle. The post Rio Tinto unveils $26 million-plus environmental strategy…",
+      "headline": "Goldsky lifts Barsele’s inferred gold ounces by 52%",
+      "summary": "Goldsky Resources (TSXV: GSKR; US-OTC: GSKRF) has increased inferred contained gold by 52% and indicated ounces by 11% at its Barsele project […] The post Goldsky lifts Barsele’s inferred gold ounces by 52% appeared…",
       "category": "supply",
       "minerals": [],
       "source": "Canadian Mining Journal",
-      "date": "2026-12-07",
-      "link": "https://www.canadianminingjournal.com/news/rio-tinto-unveils-26-million-plus-environmental-strategy-for-pilbara/"
-    },
-    {
-      "headline": "Burkina Faso withdraws from EITI, creates its own oversight body",
-      "summary": "Burkina Faso announced Thursday that it is withdrawing from the Extractive Industries Transparency Initiative (EITI), a global standard that promotes accountability and […] The post Burkina Faso withdraws from EITI,…",
-      "category": "supply",
-      "minerals": [],
-      "source": "Canadian Mining Journal",
-      "date": "2026-12-07",
-      "link": "https://www.canadianminingjournal.com/news/burkina-faso-withdraws-from-eiti-creates-its-own-oversight-body/"
-    },
-    {
-      "headline": "China’s minerals grip looks hard to break in 2027",
-      "summary": "China is likely to retain its grip on key mineral supply chains in 2027 as efforts to build alternatives confront a problem that trade deals... The post China’s minerals grip looks hard to break in 2027 appeared first…",
-      "category": "politics",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-07",
-      "link": "https://www.northernminer.com/commodities-markets/chinas-minerals-grip-looks-hard-to-break-in-2027/1003898715/"
+      "date": "2026-12-08",
+      "link": "https://www.canadianminingjournal.com/news/goldsky-lifts-barseles-inferred-gold-ounces-by-52/"
     },
     {
       "headline": "London Symposium: Ontario taps mining tech boom",
@@ -58,6 +49,15 @@
       "source": "The Northern Miner",
       "date": "2026-12-07",
       "link": "https://www.northernminer.com/news/london-symposium-ontario-taps-mining-tech-boom/1003898704/"
+    },
+    {
+      "headline": "China’s minerals grip looks hard to break in 2027",
+      "summary": "China is likely to retain its grip on key mineral supply chains in 2027 as efforts to build alternatives confront a problem that trade deals... The post China’s minerals grip looks hard to break in 2027 appeared first…",
+      "category": "politics",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-07",
+      "link": "https://www.northernminer.com/commodities-markets/chinas-minerals-grip-looks-hard-to-break-in-2027/1003898715/"
     }
   ]
 }

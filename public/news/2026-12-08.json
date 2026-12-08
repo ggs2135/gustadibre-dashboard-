@@ -1,0 +1,63 @@
+{
+  "generatedAt": "2026-12-08T19:16:31.465Z",
+  "items": [
+    {
+      "headline": "Glencore commits $400M to Quebec’s Horne smelter",
+      "summary": "Glencore (LSE: GLEN; US-OTC: GLNCY) unveiled plans to spend about $400 million (US$282 million) to cut emissions at Quebec’s Horne smelter, six months after the... The post Glencore commits $400M to Quebec’s Horne…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-08",
+      "link": "https://www.northernminer.com/news/glencore-commits-400m-to-quebecs-horne-smelter/1003898794/"
+    },
+    {
+      "headline": "Eldorado ships first Skouries copper-gold concentrate to Bulgaria",
+      "summary": "Eldorado Gold (TSX: ELD, NYSE: EGO) has commenced shipments of copper-gold concentrate from its Skouries mine in northern Greece to a European […] The post Eldorado ships first Skouries copper-gold concentrate to…",
+      "category": "supply",
+      "minerals": [
+        "Copper"
+      ],
+      "source": "Canadian Mining Journal",
+      "date": "2026-12-08",
+      "link": "https://www.canadianminingjournal.com/news/eldorado-ships-first-skouries-copper-gold-concentrate-to-bulgaria/"
+    },
+    {
+      "headline": "Hycroft selects POX processing for sulfide resource",
+      "summary": "Hycroft Mining (Nasdaq: HYMC) announced it will use pressure oxidation (POX) as its processing method for the Hycroft Mine’s sulfide resource in […] The post Hycroft selects POX processing for sulfide resource appeared…",
+      "category": "supply",
+      "minerals": [],
+      "source": "Canadian Mining Journal",
+      "date": "2026-12-08",
+      "link": "https://www.canadianminingjournal.com/news/hycroft-selects-pox-processing-for-sulfide-resource/"
+    },
+    {
+      "headline": "Goldsky lifts Barsele’s inferred gold ounces by 52%",
+      "summary": "Goldsky Resources (TSXV: GSKR; US-OTC: GSKRF) has increased inferred contained gold by 52% and indicated ounces by 11% at its Barsele project […] The post Goldsky lifts Barsele’s inferred gold ounces by 52% appeared…",
+      "category": "supply",
+      "minerals": [],
+      "source": "Canadian Mining Journal",
+      "date": "2026-12-08",
+      "link": "https://www.canadianminingjournal.com/news/goldsky-lifts-barseles-inferred-gold-ounces-by-52/"
+    },
+    {
+      "headline": "London Symposium: Ontario taps mining tech boom",
+      "summary": "LONDON – Ontario is courting mining technology investment as Canadian venture capital firm Evok Innovations nears the first close of a planned $500-million (US$400-million) fund.... The post London Symposium: Ontario…",
+      "category": "funding",
+      "minerals": [
+        "Venture capital"
+      ],
+      "source": "The Northern Miner",
+      "date": "2026-12-07",
+      "link": "https://www.northernminer.com/news/london-symposium-ontario-taps-mining-tech-boom/1003898704/"
+    },
+    {
+      "headline": "China’s minerals grip looks hard to break in 2027",
+      "summary": "China is likely to retain its grip on key mineral supply chains in 2027 as efforts to build alternatives confront a problem that trade deals... The post China’s minerals grip looks hard to break in 2027 appeared first…",
+      "category": "politics",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-07",
+      "link": "https://www.northernminer.com/commodities-markets/chinas-minerals-grip-looks-hard-to-break-in-2027/1003898715/"
+    }
+  ]
+}
