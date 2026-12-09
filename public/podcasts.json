@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-08T19:16:32.289Z",
+  "generatedAt": "2026-12-09T21:59:17.723Z",
   "shows": [
     {
       "name": "Café da Manhã",
       "showUrl": "https://open.spotify.com/show/6WRTzGhq3uFxMrxHrHh1lo",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
       "latestEpisode": {
-        "title": "O pacote fiscal de R$ 100 bilhões",
-        "date": "2026-12-08",
-        "url": "https://open.spotify.com/episode/7t5nlj0wL48yaOGynIEvtp",
+        "title": "A extrema direita de volta ao poder na Alemanha",
+        "date": "2026-12-09",
+        "url": "https://open.spotify.com/episode/43dbDnWe6XlM0gZ3Flsm1X",
         "isNew": true
       }
     },
     {
       "name": "Posse de Bola",
       "showUrl": "https://open.spotify.com/show/5P157mPqe1KiFcrNX56YBz",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
       "latestEpisode": {
         "title": "#728: Palmeiras chega como para o Mundial após o título da Copa do Brasil?",
         "date": "2026-12-07",
@@ -28,9 +28,9 @@
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
       "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "Another Government Shutdown Looms",
-        "date": "2026-12-08",
-        "url": "https://open.spotify.com/episode/2RUSwl9i64nFJqoCxrVQe6",
+        "title": "It’s Fed Day. Don’t Hold Your Breath",
+        "date": "2026-12-09",
+        "url": "https://open.spotify.com/episode/6QzeMf0r62fblvRd2nL71L",
         "isNew": true
       }
     },
@@ -48,7 +48,7 @@
     {
       "name": "Stereo Chemistry",
       "showUrl": "https://open.spotify.com/show/7LuXGgxffat3bQZ5uEHL3i",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a955863cfcb8371ef11f4142a",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a955863cfcb8371ef11f4142a",
       "latestEpisode": {
         "title": "Uncovered: Will Nanomaterials Make Data Centers Cool Enough?",
         "date": "2026-12-03",

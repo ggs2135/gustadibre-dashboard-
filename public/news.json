@@ -1,63 +1,105 @@
 {
-  "generatedAt": "2026-12-08T19:16:31.465Z",
+  "generatedAt": "2026-12-09T21:59:16.573Z",
   "items": [
     {
-      "headline": "Glencore commits $400M to Quebec’s Horne smelter",
-      "summary": "Glencore (LSE: GLEN; US-OTC: GLNCY) unveiled plans to spend about $400 million (US$282 million) to cut emissions at Quebec’s Horne smelter, six months after the... The post Glencore commits $400M to Quebec’s Horne…",
+      "headline": "NWT premier urges swift action on mining roads",
+      "summary": "The Northwest Territories must move quickly to capitalize on Ottawa’s push to develop northern infrastructure amid constraints imposed by short construction seasons and limited territorial... The post NWT premier urges…",
       "category": "supply",
       "minerals": [],
       "source": "The Northern Miner",
-      "date": "2026-12-08",
-      "link": "https://www.northernminer.com/news/glencore-commits-400m-to-quebecs-horne-smelter/1003898794/"
+      "date": "2026-12-09",
+      "link": "https://www.northernminer.com/news/nwt-premier-urges-swift-action-on-roads-to-mineral-riches/1003898896/"
     },
     {
-      "headline": "Eldorado ships first Skouries copper-gold concentrate to Bulgaria",
-      "summary": "Eldorado Gold (TSX: ELD, NYSE: EGO) has commenced shipments of copper-gold concentrate from its Skouries mine in northern Greece to a European […] The post Eldorado ships first Skouries copper-gold concentrate to…",
+      "headline": "Lundin Gold approves $300M Fruta del Norte expansion",
+      "summary": "Lundin Gold (TSX, Nasdaq Stockholm: LUG; US-OTC: LUGDF) plans to spend $300 million (C$428 million) to expand its Fruta del Norte mine in southeastern Ecuador... The post Lundin Gold approves $300M Fruta del Norte…",
       "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-09",
+      "link": "https://www.northernminer.com/news/lundin-gold-approves-300m-fruta-del-norte-expansion/1003898837/"
+    },
+    {
+      "headline": "Spotlight: Projects nearing milestones in 2027",
+      "summary": "A first gold pour, a construction decision or progress on a deep shaft can change a developer’s prospects. These four projects face important milestones in... The post Spotlight: Projects nearing milestones in 2027…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-09",
+      "link": "https://www.northernminer.com/stock-markets-investing/spotlight-on-the-cusp-in-2027/1003898787/"
+    },
+    {
+      "headline": "London Symposium: Pension funds court Agnico Eagle",
+      "summary": "LONDON, UK – Canadian pension funds are approaching Agnico Eagle Mines (TSX, NYSE: AEM) about investing in its emerging critical minerals business after years of... The post London Symposium: Pension funds court Agnico…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-09",
+      "link": "https://www.northernminer.com/news/london-symposium-canadian-pension-funds-court-agnico-eagle/1003898843/"
+    },
+    {
+      "headline": "Indonesia’s Prabowo launches battery cell plant backed by CATL consortium",
+      "summary": "Indonesian President Prabowo Subianto launched operations at an electric vehicle battery cell plant in a ceremony on Wednesday and broke ground on battery material projects owned by a consortium of Indonesian state…",
+      "category": "funding",
+      "minerals": [],
+      "source": "MINING.com — Battery Metals",
+      "date": "2026-12-09",
+      "link": "https://www.mining.com/web/indonesias-prabowo-launches-battery-cell-plant-backed-by-catl-consortium/"
+    },
+    {
+      "headline": "EU export ban on battery waste to non-OECD countries takes effect",
+      "summary": "The European Union’s ban on exporting battery recycling waste — so-called black mass — to non-OECD countries went into effect on Wednesday, the European Commission said. “As demand for batteries grows, so does the need…",
+      "category": "politics",
+      "minerals": [
+        "Recycling"
+      ],
+      "source": "MINING.com — Battery Metals",
+      "date": "2026-12-09",
+      "link": "https://www.mining.com/web/eu-export-ban-on-battery-waste-to-non-oecd-countries-takes-effect/"
+    },
+    {
+      "headline": "Chile courts China Minmetals to boost mineral refining",
+      "summary": "Chile is seeking investment from China Minmetals to expand domestic mineral processing and modernize its mining industry as declining copper production threatens the country’s economic growth. Chilean Senate President…",
+      "category": "politics",
       "minerals": [
         "Copper"
       ],
-      "source": "Canadian Mining Journal",
-      "date": "2026-12-08",
-      "link": "https://www.canadianminingjournal.com/news/eldorado-ships-first-skouries-copper-gold-concentrate-to-bulgaria/"
+      "source": "MINING.com",
+      "date": "2026-12-09",
+      "link": "https://www.mining.com/chile-courts-china-minmetals-to-boost-mineral-refining/"
     },
     {
-      "headline": "Hycroft selects POX processing for sulfide resource",
-      "summary": "Hycroft Mining (Nasdaq: HYMC) announced it will use pressure oxidation (POX) as its processing method for the Hycroft Mine’s sulfide resource in […] The post Hycroft selects POX processing for sulfide resource appeared…",
-      "category": "supply",
-      "minerals": [],
-      "source": "Canadian Mining Journal",
-      "date": "2026-12-08",
-      "link": "https://www.canadianminingjournal.com/news/hycroft-selects-pox-processing-for-sulfide-resource/"
-    },
-    {
-      "headline": "Goldsky lifts Barsele’s inferred gold ounces by 52%",
-      "summary": "Goldsky Resources (TSXV: GSKR; US-OTC: GSKRF) has increased inferred contained gold by 52% and indicated ounces by 11% at its Barsele project […] The post Goldsky lifts Barsele’s inferred gold ounces by 52% appeared…",
-      "category": "supply",
-      "minerals": [],
-      "source": "Canadian Mining Journal",
-      "date": "2026-12-08",
-      "link": "https://www.canadianminingjournal.com/news/goldsky-lifts-barseles-inferred-gold-ounces-by-52/"
-    },
-    {
-      "headline": "London Symposium: Ontario taps mining tech boom",
-      "summary": "LONDON – Ontario is courting mining technology investment as Canadian venture capital firm Evok Innovations nears the first close of a planned $500-million (US$400-million) fund.... The post London Symposium: Ontario…",
+      "headline": "Rio Tinto invests $2.9B to extend Kennecott copper mine life",
+      "summary": "Rio Tinto (ASX: RIO) said Wednesday it will invest $2.9 billion over nine years to extend the life of its Kennecott copper operations in Utah to at least 2041, unlocking 2 million tonnes of copper equivalent…",
       "category": "funding",
       "minerals": [
-        "Venture capital"
+        "Copper"
       ],
-      "source": "The Northern Miner",
-      "date": "2026-12-07",
-      "link": "https://www.northernminer.com/news/london-symposium-ontario-taps-mining-tech-boom/1003898704/"
+      "source": "MINING.com",
+      "date": "2026-12-08",
+      "link": "https://www.mining.com/rio-tinto-invests-2-9b-to-extend-kennecott-copper-mine-life/"
     },
     {
-      "headline": "China’s minerals grip looks hard to break in 2027",
-      "summary": "China is likely to retain its grip on key mineral supply chains in 2027 as efforts to build alternatives confront a problem that trade deals... The post China’s minerals grip looks hard to break in 2027 appeared first…",
-      "category": "politics",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-07",
-      "link": "https://www.northernminer.com/commodities-markets/chinas-minerals-grip-looks-hard-to-break-in-2027/1003898715/"
+      "headline": "EU names Norway’s Fen rare earths project strategic",
+      "summary": "The European Union has granted strategic status to Rare Earths Norway ’s Fen project, a proposed mine and processing operation that could supply European magnet makers and reduce their reliance on China. Fen, in…",
+      "category": "funding",
+      "minerals": [
+        "Rare earths"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-08",
+      "link": "https://www.mining.com/eu-names-norways-fen-rare-earths-project-strategic/"
+    },
+    {
+      "headline": "EXIM ups potential financing for HyProMag’s Texas rare earth recycling plant to $144 million",
+      "summary": "HyProMag USA announced that the Export-Import Bank of the United States (EXIM) has renewed and updated its previously issued finance Letter of Interest in support of the company’s Texas rare earth magnet recycling and…",
+      "category": "science",
+      "minerals": [
+        "Recycling"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-08",
+      "link": "https://www.mining.com/exim-ups-potential-financing-for-hypromags-texas-are-earth-magnet-recycling-plant-to-144-million/"
     }
   ]
 }
