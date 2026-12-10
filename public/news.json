@@ -1,105 +1,105 @@
 {
-  "generatedAt": "2026-12-09T21:59:16.573Z",
+  "generatedAt": "2026-12-10T23:43:31.521Z",
   "items": [
     {
-      "headline": "NWT premier urges swift action on mining roads",
-      "summary": "The Northwest Territories must move quickly to capitalize on Ottawa’s push to develop northern infrastructure amid constraints imposed by short construction seasons and limited territorial... The post NWT premier urges…",
+      "headline": "G7 widens minerals push, eyes price floors: Hodgson",
+      "summary": "The Group of Seven and its allies have set targets to reduce their dependence on outside suppliers of gallium and tungsten as they widen efforts... The post G7 widens minerals push, eyes price floors: Hodgson appeared…",
       "category": "supply",
-      "minerals": [],
+      "minerals": [
+        "Gallium"
+      ],
       "source": "The Northern Miner",
-      "date": "2026-12-09",
-      "link": "https://www.northernminer.com/news/nwt-premier-urges-swift-action-on-roads-to-mineral-riches/1003898896/"
+      "date": "2026-12-10",
+      "link": "https://www.northernminer.com/news/g7-widens-minerals-push-eyes-price-floors-hodgson/1003898923/"
     },
     {
-      "headline": "Lundin Gold approves $300M Fruta del Norte expansion",
-      "summary": "Lundin Gold (TSX, Nasdaq Stockholm: LUG; US-OTC: LUGDF) plans to spend $300 million (C$428 million) to expand its Fruta del Norte mine in southeastern Ecuador... The post Lundin Gold approves $300M Fruta del Norte…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-09",
-      "link": "https://www.northernminer.com/news/lundin-gold-approves-300m-fruta-del-norte-expansion/1003898837/"
-    },
-    {
-      "headline": "Spotlight: Projects nearing milestones in 2027",
-      "summary": "A first gold pour, a construction decision or progress on a deep shaft can change a developer’s prospects. These four projects face important milestones in... The post Spotlight: Projects nearing milestones in 2027…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-09",
-      "link": "https://www.northernminer.com/stock-markets-investing/spotlight-on-the-cusp-in-2027/1003898787/"
-    },
-    {
-      "headline": "London Symposium: Pension funds court Agnico Eagle",
-      "summary": "LONDON, UK – Canadian pension funds are approaching Agnico Eagle Mines (TSX, NYSE: AEM) about investing in its emerging critical minerals business after years of... The post London Symposium: Pension funds court Agnico…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-09",
-      "link": "https://www.northernminer.com/news/london-symposium-canadian-pension-funds-court-agnico-eagle/1003898843/"
-    },
-    {
-      "headline": "Indonesia’s Prabowo launches battery cell plant backed by CATL consortium",
-      "summary": "Indonesian President Prabowo Subianto launched operations at an electric vehicle battery cell plant in a ceremony on Wednesday and broke ground on battery material projects owned by a consortium of Indonesian state…",
+      "headline": "Aquitaine targets $100M IPO for French gold",
+      "summary": "Aquitaine Metals is seeking $100 million (US$70 million) in a Canadian initial public offering (IPO) to step up drilling in a southwestern French gold district... The post Aquitaine targets $100M IPO for French gold…",
       "category": "funding",
       "minerals": [],
-      "source": "MINING.com — Battery Metals",
-      "date": "2026-12-09",
-      "link": "https://www.mining.com/web/indonesias-prabowo-launches-battery-cell-plant-backed-by-catl-consortium/"
+      "source": "The Northern Miner",
+      "date": "2026-12-10",
+      "link": "https://www.northernminer.com/news/aquitaine-targets-100m-ipo-for-french-gold/1003902917/"
     },
     {
-      "headline": "EU export ban on battery waste to non-OECD countries takes effect",
-      "summary": "The European Union’s ban on exporting battery recycling waste — so-called black mass — to non-OECD countries went into effect on Wednesday, the European Commission said. “As demand for batteries grows, so does the need…",
-      "category": "politics",
-      "minerals": [
-        "Recycling"
-      ],
-      "source": "MINING.com — Battery Metals",
-      "date": "2026-12-09",
-      "link": "https://www.mining.com/web/eu-export-ban-on-battery-waste-to-non-oecd-countries-takes-effect/"
+      "headline": "Timmins: The gold rush that built a city — and the new treasure beneath its feet",
+      "summary": "View the Video Clues: English Video or French video. View the French Translation How a stumble in the northern wilderness sparked one of the greatest... The post Timmins: The gold rush that built a city — and the new…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-10",
+      "link": "https://www.northernminer.com/news/timmins-the-gold-rush-that-built-a-city-and-the-new-treasure-beneath-its-feet/1003898931/"
     },
     {
-      "headline": "Chile courts China Minmetals to boost mineral refining",
-      "summary": "Chile is seeking investment from China Minmetals to expand domestic mineral processing and modernize its mining industry as declining copper production threatens the country’s economic growth. Chilean Senate President…",
-      "category": "politics",
+      "headline": "London Symposium: Gold miner execs warn that high costs are here to stay",
+      "summary": "LONDON – Gold miners must contend with permanently higher operating and construction costs without becoming too cautious to invest in growth, even as a retreat... The post London Symposium: Gold miner execs warn that…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-10",
+      "link": "https://www.northernminer.com/news/london-symposium-gold-miner-execs-warn-that-high-costs-are-here-to-stay/1003898901/"
+    },
+    {
+      "headline": "Eldorado boosts McIlvenna Bay copper potential",
+      "summary": "Eldorado Gold (TSX: ELD; NYSE: EGO) has outlined 42.5 million tonnes of new resources near its McIlvenna Bay copper-zinc mine in Saskatchewan, strengthening the case... The post Eldorado boosts McIlvenna Bay copper…",
+      "category": "supply",
       "minerals": [
         "Copper"
       ],
-      "source": "MINING.com",
-      "date": "2026-12-09",
-      "link": "https://www.mining.com/chile-courts-china-minmetals-to-boost-mineral-refining/"
+      "source": "The Northern Miner",
+      "date": "2026-12-10",
+      "link": "https://www.northernminer.com/news/eldorado-boosts-mcilvenna-bay-copper-potential/1003898925/"
     },
     {
-      "headline": "Rio Tinto invests $2.9B to extend Kennecott copper mine life",
-      "summary": "Rio Tinto (ASX: RIO) said Wednesday it will invest $2.9 billion over nine years to extend the life of its Kennecott copper operations in Utah to at least 2041, unlocking 2 million tonnes of copper equivalent…",
-      "category": "funding",
-      "minerals": [
-        "Copper"
-      ],
-      "source": "MINING.com",
-      "date": "2026-12-08",
-      "link": "https://www.mining.com/rio-tinto-invests-2-9b-to-extend-kennecott-copper-mine-life/"
-    },
-    {
-      "headline": "EU names Norway’s Fen rare earths project strategic",
-      "summary": "The European Union has granted strategic status to Rare Earths Norway ’s Fen project, a proposed mine and processing operation that could supply European magnet makers and reduce their reliance on China. Fen, in…",
-      "category": "funding",
-      "minerals": [
-        "Rare earths"
-      ],
-      "source": "MINING.com",
-      "date": "2026-12-08",
-      "link": "https://www.mining.com/eu-names-norways-fen-rare-earths-project-strategic/"
-    },
-    {
-      "headline": "EXIM ups potential financing for HyProMag’s Texas rare earth recycling plant to $144 million",
-      "summary": "HyProMag USA announced that the Export-Import Bank of the United States (EXIM) has renewed and updated its previously issued finance Letter of Interest in support of the company’s Texas rare earth magnet recycling and…",
+      "headline": "How a mud bacterium uses electron pathways to break down oil pollutants",
+      "summary": "Some bacteria are masters of recycling. They can even degrade stubborn pollutants found in crude oil. In the journal Science, a research team including a group at the University of Basel reports on the trick a…",
       "category": "science",
       "minerals": [
         "Recycling"
       ],
+      "source": "Phys.org Chemistry",
+      "date": "2026-12-10",
+      "link": "https://phys.org/news/2026-12-mud-bacterium-electron-pathways-oil.html"
+    },
+    {
+      "headline": "NESI secures conditional approval for $33.7M in Canadian funding",
+      "summary": "NORAM Electrolysis Systems Inc. (NESI) has been conditionally approved for up to $33.7 million in funding through Natural Resources Canada’s (NRCan) Global […] The post NESI secures conditional approval for $33.7M in…",
+      "category": "funding",
+      "minerals": [],
+      "source": "Canadian Mining Journal",
+      "date": "2026-12-10",
+      "link": "https://www.canadianminingjournal.com/news/nesi-secures-conditional-approval-for-33-7m-in-canadian-funding/"
+    },
+    {
+      "headline": "Prairie Lithium lands $6.2M in federal funding",
+      "summary": "Prairies Economic Development Canada (PrairiesCan) has announced more than $6.2 million in funding for Prairie Lithium Corporation (ASX: PL9) to commercialize and […] The post Prairie Lithium lands $6.2M in federal…",
+      "category": "funding",
+      "minerals": [
+        "Lithium"
+      ],
+      "source": "Canadian Mining Journal",
+      "date": "2026-12-10",
+      "link": "https://www.canadianminingjournal.com/news/prairie-lithium-lands-6-2m-in-federal-funding/"
+    },
+    {
+      "headline": "AI start-up MINML raises $9 million to hunt for critical minerals",
+      "summary": "London-based artificial intelligence (AI) start-up MINML has secured $9 million in seed funding to transition from providing mineral exploration services to acquiring and advancing its own critical minerals projects.…",
+      "category": "funding",
+      "minerals": [],
       "source": "MINING.com",
-      "date": "2026-12-08",
-      "link": "https://www.mining.com/exim-ups-potential-financing-for-hypromags-texas-are-earth-magnet-recycling-plant-to-144-million/"
+      "date": "2026-12-10",
+      "link": "https://www.mining.com/ai-start-up-minml-raises-9-million-to-hunt-for-critical-minerals/"
+    },
+    {
+      "headline": "China ships first gallium to US since 2023",
+      "summary": "China has approved the first shipment of gallium to the US since ‌introducing export controls on the critical metal in 2023, in a signal of improved trade relations between the world’s two biggest economies. The…",
+      "category": "politics",
+      "minerals": [
+        "Gallium"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-09",
+      "link": "https://www.mining.com/china-ships-first-gallium-to-us-since-2023/"
     }
   ]
 }
