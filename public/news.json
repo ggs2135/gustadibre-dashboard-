@@ -1,16 +1,54 @@
 {
-  "generatedAt": "2026-12-10T23:43:31.521Z",
+  "generatedAt": "2026-12-12T00:07:43.418Z",
   "items": [
     {
-      "headline": "G7 widens minerals push, eyes price floors: Hodgson",
-      "summary": "The Group of Seven and its allies have set targets to reduce their dependence on outside suppliers of gallium and tungsten as they widen efforts... The post G7 widens minerals push, eyes price floors: Hodgson appeared…",
+      "headline": "Basic Materials Roundup: Market Talk",
+      "summary": "Find insight on palm oil prices, nickel stockpiles, Rio Tinto and more in the latest Market Talks covering Basic Materials.",
       "category": "supply",
       "minerals": [
-        "Gallium"
+        "Nickel"
+      ],
+      "source": "WSJ — Markets",
+      "date": "2026-12-11",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-ee361b00?mod=rss_markets_main"
+    },
+    {
+      "headline": "Iamgold nearly doubles Côté gold reserves",
+      "summary": "Iamgold (TSX: IMG, NYSE: IAG) has nearly doubled gold reserves at its Côté mine in northern Ontario and extended its projected life to 2061 by... The post Iamgold nearly doubles Côté gold reserves appeared first on The…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-11",
+      "link": "https://www.northernminer.com/news/iamgold-nearly-doubles-cote-gold-reserves/1003903371/"
+    },
+    {
+      "headline": "London Symposium: Ottawa urged to build BC smelter",
+      "summary": "LONDON – Canada should establish a public-private enterprise or even a Crown corporation to build a copper smelter in British Columbia and reduce Western dependence... The post London Symposium: Ottawa urged to build…",
+      "category": "supply",
+      "minerals": [
+        "Copper"
       ],
       "source": "The Northern Miner",
-      "date": "2026-12-10",
-      "link": "https://www.northernminer.com/news/g7-widens-minerals-push-eyes-price-floors-hodgson/1003898923/"
+      "date": "2026-12-11",
+      "link": "https://www.northernminer.com/news/london-symposium-ottawa-urged-to-build-bc-smelter/1003903368/"
+    },
+    {
+      "headline": "Texas taps rainy-day fund for $500M gold buy",
+      "summary": "Texas has spent nearly $500 million (C$719 million) from its rainy-day fund on gold bars to diversify its investments. The purchase of more than 133,000... The post Texas taps rainy-day fund for $500M gold buy appeared…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-11",
+      "link": "https://www.northernminer.com/news/texas-taps-rainy-day-fund-for-500m-gold-buy/1003903378/"
+    },
+    {
+      "headline": "Great Bear team takes French gold play public in C$100M IPO",
+      "summary": "Aquitaine Metals has launched an initial public offering to develop a central French gold district that could host the country’s first large-scale metal mine in more than two decades. The Vancouver-based explorer is…",
+      "category": "funding",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-12-11",
+      "link": "https://www.mining.com/great-bear-team-takes-french-gold-play-public-in-c100m-ipo/"
     },
     {
       "headline": "Aquitaine targets $100M IPO for French gold",
@@ -20,35 +58,6 @@
       "source": "The Northern Miner",
       "date": "2026-12-10",
       "link": "https://www.northernminer.com/news/aquitaine-targets-100m-ipo-for-french-gold/1003902917/"
-    },
-    {
-      "headline": "Timmins: The gold rush that built a city — and the new treasure beneath its feet",
-      "summary": "View the Video Clues: English Video or French video. View the French Translation How a stumble in the northern wilderness sparked one of the greatest... The post Timmins: The gold rush that built a city — and the new…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-10",
-      "link": "https://www.northernminer.com/news/timmins-the-gold-rush-that-built-a-city-and-the-new-treasure-beneath-its-feet/1003898931/"
-    },
-    {
-      "headline": "London Symposium: Gold miner execs warn that high costs are here to stay",
-      "summary": "LONDON – Gold miners must contend with permanently higher operating and construction costs without becoming too cautious to invest in growth, even as a retreat... The post London Symposium: Gold miner execs warn that…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-10",
-      "link": "https://www.northernminer.com/news/london-symposium-gold-miner-execs-warn-that-high-costs-are-here-to-stay/1003898901/"
-    },
-    {
-      "headline": "Eldorado boosts McIlvenna Bay copper potential",
-      "summary": "Eldorado Gold (TSX: ELD; NYSE: EGO) has outlined 42.5 million tonnes of new resources near its McIlvenna Bay copper-zinc mine in Saskatchewan, strengthening the case... The post Eldorado boosts McIlvenna Bay copper…",
-      "category": "supply",
-      "minerals": [
-        "Copper"
-      ],
-      "source": "The Northern Miner",
-      "date": "2026-12-10",
-      "link": "https://www.northernminer.com/news/eldorado-boosts-mcilvenna-bay-copper-potential/1003898925/"
     },
     {
       "headline": "How a mud bacterium uses electron pathways to break down oil pollutants",
@@ -80,15 +89,6 @@
       "source": "Canadian Mining Journal",
       "date": "2026-12-10",
       "link": "https://www.canadianminingjournal.com/news/prairie-lithium-lands-6-2m-in-federal-funding/"
-    },
-    {
-      "headline": "AI start-up MINML raises $9 million to hunt for critical minerals",
-      "summary": "London-based artificial intelligence (AI) start-up MINML has secured $9 million in seed funding to transition from providing mineral exploration services to acquiring and advancing its own critical minerals projects.…",
-      "category": "funding",
-      "minerals": [],
-      "source": "MINING.com",
-      "date": "2026-12-10",
-      "link": "https://www.mining.com/ai-start-up-minml-raises-9-million-to-hunt-for-critical-minerals/"
     },
     {
       "headline": "China ships first gallium to US since 2023",
