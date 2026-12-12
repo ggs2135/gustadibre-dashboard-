@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:07:47.250Z",
+  "generatedAt": "2026-12-12T22:53:39.982Z",
   "items": [
     {
       "title": "Modernising Environmental Management in ISA: From Impact Assessment to Adoptive Governance",
@@ -96,6 +96,29 @@
       "date": "2026-12-15",
       "abstract": "This paper evaluates the structural conditions for integrating North Macedonia’s critical raw materials (CRM) sector into the European Union (EU) value chains, using a PESTLE (Political, Economic, Social, Technological, Legal, Environmental) analytical framework. The analysis is anchored in the EU Critical Raw…",
       "link": "https://doi.org/10.46763/nrt2620204p",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Critical-minerals localization in Saudi Arabia: a policy-mix framework for regulation, capabilities, sovereign finance, and low-carbon markets",
+      "authors": [
+        "Dhafer Abdullah Alahmari",
+        "Manjula Pattnaik"
+      ],
+      "venue": "Frontiers in Environmental Science",
+      "date": "2026-12-11",
+      "abstract": "Background Critical-mineral supply chains are becoming strategically important to energy security and industrial diversification. Under Vision 2030, Saudi Arabia is pursuing a policy mix encompassing mining regulation, domestic capabilities, public capital, and lower-carbon processing. The relationships among these…",
+      "link": "https://doi.org/10.3389/fenvs.2026.2007339",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Recolonization Risks in Critical Minerals: China, Central Asia, and the Global South’s Responses",
+      "authors": [
+        "Naxi Lu"
+      ],
+      "venue": "Middle East Critique",
+      "date": "2026-12-10",
+      "abstract": "The global scramble for critical minerals, driven by the green transition and intensifying great-power competition, raises the question of whether resource-rich countries of the Global South face renewed forms of colonial subordination. Drawing on the theory of unequal exchange, dependency theory, and Gramsci’s…",
+      "link": "https://doi.org/10.1080/19436149.2026.2772685",
       "source": "OpenAlex"
     },
     {
@@ -199,17 +222,6 @@
       "source": "OpenAlex"
     },
     {
-      "title": "critmin-network-models: the SEAR Lab's critical-mineral network models (critmin-net)",
-      "authors": [
-        "Erick Jones"
-      ],
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-11-25",
-      "abstract": "critmin-net, the SEAR Lab's critical-minerals supply-chain network model: the lithium-ion battery supply chain to 2040 (mining, refining, precursor, anode and cathode material, cells, end uses and recycling) in five regions with trade between them, every market a calibrated supply, demand or cost curve, with US…",
-      "link": "https://doi.org/10.5281/zenodo.24540500",
-      "source": "OpenAlex"
-    },
-    {
       "title": "Industrializing critical mineral recovery: Technologies, readiness, scale-up, and commercial deployment",
       "authors": [
         "Rohit Chauhan",
@@ -219,18 +231,6 @@
       "date": "2026-11-25",
       "abstract": "Critical-mineral recovery from manufacturing scrap, end-of-life products, mine wastes, industrial residues, and mineral-rich aqueous streams can diversify supply while reducing waste disposal and dependence on primary extraction. However, translating high extraction efficiencies achieved in the laboratory into…",
       "link": "https://doi.org/10.1016/j.rser.2026.117729",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "A price-weighted and lifecycle-adjusted framework for critical-mineral supply-chain exposure in low-carbon energy technologies",
-      "authors": [
-        "Mojawir Ahmad Sadat",
-        "Deyi Xu"
-      ],
-      "venue": "Clean Technologies and Environmental Policy",
-      "date": "2026-11-23",
-      "abstract": "",
-      "link": "https://doi.org/10.1007/s10098-026-03637-y",
       "source": "OpenAlex"
     },
     {
