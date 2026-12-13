@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T22:53:39.982Z",
+  "generatedAt": "2026-12-13T22:32:25.716Z",
   "items": [
     {
       "title": "Modernising Environmental Management in ISA: From Impact Assessment to Adoptive Governance",
@@ -99,6 +99,18 @@
       "source": "OpenAlex"
     },
     {
+      "title": "Ownership and final-demand responsibility in critical mineral supply chains: Evidence from the Democratic Republic of the Congo and Guinea",
+      "authors": [
+        "Lawrence Adu Asamoah",
+        "George Boateng"
+      ],
+      "venue": "Resources Policy",
+      "date": "2026-12-12",
+      "abstract": "",
+      "link": "https://doi.org/10.1016/j.resourpol.2026.106122",
+      "source": "OpenAlex"
+    },
+    {
       "title": "Critical-minerals localization in Saudi Arabia: a policy-mix framework for regulation, capabilities, sovereign finance, and low-carbon markets",
       "authors": [
         "Dhafer Abdullah Alahmari",
@@ -147,6 +159,17 @@
       "source": "OpenAlex"
     },
     {
+      "title": "Beyond Oil and Gas: Energy Power and the Struggle for a Green World Order",
+      "authors": [
+        "Vishnu Prakash Mangu"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-12-07",
+      "abstract": "The global shift towards clean energy is changing the foundations of international power. However, this transition does not end geopolitical competition. It creates new forms of strategic dependence and industrial rivalry. This article examines how the green energy transition is reshaping international relations…",
+      "link": "https://doi.org/10.5281/zenodo.25126394",
+      "source": "OpenAlex"
+    },
+    {
       "title": "Global responsibility and governance of nickel mining in Indonesia under the sustainable development goals",
       "authors": [
         "Arini Dyah Sarashwati",
@@ -170,42 +193,6 @@
       "date": "2026-12-01",
       "abstract": "Economies in Asia and the Pacific are reshaping critical‑mineral supply chains. Using new evidence from trade, foreign direct investment/mergers and acquisitions, and econometric data, this paper shows subsidies work with lags, facilitation works fast, and export controls attract foreign investment only when…",
       "link": "https://doi.org/10.22617/wps260561-2",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Diversification Without Resilience? Processing Bottlenecks in Critical Mineral Supply Chains",
-      "authors": [
-        "Klavdij Logožar"
-      ],
-      "venue": "Journal of Sustainability",
-      "date": "2026-11-27",
-      "abstract": "Diversifying critical mineral supply chains is widely presented as a route to resilience and a secure transition to sustainability. Yet additional mining locations or suppliers may leave vulnerabilities intact when extraction depends on concentrated processing capacity. This Perspective argues that diversification…",
-      "link": "https://doi.org/10.55845/pwc25c19",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Limits to Cooperation",
-      "authors": [
-        "June Teufel Dreyer"
-      ],
-      "venue": "Routledge eBooks",
-      "date": "2026-11-27",
-      "abstract": "This chapter examines the limits of cooperation among the United States, its allies, and other countries in the competition for rare earths and critical minerals. Despite shared democratic values, European countries increasingly view U.S. and Chinese investment advantages as threats to their own economic interests,…",
-      "link": "https://doi.org/10.4324/9781042040155-5",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Effect of Phase Modifier on the Selectivity of REEs Extraction over Iron(III) Using TODGA",
-      "authors": [
-        "Chloé Capdevielle",
-        "Cécile Marie",
-        "Manuel Miguirditchian",
-        "Dominique Guillaumont"
-      ],
-      "venue": "Figshare",
-      "date": "2026-11-26",
-      "abstract": "Alcohols, notably 1-octanol, are widely used as phase modifiers in rare earth elements (REEs) extraction by diglycolamides (DGA). This work examines, in the frame of rare earth recycling from end of life magnets, the effect of alcohols on the selectivity between neodymium, praseodymium, dysprosium, iron(III) and…",
-      "link": "https://doi.org/10.6084/m9.figshare.35129344",
       "source": "OpenAlex"
     },
     {
@@ -254,6 +241,20 @@
       "date": "2026-11-15",
       "abstract": "",
       "link": "https://doi.org/10.67831/sci.factors.2026.1859",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Effect of Phase Modifier on the Selectivity of REEs Extraction over Iron(III) Using TODGA",
+      "authors": [
+        "Chloé Capdevielle",
+        "Cécile Marie",
+        "Manuel Miguirditchian",
+        "Dominique Guillaumont"
+      ],
+      "venue": "Solvent Extraction and Ion Exchange",
+      "date": "2026-11-10",
+      "abstract": "Alcohols, notably 1-octanol, are widely used as phase modifiers in rare earth elements (REEs) extraction by diglycolamides (DGA). This work examines, in the frame of rare earth recycling from end of life magnets, the effect of alcohols on the selectivity between neodymium, praseodymium, dysprosium, iron(III) and…",
+      "link": "https://doi.org/10.1080/07366299.2026.2762291",
       "source": "OpenAlex"
     },
     {

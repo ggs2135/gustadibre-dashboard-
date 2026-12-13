@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T22:53:38.794Z",
+  "generatedAt": "2026-12-13T22:32:24.426Z",
   "shows": [
     {
       "name": "Café da Manhã",
@@ -28,9 +28,9 @@
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "What’s News in Markets: Nvidia’s Rut, Musk’s Failed Mega Merger, Amazon vs. Mamdani",
-        "date": "2026-12-12",
-        "url": "https://open.spotify.com/episode/7fg6aBiZdE9Vfyoi2mnBLN",
+        "title": "A New Era Is Coming for Psychedelic Drugs",
+        "date": "2026-12-13",
+        "url": "https://open.spotify.com/episode/3mNSp5EaGOoVbiHqQ0OWeL",
         "isNew": true
       }
     },
@@ -42,7 +42,7 @@
         "title": "Turning Waste Into Energy: The Fuels That Drive Us, Episode 2",
         "date": "2026-12-10",
         "url": "https://open.spotify.com/episode/1frvKbvK5lu18OWwjledal",
-        "isNew": true
+        "isNew": false
       }
     },
     {

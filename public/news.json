@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-12T22:53:37.773Z",
+  "generatedAt": "2026-12-13T22:32:22.802Z",
   "items": [
+    {
+      "headline": "BHP’s super sized New Truck Shop construction underway at Escondida",
+      "summary": "BHP recently awarded Salfa Montajes, a SalfaCorp company, the structural and electromechanical works for the Escondida New Truck Shop (ENTS), a new maintenance facility for the world’s largest copper mine’s ultraclass…",
+      "category": "supply",
+      "minerals": [
+        "Copper"
+      ],
+      "source": "International Mining",
+      "date": "2026-12-13",
+      "link": "https://im-mining.com/2026/12/13/bhps-super-sized-new-truck-shop-construction-underway-at-escondida/"
+    },
     {
       "headline": "Epiroc continues to grow ‘in China, for China’ GIA underground business",
       "summary": "There is a significant market for mid-tier machines and brands within China, which in some cases are made by companies which are still owned and developed by the major Western OEMs. While the likes of Sandvik,…",
@@ -31,17 +42,6 @@
       "link": "https://www.northernminer.com/news/iamgold-nearly-doubles-cote-gold-reserves/1003903371/"
     },
     {
-      "headline": "London Symposium: Ottawa urged to build BC smelter",
-      "summary": "LONDON – Canada should establish a public-private enterprise or even a Crown corporation to build a copper smelter in British Columbia and reduce Western dependence... The post London Symposium: Ottawa urged to build…",
-      "category": "supply",
-      "minerals": [
-        "Copper"
-      ],
-      "source": "The Northern Miner",
-      "date": "2026-12-11",
-      "link": "https://www.northernminer.com/news/london-symposium-ottawa-urged-to-build-bc-smelter/1003903368/"
-    },
-    {
       "headline": "Great Bear team takes French gold play public in C$100M IPO",
       "summary": "Aquitaine Metals has launched an initial public offering to develop a central French gold district that could host the country’s first large-scale metal mine in more than two decades. The Vancouver-based explorer is…",
       "category": "funding",
@@ -58,37 +58,6 @@
       "source": "The Northern Miner",
       "date": "2026-12-10",
       "link": "https://www.northernminer.com/news/aquitaine-targets-100m-ipo-for-french-gold/1003902917/"
-    },
-    {
-      "headline": "How a mud bacterium uses electron pathways to break down oil pollutants",
-      "summary": "Some bacteria are masters of recycling. They can even degrade stubborn pollutants found in crude oil. In the journal Science, a research team including a group at the University of Basel reports on the trick a…",
-      "category": "science",
-      "minerals": [
-        "Recycling"
-      ],
-      "source": "Phys.org Chemistry",
-      "date": "2026-12-10",
-      "link": "https://phys.org/news/2026-12-mud-bacterium-electron-pathways-oil.html"
-    },
-    {
-      "headline": "NESI secures conditional approval for $33.7M in Canadian funding",
-      "summary": "NORAM Electrolysis Systems Inc. (NESI) has been conditionally approved for up to $33.7 million in funding through Natural Resources Canada’s (NRCan) Global […] The post NESI secures conditional approval for $33.7M in…",
-      "category": "funding",
-      "minerals": [],
-      "source": "Canadian Mining Journal",
-      "date": "2026-12-10",
-      "link": "https://www.canadianminingjournal.com/news/nesi-secures-conditional-approval-for-33-7m-in-canadian-funding/"
-    },
-    {
-      "headline": "Prairie Lithium lands $6.2M in federal funding",
-      "summary": "Prairies Economic Development Canada (PrairiesCan) has announced more than $6.2 million in funding for Prairie Lithium Corporation (ASX: PL9) to commercialize and […] The post Prairie Lithium lands $6.2M in federal…",
-      "category": "funding",
-      "minerals": [
-        "Lithium"
-      ],
-      "source": "Canadian Mining Journal",
-      "date": "2026-12-10",
-      "link": "https://www.canadianminingjournal.com/news/prairie-lithium-lands-6-2m-in-federal-funding/"
     }
   ]
 }
