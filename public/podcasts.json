@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-13T22:32:24.426Z",
+  "generatedAt": "2026-12-15T03:08:29.357Z",
   "shows": [
     {
       "name": "Café da Manhã",
       "showUrl": "https://open.spotify.com/show/6WRTzGhq3uFxMrxHrHh1lo",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
       "latestEpisode": {
-        "title": "Israel: a vitória e a frágil coalizão de Eisenkot",
-        "date": "2026-12-11",
-        "url": "https://open.spotify.com/episode/1TH3mlVP32iRulH1W9BoFs",
+        "title": "O populismo está pop?",
+        "date": "2026-12-14",
+        "url": "https://open.spotify.com/episode/5sSzp0sKX8BXWh8OmHfgCv",
         "isNew": true
       }
     },
@@ -17,27 +17,27 @@
       "showUrl": "https://open.spotify.com/show/5P157mPqe1KiFcrNX56YBz",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
       "latestEpisode": {
-        "title": "#729: Palmeiras tem chance de ganhar o Mundial? Flamengo tem novo alvo para técnico",
-        "date": "2026-12-11",
-        "url": "https://open.spotify.com/episode/2DLJKp8PgetM4QkG00bZzU",
+        "title": "#730: Palmeiras deu vexame no Mundial? Qual a nota da temporada?",
+        "date": "2026-12-14",
+        "url": "https://open.spotify.com/episode/3go9g5Zm4nBYPCH3szcnIi",
         "isNew": true
       }
     },
     {
       "name": "WSJ What's News",
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "A New Era Is Coming for Psychedelic Drugs",
-        "date": "2026-12-13",
-        "url": "https://open.spotify.com/episode/3mNSp5EaGOoVbiHqQ0OWeL",
+        "title": "Iran Widens Its War Against the West",
+        "date": "2026-12-14",
+        "url": "https://open.spotify.com/episode/0fZkbuyiW4MK82oKxEzw7P",
         "isNew": true
       }
     },
     {
       "name": "Chain Reaction by ACS",
       "showUrl": "https://open.spotify.com/show/7dSHR4UqvZjX3I9mZ4rBlu",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af46957f9ffdf22624d5fc284",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af46957f9ffdf22624d5fc284",
       "latestEpisode": {
         "title": "Turning Waste Into Energy: The Fuels That Drive Us, Episode 2",
         "date": "2026-12-10",
@@ -48,7 +48,7 @@
     {
       "name": "Stereo Chemistry",
       "showUrl": "https://open.spotify.com/show/7LuXGgxffat3bQZ5uEHL3i",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a955863cfcb8371ef11f4142a",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a955863cfcb8371ef11f4142a",
       "latestEpisode": {
         "title": "Uncovered: Will Nanomaterials Make Data Centers Cool Enough?",
         "date": "2026-12-03",

@@ -1,63 +1,104 @@
 {
-  "generatedAt": "2026-12-13T22:32:22.802Z",
+  "generatedAt": "2026-12-15T03:08:28.145Z",
   "items": [
     {
-      "headline": "BHP’s super sized New Truck Shop construction underway at Escondida",
-      "summary": "BHP recently awarded Salfa Montajes, a SalfaCorp company, the structural and electromechanical works for the Escondida New Truck Shop (ENTS), a new maintenance facility for the world’s largest copper mine’s ultraclass…",
+      "headline": "Santacruz lifts Bolivian reserve tonnage by 65%",
+      "summary": "Santacruz Silver Mining (TSX: SCZ, Nasdaq: SCZM) has lifted reserves at its Bolivian operations by nearly two-thirds on a tonnage basis, giving the Canadian silver and zinc producer a larger inventory for mine planning…",
+      "category": "supply",
+      "minerals": [
+        "Silver"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-14",
+      "link": "https://www.mining.com/santacruz-lifts-bolivian-reserve-tonnage-by-65/"
+    },
+    {
+      "headline": "Avalon pegs Nechalacho rare earths value at $2.4B",
+      "summary": "A new preliminary economic assessment for Avalon Advanced Materials’ (TSX: AVL; US-OTC: AVLNF) Nechalacho rare earths project in the Northwest Territories, one of the continent’s... The post Avalon pegs Nechalacho rare…",
+      "category": "supply",
+      "minerals": [
+        "Rare earths"
+      ],
+      "source": "The Northern Miner",
+      "date": "2026-12-14",
+      "link": "https://www.northernminer.com/news/avalon-pegs-nechalacho-rare-earths-value-at-2-4b/1003903449/"
+    },
+    {
+      "headline": "Rio Tinto earmarks $4B for copper growth",
+      "summary": "Rio Tinto (LSE, ASX, NYSE: RIO) plans to invest an additional $4 billion (C$5.7 billion) to accelerate copper production after announcing transactions worth about $12... The post Rio Tinto earmarks $4B for copper…",
       "category": "supply",
       "minerals": [
         "Copper"
       ],
-      "source": "International Mining",
-      "date": "2026-12-13",
-      "link": "https://im-mining.com/2026/12/13/bhps-super-sized-new-truck-shop-construction-underway-at-escondida/"
+      "source": "The Northern Miner",
+      "date": "2026-12-14",
+      "link": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/"
     },
     {
-      "headline": "Epiroc continues to grow ‘in China, for China’ GIA underground business",
-      "summary": "There is a significant market for mid-tier machines and brands within China, which in some cases are made by companies which are still owned and developed by the major Western OEMs. While the likes of Sandvik,…",
-      "category": "supply",
-      "minerals": [],
-      "source": "International Mining",
-      "date": "2026-12-12",
-      "link": "https://im-mining.com/2026/12/12/epiroc-continues-to-grow-in-china-for-china-gia-underground-business/"
-    },
-    {
-      "headline": "Basic Materials Roundup: Market Talk",
-      "summary": "Find insight on palm oil prices, nickel stockpiles, Rio Tinto and more in the latest Market Talks covering Basic Materials.",
+      "headline": "Santacruz lifts Bolivian reserve tonnage by 65%",
+      "summary": "Santacruz Silver Mining (TSX: SCZ, Nasdaq: SCZM) has lifted reserves at its Bolivian operations by nearly two-thirds on a tonnage basis, giving the Canadian silver... The post Santacruz lifts Bolivian reserve tonnage…",
       "category": "supply",
       "minerals": [
-        "Nickel"
+        "Silver"
       ],
-      "source": "WSJ — Markets",
-      "date": "2026-12-11",
-      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-ee361b00?mod=rss_markets_main"
-    },
-    {
-      "headline": "Iamgold nearly doubles Côté gold reserves",
-      "summary": "Iamgold (TSX: IMG, NYSE: IAG) has nearly doubled gold reserves at its Côté mine in northern Ontario and extended its projected life to 2061 by... The post Iamgold nearly doubles Côté gold reserves appeared first on The…",
-      "category": "supply",
-      "minerals": [],
       "source": "The Northern Miner",
-      "date": "2026-12-11",
-      "link": "https://www.northernminer.com/news/iamgold-nearly-doubles-cote-gold-reserves/1003903371/"
+      "date": "2026-12-14",
+      "link": "https://www.northernminer.com/news/santacruz-lifts-bolivian-reserve-tonnage-by-65/1003903452/"
     },
     {
-      "headline": "Great Bear team takes French gold play public in C$100M IPO",
-      "summary": "Aquitaine Metals has launched an initial public offering to develop a central French gold district that could host the country’s first large-scale metal mine in more than two decades. The Vancouver-based explorer is…",
+      "headline": "US battery import probe could extend to minerals",
+      "summary": "The United States has opened a national security investigation into battery imports that could lead to trade protection for domestic producers of lithium, graphite and... The post US battery import probe could extend…",
+      "category": "politics",
+      "minerals": [
+        "Lithium",
+        "Graphite"
+      ],
+      "source": "The Northern Miner",
+      "date": "2026-12-14",
+      "link": "https://www.northernminer.com/news/us-battery-import-probe-could-extend-to-minerals/1003903419/"
+    },
+    {
+      "headline": "Old bottles, new plastic: PET recycling also yields hydrogen",
+      "summary": "Waste plastic bottles could be transformed into high-value chemicals and clean hydrogen using a new recycling process developed through research led by Imperial College London, in collaboration with researchers at the…",
+      "category": "science",
+      "minerals": [
+        "Recycling"
+      ],
+      "source": "Phys.org Chemistry",
+      "date": "2026-12-14",
+      "link": "https://phys.org/news/2026-12-bottles-plastic-pet-recycling-yields.html"
+    },
+    {
+      "headline": "Derrick goes up, not out with latest linear-motion fine screening and dewatering machine",
+      "summary": "Derrick Corporation has launched the Dual Pool® 800 Series, a linear-motion fine screening and dewatering machine for mining, aggregates and underground construction operations. The series currently includes two…",
       "category": "funding",
       "minerals": [],
+      "source": "International Mining",
+      "date": "2026-12-14",
+      "link": "https://im-mining.com/2026/12/14/derrick-goes-up-not-out-with-latest-linear-motion-fine-screening-and-dewatering-machine/"
+    },
+    {
+      "headline": "Vale screens 5,000 suppliers for potential links to Brazilian gangs: report",
+      "summary": "Vale (NYSE: VALE) is screening more than 5,000 suppliers for potential links to organized crime groups in Brazil, looking to prevent sanctions and reputational damage after the US designated some of them as terrorist…",
+      "category": "politics",
+      "minerals": [
+        "Brazil"
+      ],
       "source": "MINING.com",
-      "date": "2026-12-11",
-      "link": "https://www.mining.com/great-bear-team-takes-french-gold-play-public-in-c100m-ipo/"
+      "date": "2026-12-14",
+      "link": "https://www.mining.com/vale-screens-5000-suppliers-for-potential-links-to-brazilian-gangs-report/"
     },
     {
-      "headline": "Aquitaine targets $100M IPO for French gold",
-      "summary": "Aquitaine Metals is seeking $100 million (US$70 million) in a Canadian initial public offering (IPO) to step up drilling in a southwestern French gold district... The post Aquitaine targets $100M IPO for French gold…",
-      "category": "funding",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-10",
-      "link": "https://www.northernminer.com/news/aquitaine-targets-100m-ipo-for-french-gold/1003902917/"
+      "headline": "US battery import probe could extend to minerals",
+      "summary": "The United States has opened a national security investigation into battery imports that could lead to trade protection for domestic producers of lithium, graphite and other battery materials, BMO Capital Markets says.…",
+      "category": "politics",
+      "minerals": [
+        "Lithium",
+        "Graphite"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-14",
+      "link": "https://www.mining.com/us-battery-import-probe-could-extend-to-minerals/"
     }
   ]
 }
