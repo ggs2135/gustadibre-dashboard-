@@ -1,0 +1,112 @@
+{
+  "generatedAt": "2026-12-16T02:46:40.055Z",
+  "items": [
+    {
+      "headline": "Australia central bank sells almost half its gold",
+      "summary": "Australia’s central bank has sold almost half its gold holdings for $7.2 billion (US$4.7 billion), its first reduction in bullion reserves in nearly three decades,... The post Australia central bank sells almost half…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-15",
+      "link": "https://www.northernminer.com/news/australia-central-bank-sells-almost-half-its-gold/1003903499/"
+    },
+    {
+      "headline": "BMO slashes 2027 gold, copper forecasts",
+      "summary": "BMO Capital Markets has slashed its 2027 gold price forecast by 23% and cut expectations for several major industrial metals as higher interest rates, a... The post BMO slashes 2027 gold, copper forecasts appeared…",
+      "category": "supply",
+      "minerals": [
+        "Copper"
+      ],
+      "source": "The Northern Miner",
+      "date": "2026-12-15",
+      "link": "https://www.northernminer.com/news/bmo-slashes-2027-gold-copper-forecasts/1003903510/"
+    },
+    {
+      "headline": "Romania presses Russia to return $11B in gold",
+      "summary": "Romania has renewed demands for Russia to return 91.5 tonnes of gold it sent to Moscow for safekeeping 110 years ago as German troops advanced... The post Romania presses Russia to return $11B in gold appeared first on…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-15",
+      "link": "https://www.northernminer.com/regulatory-issues/romania-presses-russia-to-return-11b-in-gold/1003903521/"
+    },
+    {
+      "headline": "Iron ore glut set to double as Simandou ramps up",
+      "summary": "The seaborne iron ore surplus is expected to nearly double in 2027 as the giant Simandou project in Guinea ramps up faster than expected and... The post Iron ore glut set to double as Simandou ramps up appeared first…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-15",
+      "link": "https://www.northernminer.com/news/iron-ore-glut-set-to-double-as-simandou-ramps-up/1003903519/"
+    },
+    {
+      "headline": "Basic Materials Roundup: Market Talk",
+      "summary": "Find insight on gold futures, Endeavour Mining, copper prices and more in the latest Market Talks covering Basic Materials.",
+      "category": "economic",
+      "minerals": [
+        "Copper"
+      ],
+      "source": "WSJ — Markets",
+      "date": "2026-12-15",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-3aa13860?mod=rss_markets_main"
+    },
+    {
+      "headline": "Tungco invests $33 million in Kentucky tungsten recycling expansion",
+      "summary": "US tungsten recycler Tungco has opened a new facility in Princeton, Kentucky, as part of a more than $33 million investment to expand domestic tungsten recovery and refining capacity and reduce reliance on Chinese…",
+      "category": "funding",
+      "minerals": [
+        "Recycling"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-15",
+      "link": "https://www.mining.com/tungco-to-invest-33-million-in-kentucky-tungsten-recycling-expansion/"
+    },
+    {
+      "headline": "EU grants strategic project status to Ionic Rare Earths’ Belfast recycling plant",
+      "summary": "Ionic Rare Earths (ASX: IXR) has secured European Union strategic project status for its Belfast magnet recycling facility, marking a step forward in efforts to diversify Western rare earth supply chains away from…",
+      "category": "funding",
+      "minerals": [
+        "Rare earths",
+        "Recycling",
+        "Grants"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-15",
+      "link": "https://www.mining.com/eu-grants-strategic-project-status-to-ionic-rare-earths-belfast-recycling-plant/"
+    },
+    {
+      "headline": "Europe bets on recycling to cut reliance on China",
+      "summary": "The European Commission (EC) is seeking powers to restrict scrap metal exports as part of a sweeping overhaul of the European Union’s waste laws aimed at reducing the bloc’s dependence on China for critical minerals.…",
+      "category": "science",
+      "minerals": [
+        "Recycling"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-15",
+      "link": "https://www.mining.com/europe-bets-on-recycling-to-cut-reliance-on-china/"
+    },
+    {
+      "headline": "US battery import probe could extend to minerals",
+      "summary": "The United States has opened a national security investigation into battery imports that could lead to trade protection for domestic producers of lithium, graphite and... The post US battery import probe could extend…",
+      "category": "politics",
+      "minerals": [
+        "Lithium",
+        "Graphite"
+      ],
+      "source": "The Northern Miner",
+      "date": "2026-12-14",
+      "link": "https://www.northernminer.com/news/us-battery-import-probe-could-extend-to-minerals/1003903419/"
+    },
+    {
+      "headline": "Old bottles, new plastic: PET recycling also yields hydrogen",
+      "summary": "Waste plastic bottles could be transformed into high-value chemicals and clean hydrogen using a new recycling process developed through research led by Imperial College London, in collaboration with researchers at the…",
+      "category": "science",
+      "minerals": [
+        "Recycling"
+      ],
+      "source": "Phys.org Chemistry",
+      "date": "2026-12-14",
+      "link": "https://phys.org/news/2026-12-bottles-plastic-pet-recycling-yields.html"
+    }
+  ]
+}
