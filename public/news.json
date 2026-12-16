@@ -1,54 +1,68 @@
 {
-  "generatedAt": "2026-12-16T02:46:40.055Z",
+  "generatedAt": "2026-12-16T17:45:23.048Z",
   "items": [
     {
-      "headline": "Australia central bank sells almost half its gold",
-      "summary": "Australia’s central bank has sold almost half its gold holdings for $7.2 billion (US$4.7 billion), its first reduction in bullion reserves in nearly three decades,... The post Australia central bank sells almost half…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-15",
-      "link": "https://www.northernminer.com/news/australia-central-bank-sells-almost-half-its-gold/1003903499/"
-    },
-    {
-      "headline": "BMO slashes 2027 gold, copper forecasts",
-      "summary": "BMO Capital Markets has slashed its 2027 gold price forecast by 23% and cut expectations for several major industrial metals as higher interest rates, a... The post BMO slashes 2027 gold, copper forecasts appeared…",
-      "category": "supply",
-      "minerals": [
-        "Copper"
-      ],
-      "source": "The Northern Miner",
-      "date": "2026-12-15",
-      "link": "https://www.northernminer.com/news/bmo-slashes-2027-gold-copper-forecasts/1003903510/"
-    },
-    {
-      "headline": "Romania presses Russia to return $11B in gold",
-      "summary": "Romania has renewed demands for Russia to return 91.5 tonnes of gold it sent to Moscow for safekeeping 110 years ago as German troops advanced... The post Romania presses Russia to return $11B in gold appeared first on…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-15",
-      "link": "https://www.northernminer.com/regulatory-issues/romania-presses-russia-to-return-11b-in-gold/1003903521/"
-    },
-    {
-      "headline": "Iron ore glut set to double as Simandou ramps up",
-      "summary": "The seaborne iron ore surplus is expected to nearly double in 2027 as the giant Simandou project in Guinea ramps up faster than expected and... The post Iron ore glut set to double as Simandou ramps up appeared first…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-15",
-      "link": "https://www.northernminer.com/news/iron-ore-glut-set-to-double-as-simandou-ramps-up/1003903519/"
-    },
-    {
       "headline": "Basic Materials Roundup: Market Talk",
-      "summary": "Find insight on gold futures, Endeavour Mining, copper prices and more in the latest Market Talks covering Basic Materials.",
-      "category": "economic",
+      "summary": "Find insight on First Majestic Silver, Paladin Energy and more in the latest Market Talks covering Basic Materials.",
+      "category": "supply",
       "minerals": [
-        "Copper"
+        "Silver"
       ],
       "source": "WSJ — Markets",
-      "date": "2026-12-15",
-      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-3aa13860?mod=rss_markets_main"
+      "date": "2026-12-16",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-082aa68a?mod=rss_markets_main"
+    },
+    {
+      "headline": "US advances Metals Company’s seabed mining bid",
+      "summary": "The Metals Company (Nasdaq: TMC) has cleared a regulatory hurdle in the United States in its bid to collect metal-rich nodules from the Pacific Ocean... The post US advances Metals Company’s seabed mining bid appeared…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-16",
+      "link": "https://www.northernminer.com/news/us-advances-metals-companys-seabed-mining-bid/1003903564/"
+    },
+    {
+      "headline": "Zimbabwe weighs delay to lithium export ban",
+      "summary": "Zimbabwe has agreed to discuss a lithium miners’ request for about nine more months to build processing plants before a ban on concentrate exports takes... The post Zimbabwe weighs delay to lithium export ban appeared…",
+      "category": "politics",
+      "minerals": [
+        "Lithium"
+      ],
+      "source": "The Northern Miner",
+      "date": "2026-12-16",
+      "link": "https://www.northernminer.com/news/zimbabwe-weighs-delay-to-lithium-export-ban/1003903559/"
+    },
+    {
+      "headline": "P2 nearly triples measured, indicated gold at Gabbs",
+      "summary": "P2 Gold (TSXV: PGLD; US-OTC: PGLDF) has nearly tripled the measured and indicated gold resources at its Gabbs project in Nevada ahead of a feasibility... The post P2 nearly triples measured, indicated gold at Gabbs…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-16",
+      "link": "https://www.northernminer.com/news/p2-nearly-triples-measured-indicated-gold-at-gabbs/1003903557/"
+    },
+    {
+      "headline": "First Majestic slides on $2.6B Endeavour deal",
+      "summary": "First Majestic Silver (TSX: AG; NYSE: AG) shares plunged 13% Wednesday after the Canadian miner agreed to buy rival Endeavour Silver (TSX: EDR; NYSE: EXK)... The post First Majestic slides on $2.6B Endeavour deal…",
+      "category": "supply",
+      "minerals": [
+        "Silver"
+      ],
+      "source": "The Northern Miner",
+      "date": "2026-12-16",
+      "link": "https://www.northernminer.com/news/first-majestic-slides-on-2-6b-endeavour-deal/1003903547/"
+    },
+    {
+      "headline": "Brazil weighs rare earth export curbs over Trump tariffs",
+      "summary": "Brazilian President Luiz Inácio Lula da Silva’s government may restrict exports of rare earths and other critical minerals to the US in retaliation for President Donald Trump’s tariffs on Brazilian goods, CNN Brasil…",
+      "category": "economic",
+      "minerals": [
+        "Rare earths",
+        "Brazil"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-16",
+      "link": "https://www.mining.com/brazil-weighs-rare-earth-export-curbs-over-trump-tariffs/"
     },
     {
       "headline": "Tungco invests $33 million in Kentucky tungsten recycling expansion",
@@ -84,18 +98,6 @@
       "source": "MINING.com",
       "date": "2026-12-15",
       "link": "https://www.mining.com/europe-bets-on-recycling-to-cut-reliance-on-china/"
-    },
-    {
-      "headline": "US battery import probe could extend to minerals",
-      "summary": "The United States has opened a national security investigation into battery imports that could lead to trade protection for domestic producers of lithium, graphite and... The post US battery import probe could extend…",
-      "category": "politics",
-      "minerals": [
-        "Lithium",
-        "Graphite"
-      ],
-      "source": "The Northern Miner",
-      "date": "2026-12-14",
-      "link": "https://www.northernminer.com/news/us-battery-import-probe-could-extend-to-minerals/1003903419/"
     },
     {
       "headline": "Old bottles, new plastic: PET recycling also yields hydrogen",

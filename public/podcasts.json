@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T02:46:42.063Z",
+  "generatedAt": "2026-12-16T17:45:25.046Z",
   "shows": [
     {
       "name": "Café da Manhã",
       "showUrl": "https://open.spotify.com/show/6WRTzGhq3uFxMrxHrHh1lo",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
       "latestEpisode": {
-        "title": "Cacique Raoni, liderança indígena mundial",
-        "date": "2026-12-15",
-        "url": "https://open.spotify.com/episode/1uTukspsDWZwQ34wNLEwtY",
+        "title": "Da 6x1 para a 5x2",
+        "date": "2026-12-16",
+        "url": "https://open.spotify.com/episode/7tuLTu9h7iHMLmcWHVyHoB",
         "isNew": true
       }
     },
@@ -26,11 +26,11 @@
     {
       "name": "WSJ What's News",
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "Trump and Xi Got More Face Time at G-20. Their Countries Aren’t Any Closer.",
-        "date": "2026-12-15",
-        "url": "https://open.spotify.com/episode/0DXXI2Q7MafxRES9yUkudt",
+        "title": "New York Takes On Nvidia",
+        "date": "2026-12-16",
+        "url": "https://open.spotify.com/episode/3PkGcE71ILr4vqbXxtDbVE",
         "isNew": true
       }
     },

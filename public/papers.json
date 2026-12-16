@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:46:43.778Z",
+  "generatedAt": "2026-12-16T17:45:26.125Z",
   "items": [
     {
       "title": "Modernising Environmental Management in ISA: From Impact Assessment to Adoptive Governance",
@@ -59,6 +59,20 @@
       "source": "OpenAlex"
     },
     {
+      "title": "Comparative life cycle assessment of integrated nitrogen, phosphorus, and potassium recovery from human urine",
+      "authors": [
+        "Musie Welldegerima Atsbha",
+        "Treavor H. Boyer",
+        "Oded Nir",
+        "Dwarakanath Ravikumar"
+      ],
+      "venue": "Journal of Environmental Management",
+      "date": "2026-12-15",
+      "abstract": "",
+      "link": "https://doi.org/10.1016/j.jenvman.2026.131637",
+      "source": "OpenAlex"
+    },
+    {
       "title": "Atıklardan Membran Teknolojileri ile Nadir Toprak Elementlerinin Geri Kazanımı",
       "authors": [
         "Ayşe Yüksekdağ",
@@ -82,20 +96,6 @@
       "date": "2026-12-15",
       "abstract": "\"Munzur University’s Rare Earth Elements (REE) Operational Program addresses Türkiye’s R&D, product development, education, capacity-building, and regional development objectives in the fields of strategic raw materials and advanced technology applications through a holistic approach. Within the scope of Munzur…",
       "link": "https://doi.org/10.53478/tuba.978-625-5055-03-3.ch04",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "FACTORS SHAPING THE INTEGRATION OF NORTH MACEDONIA’S CRITICAL MINERALS SECTOR INTO THE EUROPEAN UNION VALUE CHAINS",
-      "authors": [
-        "Dragi Peltechki",
-        "Marija Hadži-Nikolova",
-        "Stojanče Mijalkovski",
-        "Goran Jovanov"
-      ],
-      "venue": "Природни ресурси и технологии",
-      "date": "2026-12-15",
-      "abstract": "This paper evaluates the structural conditions for integrating North Macedonia’s critical raw materials (CRM) sector into the European Union (EU) value chains, using a PESTLE (Political, Economic, Social, Technological, Legal, Environmental) analytical framework. The analysis is anchored in the EU Critical Raw…",
-      "link": "https://doi.org/10.46763/nrt2620204p",
       "source": "OpenAlex"
     },
     {
@@ -221,20 +221,6 @@
       "source": "OpenAlex"
     },
     {
-      "title": "A review of metallurgical approaches for recycling rare earth elements from NdFeB and SmCo permanent magnets.",
-      "authors": [
-        "Emircan Uysal",
-        "Elif Emil-Kaya",
-        "Halide Nur Dursun",
-        "Furkan Nazlı"
-      ],
-      "venue": "Waste Management",
-      "date": "2026-11-22",
-      "abstract": "Technological progress, coupled with the rising demand for high-performance materials, has resulted in a considerable expansion of the applications of rare earth elements (REEs). As indicated in the report initially published by the European Commission in 2011 and most recently updated in 2023, REEs are among the…",
-      "link": "https://doi.org/10.1016/j.wasman.2026.115979",
-      "source": "Semantic Scholar"
-    },
-    {
       "title": "Four common lithium battery recycling methods: a mini review",
       "authors": [
         "Yanping Wang"
@@ -294,6 +280,20 @@
       "date": "2026-11-04",
       "abstract": "：The discharging wastewater from spent lithium-ion batteries is characterized by complex composition， high salinity， and substantial organic load， making its efficient treatment and resource recovery a critical challenge in the lithium battery recycling chain. This study investigated the feasibility of applying…",
       "link": "https://doi.org/10.57760/sciencedb.018o7",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Life Cycle Assessment of Recovery of Rare Earth Oxide from Magnets of Waste Hard Disk Drives via Leaching and Selective Precipitation Methods: A Vietnamese Case Study",
+      "authors": [
+        "Chun‐Yang Yin",
+        "Pham Khanh Huy",
+        "Nguyen Tien Viet",
+        "Mohanad El‐Harbawi"
+      ],
+      "venue": "Journal of Sustainable Metallurgy",
+      "date": "2026-10-27",
+      "abstract": "",
+      "link": "https://doi.org/10.1007/s40831-026-01728-0",
       "source": "OpenAlex"
     }
   ]
