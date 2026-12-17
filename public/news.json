@@ -1,25 +1,76 @@
 {
-  "generatedAt": "2026-12-16T17:45:23.048Z",
+  "generatedAt": "2026-12-17T13:57:01.436Z",
   "items": [
     {
+      "headline": "Sandvik Rock Processing bolsters screening offering with Durex Chile offering",
+      "summary": "Sandvik has signed an agreement to acquire Durex Chile, a Chilean-based provider of screening media, wear protection solutions and mining services. The company will reported in Screening Solutions, a division within…",
+      "category": "supply",
+      "minerals": [],
+      "source": "International Mining",
+      "date": "2026-12-17",
+      "link": "https://im-mining.com/2026/12/17/sandvik-rock-processing-bolsters-screening-offering-with-durex-chile-offering/"
+    },
+    {
+      "headline": "Sandvik to invest approximately €80 million to expand its Tampere factory",
+      "summary": "Sandvik will invest approximately €80 million in a new production building, a new utility building and additional production equipment at its factory in Tampere, Finland. The expansion addresses growing demand for…",
+      "category": "supply",
+      "minerals": [],
+      "source": "International Mining",
+      "date": "2026-12-17",
+      "link": "https://im-mining.com/2026/12/17/sandvik-to-invest-approximately-e80-million-to-expand-its-tampere-factory/"
+    },
+    {
       "headline": "Basic Materials Roundup: Market Talk",
-      "summary": "Find insight on First Majestic Silver, Paladin Energy and more in the latest Market Talks covering Basic Materials.",
+      "summary": "Find insight on Posco, First Majestic Silver and more in the latest Market Talks covering Basic Materials.",
       "category": "supply",
       "minerals": [
         "Silver"
       ],
       "source": "WSJ — Markets",
-      "date": "2026-12-16",
-      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-082aa68a?mod=rss_markets_main"
+      "date": "2026-12-17",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-311b6827?mod=rss_markets_main"
     },
     {
-      "headline": "US advances Metals Company’s seabed mining bid",
-      "summary": "The Metals Company (Nasdaq: TMC) has cleared a regulatory hurdle in the United States in its bid to collect metal-rich nodules from the Pacific Ocean... The post US advances Metals Company’s seabed mining bid appeared…",
+      "headline": "FLSmidth to strengthen digital, lifecycle service capabilities with Transcale Technologies acquisition",
+      "summary": "FLSmidth & Co. A/S has signed an agreement to acquire Transcale Technologies Pty Ltd, a supplier of measurement technologies and software for the mining industry. The acquisition will strengthen FLSmidth’s digital and…",
       "category": "supply",
       "minerals": [],
-      "source": "The Northern Miner",
+      "source": "International Mining",
+      "date": "2026-12-17",
+      "link": "https://im-mining.com/2026/12/17/flsmidth-to-strengthen-digital-lifecycle-service-capabilities-with-transcale-technologies-acquisition/"
+    },
+    {
+      "headline": "Pentagon backs US coal-to-graphite technology commercialization with $13 million",
+      "summary": "Maryland-based materials startup Terrion emerged from stealth on Wednesday with an oversubscribed $13.25 million seed financing round and a $16.5 million US Department of War-backed project to scale its technology for…",
+      "category": "funding",
+      "minerals": [
+        "Graphite"
+      ],
+      "source": "MINING.com",
       "date": "2026-12-16",
-      "link": "https://www.northernminer.com/news/us-advances-metals-companys-seabed-mining-bid/1003903564/"
+      "link": "https://www.mining.com/pentagon-backs-us-coal-to-graphite-technology-commercialization-with-13-million/"
+    },
+    {
+      "headline": "Zimbabwe weighs delay to lithium export ban",
+      "summary": "Zimbabwe has agreed to discuss a lithium miners’ request for about nine more months to build processing plants before a ban on […] The post Zimbabwe weighs delay to lithium export ban appeared first on Canadian Mining…",
+      "category": "politics",
+      "minerals": [
+        "Lithium"
+      ],
+      "source": "Canadian Mining Journal",
+      "date": "2026-12-16",
+      "link": "https://www.canadianminingjournal.com/news/zimbabwe-weighs-delay-to-lithium-export-ban/"
+    },
+    {
+      "headline": "Zimbabwe weighs delay to lithium export ban",
+      "summary": "Zimbabwe has agreed to discuss a lithium miners’ request for about nine more months to build processing plants before a ban on concentrate exports takes effect in Africa’s largest lithium-producing country. A cabinet…",
+      "category": "politics",
+      "minerals": [
+        "Lithium"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-16",
+      "link": "https://www.mining.com/zimbabwe-weighs-delay-to-lithium-export-ban/"
     },
     {
       "headline": "Zimbabwe weighs delay to lithium export ban",
@@ -31,26 +82,6 @@
       "source": "The Northern Miner",
       "date": "2026-12-16",
       "link": "https://www.northernminer.com/news/zimbabwe-weighs-delay-to-lithium-export-ban/1003903559/"
-    },
-    {
-      "headline": "P2 nearly triples measured, indicated gold at Gabbs",
-      "summary": "P2 Gold (TSXV: PGLD; US-OTC: PGLDF) has nearly tripled the measured and indicated gold resources at its Gabbs project in Nevada ahead of a feasibility... The post P2 nearly triples measured, indicated gold at Gabbs…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-16",
-      "link": "https://www.northernminer.com/news/p2-nearly-triples-measured-indicated-gold-at-gabbs/1003903557/"
-    },
-    {
-      "headline": "First Majestic slides on $2.6B Endeavour deal",
-      "summary": "First Majestic Silver (TSX: AG; NYSE: AG) shares plunged 13% Wednesday after the Canadian miner agreed to buy rival Endeavour Silver (TSX: EDR; NYSE: EXK)... The post First Majestic slides on $2.6B Endeavour deal…",
-      "category": "supply",
-      "minerals": [
-        "Silver"
-      ],
-      "source": "The Northern Miner",
-      "date": "2026-12-16",
-      "link": "https://www.northernminer.com/news/first-majestic-slides-on-2-6b-endeavour-deal/1003903547/"
     },
     {
       "headline": "Brazil weighs rare earth export curbs over Trump tariffs",
@@ -74,41 +105,6 @@
       "source": "MINING.com",
       "date": "2026-12-15",
       "link": "https://www.mining.com/tungco-to-invest-33-million-in-kentucky-tungsten-recycling-expansion/"
-    },
-    {
-      "headline": "EU grants strategic project status to Ionic Rare Earths’ Belfast recycling plant",
-      "summary": "Ionic Rare Earths (ASX: IXR) has secured European Union strategic project status for its Belfast magnet recycling facility, marking a step forward in efforts to diversify Western rare earth supply chains away from…",
-      "category": "funding",
-      "minerals": [
-        "Rare earths",
-        "Recycling",
-        "Grants"
-      ],
-      "source": "MINING.com",
-      "date": "2026-12-15",
-      "link": "https://www.mining.com/eu-grants-strategic-project-status-to-ionic-rare-earths-belfast-recycling-plant/"
-    },
-    {
-      "headline": "Europe bets on recycling to cut reliance on China",
-      "summary": "The European Commission (EC) is seeking powers to restrict scrap metal exports as part of a sweeping overhaul of the European Union’s waste laws aimed at reducing the bloc’s dependence on China for critical minerals.…",
-      "category": "science",
-      "minerals": [
-        "Recycling"
-      ],
-      "source": "MINING.com",
-      "date": "2026-12-15",
-      "link": "https://www.mining.com/europe-bets-on-recycling-to-cut-reliance-on-china/"
-    },
-    {
-      "headline": "Old bottles, new plastic: PET recycling also yields hydrogen",
-      "summary": "Waste plastic bottles could be transformed into high-value chemicals and clean hydrogen using a new recycling process developed through research led by Imperial College London, in collaboration with researchers at the…",
-      "category": "science",
-      "minerals": [
-        "Recycling"
-      ],
-      "source": "Phys.org Chemistry",
-      "date": "2026-12-14",
-      "link": "https://phys.org/news/2026-12-bottles-plastic-pet-recycling-yields.html"
     }
   ]
 }

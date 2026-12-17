@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T17:45:25.046Z",
+  "generatedAt": "2026-12-17T13:57:02.272Z",
   "shows": [
     {
       "name": "Café da Manhã",
       "showUrl": "https://open.spotify.com/show/6WRTzGhq3uFxMrxHrHh1lo",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
       "latestEpisode": {
-        "title": "Da 6x1 para a 5x2",
-        "date": "2026-12-16",
-        "url": "https://open.spotify.com/episode/7tuLTu9h7iHMLmcWHVyHoB",
+        "title": "Os recados de Lula para Trump no G20",
+        "date": "2026-12-17",
+        "url": "https://open.spotify.com/episode/0IQfrBvi7gJPQtRSWQKKrt",
         "isNew": true
       }
     },
@@ -28,9 +28,9 @@
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
       "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "New York Takes On Nvidia",
-        "date": "2026-12-16",
-        "url": "https://open.spotify.com/episode/3PkGcE71ILr4vqbXxtDbVE",
+        "title": "Trump Vetoes Latest Epstein Files Bill",
+        "date": "2026-12-17",
+        "url": "https://open.spotify.com/episode/7he5dGtmajuVn96cAAVtkw",
         "isNew": true
       }
     },
@@ -39,16 +39,16 @@
       "showUrl": "https://open.spotify.com/show/7dSHR4UqvZjX3I9mZ4rBlu",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af46957f9ffdf22624d5fc284",
       "latestEpisode": {
-        "title": "Turning Waste Into Energy: The Fuels That Drive Us, Episode 2",
-        "date": "2026-12-10",
-        "url": "https://open.spotify.com/episode/1frvKbvK5lu18OWwjledal",
-        "isNew": false
+        "title": "The Battery That Saved Electric Cars: The Fuels That Drive Us, Episode 3",
+        "date": "2026-12-17",
+        "url": "https://open.spotify.com/episode/1PfxHTon5hQbcJZse8Rbxa",
+        "isNew": true
       }
     },
     {
       "name": "Stereo Chemistry",
       "showUrl": "https://open.spotify.com/show/7LuXGgxffat3bQZ5uEHL3i",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a955863cfcb8371ef11f4142a",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a955863cfcb8371ef11f4142a",
       "latestEpisode": {
         "title": "Uncovered: Will Nanomaterials Make Data Centers Cool Enough?",
         "date": "2026-12-03",

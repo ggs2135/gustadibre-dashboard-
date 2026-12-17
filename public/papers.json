@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:45:26.125Z",
+  "generatedAt": "2026-12-17T13:57:03.266Z",
   "items": [
     {
       "title": "Modernising Environmental Management in ISA: From Impact Assessment to Adoptive Governance",
@@ -59,43 +59,72 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Comparative life cycle assessment of integrated nitrogen, phosphorus, and potassium recovery from human urine",
+      "title": "Contemporary Intersections between Economics, Law, and Political Science: A Comparative Study of the United States, the European Union, China, and Canada",
       "authors": [
-        "Musie Welldegerima Atsbha",
-        "Treavor H. Boyer",
-        "Oded Nir",
-        "Dwarakanath Ravikumar"
+        "Mohamed Kamal Arafa El-Rakhawi"
       ],
-      "venue": "Journal of Environmental Management",
-      "date": "2026-12-15",
-      "abstract": "",
-      "link": "https://doi.org/10.1016/j.jenvman.2026.131637",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-12-17",
+      "abstract": "This comprehensive research examines the contemporary intersections between economics, law, and political science through a comparative analysis of four major global powers: the United States, the European Union, China, and Canada. The study investigates how these powers utilize legal frameworks and public policies…",
+      "link": "https://doi.org/10.5281/zenodo.25309061",
       "source": "OpenAlex"
     },
     {
-      "title": "Atıklardan Membran Teknolojileri ile Nadir Toprak Elementlerinin Geri Kazanımı",
+      "title": "Maintaining Planet Earth for All Living Beings: A Transdisciplinary Earth-System, Ecological, Technological, and Legal Framework for Planetary Stewardship",
       "authors": [
-        "Ayşe Yüksekdağ",
-        "Börte Köse‐Mutlu",
-        "Gizem Tuncay",
-        "Tugce Akca"
+        "Samuelson G Godwin"
       ],
-      "venue": null,
-      "date": "2026-12-15",
-      "abstract": "\"Rare Earth Elements (REEs) are essential building blocks of modern high-technology products, defense industry components and green energy transition, yet they are classified as critical minerals with extremely high supply risks due to the geographical concentration of primary deposits in limited regions on a global…",
-      "link": "https://doi.org/10.53478/tuba.978-625-5055-03-3.ch14",
+      "venue": "EarthArXiv (California Digital Library)",
+      "date": "2026-12-16",
+      "abstract": "Maintaining Planet Earth as a stable, resilient, and habitable biosphere for all living beings—human and non-human alike—requires simultaneously halting biophysical overshoot across interconnected Earth-system processes and dismantling the economic, legal, and infrastructural drivers of ecological collapse.…",
+      "link": "https://doi.org/10.31223/x5hc2m",
       "source": "OpenAlex"
     },
     {
-      "title": "Munzur Üniversitesi Nadir Toprak Elementleri Operasyonel Programı ve Güncel Durum",
+      "title": "Evolution of Global Trade Patterns in Rare-Earth-Related Products Under Carbon Neutrality Goals: Implications for Sustainable Development",
       "authors": [
-        "Kenan Peker",
-        "Ceren Erüst"
+        "Wei Cui",
+        "Jie Liu",
+        "Xiangmei Jin"
       ],
-      "venue": null,
-      "date": "2026-12-15",
-      "abstract": "\"Munzur University’s Rare Earth Elements (REE) Operational Program addresses Türkiye’s R&D, product development, education, capacity-building, and regional development objectives in the fields of strategic raw materials and advanced technology applications through a holistic approach. Within the scope of Munzur…",
-      "link": "https://doi.org/10.53478/tuba.978-625-5055-03-3.ch04",
+      "venue": "Sustainability",
+      "date": "2026-12-16",
+      "abstract": "As the global low-carbon transition advances, the availability of critical minerals is becoming increasingly important to clean energy technologies and sustainable industrial development. International trade plays a vital role in connecting mineral supply with the material requirements of this transition. However,…",
+      "link": "https://doi.org/10.3390/su182412892",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Seq 399_ Beyond the Doral Deadlock: Structural Limits of Multilateral AI Governance Refusal, Critical-Mineral Supply-Chain Friction, and Vendor-Agnostic Physical Containment",
+      "authors": [
+        "Yoko(洋子) Hasebe (長谷部)"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-12-16",
+      "abstract": "Analyzing the geopolitical and structural dynamics surrounding the December 2026 G20 Summit in Doral, Miami (the Doral Declaration)—including the rejection of multilateral international AI governance by the United States, friction across safety-oriented versus sovereign/voluntary governance postures, and calls to…",
+      "link": "https://doi.org/10.5281/zenodo.25306180",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Climate Change, Energy Security and Human Security: An Integrated Review",
+      "authors": [
+        "Vedaprakash Arya"
+      ],
+      "venue": "Knowledgeable Research A Multidisciplinary Journal",
+      "date": "2026-12-16",
+      "abstract": "Climate change, energy security and human security are usually studied in separate literatures, yet they form one coupled system. Climate change disrupts energy supply, demand and infrastructure; energy insecurity, in turn, erodes the health, livelihoods, safety and dignity that the human security paradigm seeks to…",
+      "link": "https://knowledgeableresearch.com/index.php/1/article/view/1115",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Digital certification of products from mining-extraction companies as a tool for managing the supply chain of critical minerals and enhancing Ukraine’s investment attractiveness",
+      "authors": [
+        "S. О. Pomohaiev",
+        "Марина Іванова"
+      ],
+      "venue": "Management of Economy: Theory and Practice. Chumachenko’s Annals",
+      "date": "2026-12-14",
+      "abstract": "The article examines the digital passporting of mining products as a tool for enhancing the transparency of critical mineral supply chains. It identifies the specific features of mineral raw material data management arising from the splitting, consolidation and blending of production batches, changes in their…",
+      "link": "https://doi.org/10.37405/2221-1187.2026.180-194",
       "source": "OpenAlex"
     },
     {
@@ -156,43 +185,6 @@
       "date": "2026-12-07",
       "abstract": "International trade is essential to matching rising demand for critical minerals with available supply, but growing concentration, export restrictions, geopolitical tensions, and non-market policies are increasing vulnerabilities in global supply chains. This report examines the implications of these developments for…",
       "link": "https://doi.org/10.1787/78f969ed-en",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Beyond Oil and Gas: Energy Power and the Struggle for a Green World Order",
-      "authors": [
-        "Vishnu Prakash Mangu"
-      ],
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-12-07",
-      "abstract": "The global shift towards clean energy is changing the foundations of international power. However, this transition does not end geopolitical competition. It creates new forms of strategic dependence and industrial rivalry. This article examines how the green energy transition is reshaping international relations…",
-      "link": "https://doi.org/10.5281/zenodo.25126394",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Global responsibility and governance of nickel mining in Indonesia under the sustainable development goals",
-      "authors": [
-        "Arini Dyah Sarashwati",
-        "Tarsisius Murwadji",
-        "Enni Soerjati Priowirjanto"
-      ],
-      "venue": "Discover Sustainability",
-      "date": "2026-12-05",
-      "abstract": "Nickel has emerged as a critical mineral in the global energy transition, shifting from a conventional industrial input to an essential component in lithium-ion battery production. Indonesia holds approximately 42% of global nickel reserves and has implemented an aggressive downstream industrial strategy, including…",
-      "link": "https://doi.org/10.1007/s43621-026-04972-2",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Industrial Policy and Critical Minerals: Trade and Investment Dynamics in Asia and the Pacific",
-      "authors": [
-        "Simon J. Evenett",
-        "Fernando Martin",
-        "Ana Elena Sancho"
-      ],
-      "venue": null,
-      "date": "2026-12-01",
-      "abstract": "Economies in Asia and the Pacific are reshaping critical‑mineral supply chains. Using new evidence from trade, foreign direct investment/mergers and acquisitions, and econometric data, this paper shows subsidies work with lags, facilitation works fast, and export controls attract foreign investment only when…",
-      "link": "https://doi.org/10.22617/wps260561-2",
       "source": "OpenAlex"
     },
     {
