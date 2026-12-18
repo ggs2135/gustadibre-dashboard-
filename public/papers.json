@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:57:03.266Z",
+  "generatedAt": "2026-12-18T13:36:13.771Z",
   "items": [
     {
       "title": "Modernising Environmental Management in ISA: From Impact Assessment to Adoptive Governance",
@@ -59,38 +59,38 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Contemporary Intersections between Economics, Law, and Political Science: A Comparative Study of the United States, the European Union, China, and Canada",
+      "title": "Geochemical and mineralogical data from coal and coal ash collected in Northern Vietnam, 2023 (ver. 2.0, December 2026)",
       "authors": [
-        "Mohamed Kamal Arafa El-Rakhawi"
+        "Denise M. Levitan",
+        "Allan Kolker",
+        "Brett J. Valentine"
       ],
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "venue": "USGS DOI Tool Production Environment",
       "date": "2026-12-17",
-      "abstract": "This comprehensive research examines the contemporary intersections between economics, law, and political science through a comparative analysis of four major global powers: the United States, the European Union, China, and Canada. The study investigates how these powers utilize legal frameworks and public policies…",
-      "link": "https://doi.org/10.5281/zenodo.25309061",
+      "abstract": "Coal and its combustion products (ash) are of interest as potential unconventional sources of critical minerals, particularly rare earth elements (REE). Vietnam has large coal reserves and employs coal-fired power plants to generate more electricity than any other energy source. Because there are limited data…",
+      "link": "https://doi.org/10.5066/p14jms9a",
       "source": "OpenAlex"
     },
     {
-      "title": "Maintaining Planet Earth for All Living Beings: A Transdisciplinary Earth-System, Ecological, Technological, and Legal Framework for Planetary Stewardship",
+      "title": "Advancing Group 13 chemistry in the context of critical minerals: recovery and functional materials",
       "authors": [
-        "Samuelson G Godwin"
+        "Beth Jane Murray"
       ],
-      "venue": "EarthArXiv (California Digital Library)",
-      "date": "2026-12-16",
-      "abstract": "Maintaining Planet Earth as a stable, resilient, and habitable biosphere for all living beings—human and non-human alike—requires simultaneously halting biophysical overshoot across interconnected Earth-system processes and dismantling the economic, legal, and infrastructural drivers of ecological collapse.…",
-      "link": "https://doi.org/10.31223/x5hc2m",
+      "venue": "Research Portal (Queen's University Belfast)",
+      "date": "2026-12-17",
+      "abstract": "The aim of this work was to advance Group 13 chemistry in the context of critical minerals, focusing on gallium recovery and functional materials based on indium and aluminium. Deep eutectic solvents (DESs) and liquid coordination complexes (LCCs) were investigated for metal separation, nanomaterial synthesis and…",
+      "link": "https://pure.qub.ac.uk/en/studentTheses/80d78259-0fbf-4308-b6a6-7461910e2f96",
       "source": "OpenAlex"
     },
     {
-      "title": "Evolution of Global Trade Patterns in Rare-Earth-Related Products Under Carbon Neutrality Goals: Implications for Sustainable Development",
+      "title": "Sustainable Mineral Resources and Resource Security: A Systematic Review of Financialisation, Price Volatility, and Capital Allocation",
       "authors": [
-        "Wei Cui",
-        "Jie Liu",
-        "Xiangmei Jin"
+        "Krzysztof Podgórski"
       ],
-      "venue": "Sustainability",
-      "date": "2026-12-16",
-      "abstract": "As the global low-carbon transition advances, the availability of critical minerals is becoming increasingly important to clean energy technologies and sustainable industrial development. International trade plays a vital role in connecting mineral supply with the material requirements of this transition. However,…",
-      "link": "https://doi.org/10.3390/su182412892",
+      "venue": "Resources",
+      "date": "2026-12-17",
+      "abstract": "The low-carbon transition has shifted strategic dependence from fossil fuels to critical mineral resources (lithium, cobalt, nickel, copper, and rare earth elements). However, mineral resource scarcity, extractive-industry concentration, and geopolitical bottlenecks amplify price volatility and threaten sustainable…",
+      "link": "https://doi.org/10.3390/resources15120170",
       "source": "OpenAlex"
     },
     {

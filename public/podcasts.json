@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T13:57:02.272Z",
+  "generatedAt": "2026-12-18T13:36:12.597Z",
   "shows": [
     {
       "name": "Café da Manhã",
       "showUrl": "https://open.spotify.com/show/6WRTzGhq3uFxMrxHrHh1lo",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
       "latestEpisode": {
-        "title": "Os recados de Lula para Trump no G20",
-        "date": "2026-12-17",
-        "url": "https://open.spotify.com/episode/0IQfrBvi7gJPQtRSWQKKrt",
+        "title": "As teorias da conspiração no Brasil",
+        "date": "2026-12-18",
+        "url": "https://open.spotify.com/episode/3l3WZXqqRus5l7VJAu7yXR",
         "isNew": true
       }
     },
@@ -17,20 +17,20 @@
       "showUrl": "https://open.spotify.com/show/5P157mPqe1KiFcrNX56YBz",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
       "latestEpisode": {
-        "title": "#730: Palmeiras deu vexame no Mundial? Qual a nota da temporada?",
-        "date": "2026-12-14",
-        "url": "https://open.spotify.com/episode/3go9g5Zm4nBYPCH3szcnIi",
+        "title": "De Carona #27: Palmeiras vai largar o Paulistão? O Vasco de 2027 e outras perguntas para Tironi e Arnaldo",
+        "date": "2026-12-17",
+        "url": "https://open.spotify.com/episode/2SHhhJXw709iUD1YaP7Dlu",
         "isNew": true
       }
     },
     {
       "name": "WSJ What's News",
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "Trump Vetoes Latest Epstein Files Bill",
-        "date": "2026-12-17",
-        "url": "https://open.spotify.com/episode/7he5dGtmajuVn96cAAVtkw",
+        "title": "Cyberattacks Are Knocking Out State Unemployment Systems",
+        "date": "2026-12-18",
+        "url": "https://open.spotify.com/episode/4G8oaxX8N6lKZ83EoEK1uE",
         "isNew": true
       }
     },
