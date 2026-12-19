@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-18T13:36:12.597Z",
+  "generatedAt": "2026-12-19T12:55:20.334Z",
   "shows": [
     {
       "name": "Café da Manhã",
       "showUrl": "https://open.spotify.com/show/6WRTzGhq3uFxMrxHrHh1lo",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
       "latestEpisode": {
         "title": "As teorias da conspiração no Brasil",
         "date": "2026-12-18",
@@ -17,9 +17,9 @@
       "showUrl": "https://open.spotify.com/show/5P157mPqe1KiFcrNX56YBz",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
       "latestEpisode": {
-        "title": "De Carona #27: Palmeiras vai largar o Paulistão? O Vasco de 2027 e outras perguntas para Tironi e Arnaldo",
-        "date": "2026-12-17",
-        "url": "https://open.spotify.com/episode/2SHhhJXw709iUD1YaP7Dlu",
+        "title": "#731:  Jorginho punido e Papa chega ao Flamengo! Quem vai ser a terceira força em 2027?",
+        "date": "2026-12-18",
+        "url": "https://open.spotify.com/episode/7Gig6oytsHRSI91b0zMTxy",
         "isNew": true
       }
     },
@@ -28,9 +28,9 @@
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "Cyberattacks Are Knocking Out State Unemployment Systems",
-        "date": "2026-12-18",
-        "url": "https://open.spotify.com/episode/4G8oaxX8N6lKZ83EoEK1uE",
+        "title": "The Movies Actually Worth Your Time This 2026 Holiday Season",
+        "date": "2026-12-19",
+        "url": "https://open.spotify.com/episode/3tozgJDpIbn8Mncliu1ssi",
         "isNew": true
       }
     },
@@ -48,7 +48,7 @@
     {
       "name": "Stereo Chemistry",
       "showUrl": "https://open.spotify.com/show/7LuXGgxffat3bQZ5uEHL3i",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a955863cfcb8371ef11f4142a",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a955863cfcb8371ef11f4142a",
       "latestEpisode": {
         "title": "Uncovered: Will Nanomaterials Make Data Centers Cool Enough?",
         "date": "2026-12-03",

@@ -1,43 +1,88 @@
 {
-  "generatedAt": "2026-12-18T13:36:11.904Z",
+  "generatedAt": "2026-12-19T12:55:18.538Z",
   "items": [
     {
-      "headline": "London Symposium: Boyd sees 50 years at Hope Bay",
-      "summary": "Agnico Eagle Mines (TSX, NYSE: AEM) could spend half a century at Hope Bay in Nunavut, Chair Sean Boyd says. The gold producer approved the... The post London Symposium: Boyd sees 50 years at Hope Bay appeared first on…",
+      "headline": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
+      "summary": "A mining firm alleges the Trump administration is favoring a company linked to a U.A.E. royal in a dispute over a site with potentially more than $100 billion of gold.",
+      "category": "politics",
+      "minerals": [],
+      "source": "WSJ — World News",
+      "date": "2026-12-19",
+      "link": "https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews"
+    },
+    {
+      "headline": "Op-Ed: Software vs Bootware",
+      "summary": "Deep in the Gabonese jungle, an intrepid team of geologists is chasing an airborne magnetic anomaly. The target turns out to be waist-deep in water. They collect samples and leeches in roughly equal measure as the fog…",
+      "category": "supply",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-12-18",
+      "link": "https://www.mining.com/op-ed-software-vs-bootware/"
+    },
+    {
+      "headline": "UV laser pulses open a cobalt cage and let water in",
+      "summary": "To prevent heavy metals from reacting further, chemists can expose them to chelating agents, which surround heavy metals like a cage. This strategy can be used, for example, to remove heavy metals from water. But are…",
+      "category": "supply",
+      "minerals": [
+        "Cobalt"
+      ],
+      "source": "Phys.org Chemistry",
+      "date": "2026-12-18",
+      "link": "https://phys.org/news/2026-12-uv-laser-pulses-cobalt-cage.html"
+    },
+    {
+      "headline": "US Department of Energy awards UTEP $2.5 million grant to fund master’s in mining",
+      "summary": "The U.S. Department of Energy (DOE) has awarded The University of Texas at El Paso $2.5 million to launch a Master of Engineering in Mining Engineering Management. The effort is part of a nationwide initiative to grow…",
+      "category": "funding",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-12-18",
+      "link": "https://www.mining.com/us-department-of-energy-awards-utep-2-5-million-grant-to-fund-masters-in-mining/"
+    },
+    {
+      "headline": "Sprott, Yellow Cake eye $10B uranium fund tie-up",
+      "summary": "The Sprott Physical Uranium Trust (TSX: U.U for USD; U.UN for CAD) and Britain’s Yellow Cake (LSE: YCA) are in advanced merger talks that would create... The post Sprott, Yellow Cake eye $10B uranium fund tie-up…",
       "category": "supply",
       "minerals": [],
       "source": "The Northern Miner",
       "date": "2026-12-18",
-      "link": "https://www.northernminer.com/news/london-symposium-boyd-sees-50-years-at-hope-bay/1003903669/"
+      "link": "https://www.northernminer.com/news/sprott-yellow-cake-eye-10b-uranium-fund/1003903693/"
     },
     {
-      "headline": "Hitachi Construction Machinery boosts autonomous mining acquiring physical AI company DeepX",
-      "summary": "Hitachi Construction Machinery – soon to be LANDCROS as of April 2027 – has made fellow Japanese company DeepX, Inc, a developer of AI-powered autonomous driving systems and other technologies for construction…",
+      "headline": "I-80 Gold’s Cove capital cost more than doubles",
+      "summary": "I-80 Gold (TSX: IAU; NYSE-A: IAUX) faces more than double the previously estimated cost of developing its Cove underground gold project in Nevada, with nearly... The post I-80 Gold’s Cove capital cost more than doubles…",
       "category": "supply",
       "minerals": [],
-      "source": "International Mining",
+      "source": "The Northern Miner",
       "date": "2026-12-18",
-      "link": "https://im-mining.com/2026/12/18/hitachi-construction-machinery-boosts-autonomous-mining-acquiring-physical-ai-company-deepx/"
+      "link": "https://www.northernminer.com/news/i-80-golds-cove-capital-cost-more-than-doubles/1003903673/"
     },
     {
-      "headline": "Minerals 260 enlists Zenith Energy to provide hybrid power at Bullabulling gold project",
-      "summary": "Minerals 260 Limited has selected Zenith Energy as the preferred power provider for its 100%-owned 6.2 Moz Bullabulling gold project in Western Australia. The Early Works Agreement (EWA) that has been executed with…",
-      "category": "supply",
+      "headline": "Paramount wins Oregon gold permits in state first",
+      "summary": "Paramount Gold Nevada (NYSE-A: PZG) says its Grassy Mountain gold project is the first to clear Oregon’s 35-year-old permitting process for mines that use chemicals to extract metals. Shares rose. Oregon issued final…",
+      "category": "economic",
       "minerals": [],
-      "source": "International Mining",
-      "date": "2026-12-18",
-      "link": "https://im-mining.com/2026/12/18/minerals-260-enlists-zenith-energy-to-provide-hybrid-power-at-bullabulling-gold-project/"
-    },
-    {
-      "headline": "Implats to take full control of Mimosa for $220 million",
-      "summary": "Impala Platinum Holdings (JSE: IMP) has agreed to pay $220 million in cash for Sibanye-Stillwater’s 50% stake in Zimbabwe’s Mimosa platinum group metals mine, a deal that would give Implats full ownership, the…",
-      "category": "supply",
-      "minerals": [
-        "Platinum"
-      ],
       "source": "MINING.com",
       "date": "2026-12-18",
-      "link": "https://www.mining.com/implats-to-take-full-control-of-mimosa-for-220-million/"
+      "link": "https://www.mining.com/paramount-wins-oregon-gold-permits-in-state-first/"
+    },
+    {
+      "headline": "Magrathea advances US magnesium plant toward construction in Utah",
+      "summary": "US startup Magrathea has begun procuring major capital equipment for its first commercial demonstration plant in Utah, marking a step toward rebuilding domestic magnesium production. Founded in California, the…",
+      "category": "funding",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-12-18",
+      "link": "https://www.mining.com/magrathea-advances-us-magnesium-plant-toward-construction-in-utah/"
+    },
+    {
+      "headline": "London Symposium video: Why startups pick Sudbury",
+      "summary": "Sudbury, Ont., has an edge over Perth and Santiago for mining technology startups looking for investors and their first customers, says Don Duval, head of... The post London Symposium video: Why startups pick Sudbury…",
+      "category": "funding",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-18",
+      "link": "https://www.northernminer.com/video/london-symposium-video-why-startups-pick-sudbury/1003903701/"
     },
     {
       "headline": "Arca lands $84 million carbon removal deal to turn Quebec mine waste into climate solution",
@@ -47,61 +92,6 @@
       "source": "MINING.com",
       "date": "2026-12-17",
       "link": "https://www.mining.com/arca-lands-84-million-carbon-removal-deal-to-turn-quebec-mine-waste-into-climate-solution/"
-    },
-    {
-      "headline": "Copper price surges back above $12,000 as short sellers retreat",
-      "summary": "Copper surged back above $12,000 a tonne on Thursday, its biggest one-day gain this month, as speculators who had bet on further declines rushed to close their positions after a rebound in technology stocks. Comex…",
-      "category": "economic",
-      "minerals": [
-        "Copper"
-      ],
-      "source": "MINING.com",
-      "date": "2026-12-17",
-      "link": "https://www.mining.com/copper-price-surges-back-above-12000-as-short-sellers-retreat/"
-    },
-    {
-      "headline": "Pentagon backs US coal-to-graphite technology commercialization with $13 million",
-      "summary": "Maryland-based materials startup Terrion emerged from stealth on Wednesday with an oversubscribed $13.25 million seed financing round and a $16.5 million US Department of War-backed project to scale its technology for…",
-      "category": "funding",
-      "minerals": [
-        "Graphite"
-      ],
-      "source": "MINING.com",
-      "date": "2026-12-16",
-      "link": "https://www.mining.com/pentagon-backs-us-coal-to-graphite-technology-commercialization-with-13-million/"
-    },
-    {
-      "headline": "Zimbabwe weighs delay to lithium export ban",
-      "summary": "Zimbabwe has agreed to discuss a lithium miners’ request for about nine more months to build processing plants before a ban on […] The post Zimbabwe weighs delay to lithium export ban appeared first on Canadian Mining…",
-      "category": "politics",
-      "minerals": [
-        "Lithium"
-      ],
-      "source": "Canadian Mining Journal",
-      "date": "2026-12-16",
-      "link": "https://www.canadianminingjournal.com/news/zimbabwe-weighs-delay-to-lithium-export-ban/"
-    },
-    {
-      "headline": "Zimbabwe weighs delay to lithium export ban",
-      "summary": "Zimbabwe has agreed to discuss a lithium miners’ request for about nine more months to build processing plants before a ban on concentrate exports takes effect in Africa’s largest lithium-producing country. A cabinet…",
-      "category": "politics",
-      "minerals": [
-        "Lithium"
-      ],
-      "source": "MINING.com",
-      "date": "2026-12-16",
-      "link": "https://www.mining.com/zimbabwe-weighs-delay-to-lithium-export-ban/"
-    },
-    {
-      "headline": "Zimbabwe weighs delay to lithium export ban",
-      "summary": "Zimbabwe has agreed to discuss a lithium miners’ request for about nine more months to build processing plants before a ban on concentrate exports takes... The post Zimbabwe weighs delay to lithium export ban appeared…",
-      "category": "politics",
-      "minerals": [
-        "Lithium"
-      ],
-      "source": "The Northern Miner",
-      "date": "2026-12-16",
-      "link": "https://www.northernminer.com/news/zimbabwe-weighs-delay-to-lithium-export-ban/1003903559/"
     }
   ]
 }

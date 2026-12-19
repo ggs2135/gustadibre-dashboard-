@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:36:13.771Z",
+  "generatedAt": "2026-12-19T12:55:21.521Z",
   "items": [
     {
       "title": "Modernising Environmental Management in ISA: From Impact Assessment to Adoptive Governance",
@@ -59,38 +59,69 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Geochemical and mineralogical data from coal and coal ash collected in Northern Vietnam, 2023 (ver. 2.0, December 2026)",
+      "title": "Neutronic cocktail effects in compositionally complex materials",
       "authors": [
-        "Denise M. Levitan",
-        "Allan Kolker",
-        "Brett J. Valentine"
+        "Matthew I. Brand",
+        "Edward G. Obbard",
+        "Jim Pickles",
+        "Gurdeep Singh Kamal"
       ],
-      "venue": "USGS DOI Tool Production Environment",
-      "date": "2026-12-17",
-      "abstract": "Coal and its combustion products (ash) are of interest as potential unconventional sources of critical minerals, particularly rare earth elements (REE). Vietnam has large coal reserves and employs coal-fired power plants to generate more electricity than any other energy source. Because there are limited data…",
-      "link": "https://doi.org/10.5066/p14jms9a",
+      "venue": "Materials Today Advances",
+      "date": "2026-12-18",
+      "abstract": "Compositionally complex materials (CCMs) have received significant interest in the nuclear materials community due to their perceived radiation damage tolerance. However, the effects of elemental mixing on radiation attenuation in CCMs, which directly impacts the materials performance in nuclear applications, has…",
+      "link": "https://doi.org/10.1016/j.mtadv.2026.101099",
       "source": "OpenAlex"
     },
     {
-      "title": "Advancing Group 13 chemistry in the context of critical minerals: recovery and functional materials",
+      "title": "Data from: Discriminating Cobalt, Nickel and Manganese from Lithium using Nanocellulose Hydrogels Containing Nitrogen-Doped Carbon Dots",
       "authors": [
-        "Beth Jane Murray"
+        "Debra W. Taylor",
+        "Vasishta Somayaji",
+        "Jie Liu",
+        "A‐Andrew D. Jones"
       ],
-      "venue": "Research Portal (Queen's University Belfast)",
-      "date": "2026-12-17",
-      "abstract": "The aim of this work was to advance Group 13 chemistry in the context of critical minerals, focusing on gallium recovery and functional materials based on indium and aluminium. Deep eutectic solvents (DESs) and liquid coordination complexes (LCCs) were investigated for metal separation, nanomaterial synthesis and…",
-      "link": "https://pure.qub.ac.uk/en/studentTheses/80d78259-0fbf-4308-b6a6-7461910e2f96",
+      "venue": "Johns Hopkins Research Data Repository",
+      "date": "2026-12-18",
+      "abstract": "The expansion of lithium-ion battery manufacturing and recycling has increased demand for rapid, low-cost methods capable of distinguishing critical minerals within complex recycling streams. Carbon dots have been proposed as sensors due their photoluminescence and coordination chemistry, however, have seen limited…",
+      "link": "https://doi.org/10.7924/r4r610",
       "source": "OpenAlex"
     },
     {
-      "title": "Sustainable Mineral Resources and Resource Security: A Systematic Review of Financialisation, Price Volatility, and Capital Allocation",
+      "title": "Advancing the Energy Transition through Critical Minerals, Geothermal Energy, and Carbon Management: A Critical Review",
       "authors": [
-        "Krzysztof Podgórski"
+        "Gilbert Samukonga",
+        "Phanuel Chuka Hakwendenda",
+        "Josephat Kalezhi"
       ],
-      "venue": "Resources",
-      "date": "2026-12-17",
-      "abstract": "The low-carbon transition has shifted strategic dependence from fossil fuels to critical mineral resources (lithium, cobalt, nickel, copper, and rare earth elements). However, mineral resource scarcity, extractive-industry concentration, and geopolitical bottlenecks amplify price volatility and threaten sustainable…",
-      "link": "https://doi.org/10.3390/resources15120170",
+      "venue": "Journal of Energy Research and Reviews",
+      "date": "2026-12-18",
+      "abstract": "Decarbonisation strategies depend increasingly on three groups of subsurface-based resources and technologies: the critical minerals that low-carbon technologies require, geothermal energy as a source of firm heat and electricity, and carbon management, which spans point-source carbon capture and storage and carbon…",
+      "link": "https://doi.org/10.9734/jenrr/2026/v18i12564",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Reko Diq and Pakistan's Strategic Horizon: Geopolitics, Economic Resilience, and Security Synergy",
+      "authors": [
+        "Ayyaz Gull"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-12-18",
+      "abstract": "This working paper examines the Reko Diq copper and gold project in Balochistan not merely as a commercial mining venture, but as a critical test of Pakistan’s strategic, economic, and internal cohesion. Positioned in Chagai at the intersection of Pakistan, Iran, and Afghanistan, the project carries significant…",
+      "link": "https://doi.org/10.5281/zenodo.25393323",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Dynamic assessment of risk and resilience in critical mineral supply chain: A complex network approach based on firm-level trade linkages across the full value chain",
+      "authors": [
+        "Qian Zhi",
+        "Shunxin Ye",
+        "Jian Chai",
+        "Shouyang Wang"
+      ],
+      "venue": "Research Square",
+      "date": "2026-12-18",
+      "abstract": "Critical mineral resources, as a core foundation for emerging industries, face severe challenges in industrial chain security. Existing studies have rarely examined weak links and sources of risk in supply chains through inter-firm trade relationships. Based on trade data for 988 firms across the full global critical…",
+      "link": "https://doi.org/10.21203/rs.3.rs-11854047/v1",
       "source": "OpenAlex"
     },
     {
@@ -160,31 +191,6 @@
       "date": "2026-12-10",
       "abstract": "The global scramble for critical minerals, driven by the green transition and intensifying great-power competition, raises the question of whether resource-rich countries of the Global South face renewed forms of colonial subordination. Drawing on the theory of unequal exchange, dependency theory, and Gramsci’s…",
       "link": "https://doi.org/10.1080/19436149.2026.2772685",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Zimbabwe-China Strategic Cooperation, Lithium Politics and Economic Sovereignty under the Belt and Road Initiative",
-      "authors": [
-        "Clive Chiridza",
-        "Torque Mude",
-        "Donald Peter Chimanikire",
-        "Garikai Muchemwa"
-      ],
-      "venue": "The Review of Rural Resilience Praxis",
-      "date": "2026-12-08",
-      "abstract": "Lithium has become one of the most important minerals in the global transition to clean energy. Zimbabwe possesses some of Africa’s largest lithium reserves and has attracted significant Chinese investment under the Belt and Road Initiative (BRI). Chinese companies have invested in lithium mining, processing…",
-      "link": "https://doi.org/10.71458/w980p461",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Critical Minerals, International Trade and Economic Security",
-      "authors": [
-        "OECD"
-      ],
-      "venue": "OECD eBooks",
-      "date": "2026-12-07",
-      "abstract": "International trade is essential to matching rising demand for critical minerals with available supply, but growing concentration, export restrictions, geopolitical tensions, and non-market policies are increasing vulnerabilities in global supply chains. This report examines the implications of these developments for…",
-      "link": "https://doi.org/10.1787/78f969ed-en",
       "source": "OpenAlex"
     },
     {
