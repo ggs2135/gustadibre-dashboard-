@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:55:20.334Z",
+  "generatedAt": "2026-12-20T13:00:17.028Z",
   "shows": [
     {
       "name": "Café da Manhã",
@@ -28,9 +28,9 @@
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "The Movies Actually Worth Your Time This 2026 Holiday Season",
-        "date": "2026-12-19",
-        "url": "https://open.spotify.com/episode/3tozgJDpIbn8Mncliu1ssi",
+        "title": "A Third of Everything Is Now Made in China",
+        "date": "2026-12-20",
+        "url": "https://open.spotify.com/episode/2o9J4QEI3uNILygMdxKLWN",
         "isNew": true
       }
     },
@@ -42,7 +42,7 @@
         "title": "The Battery That Saved Electric Cars: The Fuels That Drive Us, Episode 3",
         "date": "2026-12-17",
         "url": "https://open.spotify.com/episode/1PfxHTon5hQbcJZse8Rbxa",
-        "isNew": true
+        "isNew": false
       }
     },
     {
