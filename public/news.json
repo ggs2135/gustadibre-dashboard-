@@ -1,6 +1,44 @@
 {
-  "generatedAt": "2026-12-20T13:00:16.222Z",
+  "generatedAt": "2026-12-21T16:34:05.904Z",
   "items": [
+    {
+      "headline": "Pentagon lifts Yukon tungsten backing to $29.5M",
+      "summary": "Fireweed Metals (TSX: FWZ; US-OTC: FWEDF) has landed up to $13.7 million (C$19.8 million) from the United States’ government to advance its Mactung tungsten project... The post Pentagon lifts Yukon tungsten backing to…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-21",
+      "link": "https://www.northernminer.com/news/pentagon-lifts-yukon-tungsten-backing-to-29-5m/1003903733/"
+    },
+    {
+      "headline": "Stratum AI supports Coeur Mining’s processing operations",
+      "summary": "Stratum AI says its artificial intelligence (AI) models helped Coeur Mining (TSX: CDE) with its crusher and processing operations. In a Thursday […] The post Stratum AI supports Coeur Mining’s processing operations…",
+      "category": "supply",
+      "minerals": [],
+      "source": "Canadian Mining Journal",
+      "date": "2026-12-21",
+      "link": "https://www.canadianminingjournal.com/news/stratum-ai-supports-coeur-minings-processing-operations/"
+    },
+    {
+      "headline": "G Mining eyes $923M third gold mine in Brazil",
+      "summary": "G Mining Ventures (TSX: GMIN; US-OTC: GMINF) expects to use cash flow from its first two gold mines to finance a third operation, the $923-million... The post G Mining eyes $923M third gold mine in Brazil appeared…",
+      "category": "supply",
+      "minerals": [
+        "Brazil"
+      ],
+      "source": "The Northern Miner",
+      "date": "2026-12-21",
+      "link": "https://www.northernminer.com/news/g-mining-eyes-923m-third-gold-mine-in-brazil/1003903722/"
+    },
+    {
+      "headline": "Metso lands €10M supply deal in Australia",
+      "summary": "Primary Gold, a subsidiary of Hanking Gold (HKEX: 3788), has ordered key processing equipment from Metso to support its Mt Bundy gold […] The post Metso lands €10M supply deal in Australia appeared first on Canadian…",
+      "category": "supply",
+      "minerals": [],
+      "source": "Canadian Mining Journal",
+      "date": "2026-12-21",
+      "link": "https://www.canadianminingjournal.com/news/metso-lands-e10m-supply-deal-in-australia/"
+    },
     {
       "headline": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
       "summary": "A mining firm alleges the Trump administration is favoring a company linked to a U.A.E. royal in a dispute over a site with potentially more than $100 billion of gold.",
@@ -11,26 +49,6 @@
       "link": "https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews"
     },
     {
-      "headline": "Op-Ed: Software vs Bootware",
-      "summary": "Deep in the Gabonese jungle, an intrepid team of geologists is chasing an airborne magnetic anomaly. The target turns out to be waist-deep in water. They collect samples and leeches in roughly equal measure as the fog…",
-      "category": "supply",
-      "minerals": [],
-      "source": "MINING.com",
-      "date": "2026-12-18",
-      "link": "https://www.mining.com/op-ed-software-vs-bootware/"
-    },
-    {
-      "headline": "UV laser pulses open a cobalt cage and let water in",
-      "summary": "To prevent heavy metals from reacting further, chemists can expose them to chelating agents, which surround heavy metals like a cage. This strategy can be used, for example, to remove heavy metals from water. But are…",
-      "category": "supply",
-      "minerals": [
-        "Cobalt"
-      ],
-      "source": "Phys.org Chemistry",
-      "date": "2026-12-18",
-      "link": "https://phys.org/news/2026-12-uv-laser-pulses-cobalt-cage.html"
-    },
-    {
       "headline": "US Department of Energy awards UTEP $2.5 million grant to fund master’s in mining",
       "summary": "The U.S. Department of Energy (DOE) has awarded The University of Texas at El Paso $2.5 million to launch a Master of Engineering in Mining Engineering Management. The effort is part of a nationwide initiative to grow…",
       "category": "funding",
@@ -38,24 +56,6 @@
       "source": "MINING.com",
       "date": "2026-12-18",
       "link": "https://www.mining.com/us-department-of-energy-awards-utep-2-5-million-grant-to-fund-masters-in-mining/"
-    },
-    {
-      "headline": "Sprott, Yellow Cake eye $10B uranium fund tie-up",
-      "summary": "The Sprott Physical Uranium Trust (TSX: U.U for USD; U.UN for CAD) and Britain’s Yellow Cake (LSE: YCA) are in advanced merger talks that would create... The post Sprott, Yellow Cake eye $10B uranium fund tie-up…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-18",
-      "link": "https://www.northernminer.com/news/sprott-yellow-cake-eye-10b-uranium-fund/1003903693/"
-    },
-    {
-      "headline": "I-80 Gold’s Cove capital cost more than doubles",
-      "summary": "I-80 Gold (TSX: IAU; NYSE-A: IAUX) faces more than double the previously estimated cost of developing its Cove underground gold project in Nevada, with nearly... The post I-80 Gold’s Cove capital cost more than doubles…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-18",
-      "link": "https://www.northernminer.com/news/i-80-golds-cove-capital-cost-more-than-doubles/1003903673/"
     },
     {
       "headline": "Paramount wins Oregon gold permits in state first",
@@ -74,24 +74,6 @@
       "source": "MINING.com",
       "date": "2026-12-18",
       "link": "https://www.mining.com/magrathea-advances-us-magnesium-plant-toward-construction-in-utah/"
-    },
-    {
-      "headline": "London Symposium video: Why startups pick Sudbury",
-      "summary": "Sudbury, Ont., has an edge over Perth and Santiago for mining technology startups looking for investors and their first customers, says Don Duval, head of... The post London Symposium video: Why startups pick Sudbury…",
-      "category": "funding",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-18",
-      "link": "https://www.northernminer.com/video/london-symposium-video-why-startups-pick-sudbury/1003903701/"
-    },
-    {
-      "headline": "Arca lands $84 million carbon removal deal to turn Quebec mine waste into climate solution",
-      "summary": "Canadian carbon removal technology company Arca Climate Technologies has announced its first commercial carbon removal project in Canada, backed by an $84 million offtake agreement with some of the world’s largest…",
-      "category": "funding",
-      "minerals": [],
-      "source": "MINING.com",
-      "date": "2026-12-17",
-      "link": "https://www.mining.com/arca-lands-84-million-carbon-removal-deal-to-turn-quebec-mine-waste-into-climate-solution/"
     }
   ]
 }
