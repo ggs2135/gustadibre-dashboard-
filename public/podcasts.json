@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-21T16:34:06.803Z",
+  "generatedAt": "2026-12-22T14:46:25.014Z",
   "shows": [
     {
       "name": "Café da Manhã",
       "showUrl": "https://open.spotify.com/show/6WRTzGhq3uFxMrxHrHh1lo",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
       "latestEpisode": {
-        "title": "O que o Brasil quer ser?",
-        "date": "2026-12-21",
-        "url": "https://open.spotify.com/episode/3oyx5j50SFQFb9dXjPlwYG",
+        "title": "O brasileiro está vivendo mais; como viver melhor?",
+        "date": "2026-12-22",
+        "url": "https://open.spotify.com/episode/4Sbl7VjGGfdhNb5kuZ1Nhs",
         "isNew": true
       }
     },
     {
       "name": "Posse de Bola",
       "showUrl": "https://open.spotify.com/show/5P157mPqe1KiFcrNX56YBz",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
       "latestEpisode": {
         "title": "#732: Corinthians faz acordo com Yuri Alberto! São Paulo sem  o Morumbi no Brasileirão?",
         "date": "2026-12-21",
@@ -26,11 +26,11 @@
     {
       "name": "WSJ What's News",
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "Congress Breaks 65-Year Defense Bill Streak",
-        "date": "2026-12-21",
-        "url": "https://open.spotify.com/episode/3UJq6nfqs8NInr5bsE8m5F",
+        "title": "What Turns Americans Into Entrepreneurs",
+        "date": "2026-12-22",
+        "url": "https://open.spotify.com/episode/6jIIPmTLReK98r9G2vBJPP",
         "isNew": true
       }
     },

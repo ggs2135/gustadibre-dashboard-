@@ -1,43 +1,63 @@
 {
-  "generatedAt": "2026-12-21T16:34:05.904Z",
+  "generatedAt": "2026-12-22T14:46:24.218Z",
   "items": [
     {
-      "headline": "Pentagon lifts Yukon tungsten backing to $29.5M",
-      "summary": "Fireweed Metals (TSX: FWZ; US-OTC: FWEDF) has landed up to $13.7 million (C$19.8 million) from the United States’ government to advance its Mactung tungsten project... The post Pentagon lifts Yukon tungsten backing to…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-21",
-      "link": "https://www.northernminer.com/news/pentagon-lifts-yukon-tungsten-backing-to-29-5m/1003903733/"
-    },
-    {
-      "headline": "Stratum AI supports Coeur Mining’s processing operations",
-      "summary": "Stratum AI says its artificial intelligence (AI) models helped Coeur Mining (TSX: CDE) with its crusher and processing operations. In a Thursday […] The post Stratum AI supports Coeur Mining’s processing operations…",
-      "category": "supply",
-      "minerals": [],
-      "source": "Canadian Mining Journal",
-      "date": "2026-12-21",
-      "link": "https://www.canadianminingjournal.com/news/stratum-ai-supports-coeur-minings-processing-operations/"
-    },
-    {
-      "headline": "G Mining eyes $923M third gold mine in Brazil",
-      "summary": "G Mining Ventures (TSX: GMIN; US-OTC: GMINF) expects to use cash flow from its first two gold mines to finance a third operation, the $923-million... The post G Mining eyes $923M third gold mine in Brazil appeared…",
+      "headline": "Rio Tinto doubles McEwen Copper stake for $228M",
+      "summary": "Rio Tinto (NYSE, LSE, ASX: RIO) has more than doubled its stake in McEwen Copper, strengthening its backing for Argentina’s Los Azules project ahead of... The post Rio Tinto doubles McEwen Copper stake for $228M…",
       "category": "supply",
       "minerals": [
-        "Brazil"
+        "Copper"
       ],
       "source": "The Northern Miner",
-      "date": "2026-12-21",
-      "link": "https://www.northernminer.com/news/g-mining-eyes-923m-third-gold-mine-in-brazil/1003903722/"
+      "date": "2026-12-22",
+      "link": "https://www.northernminer.com/news/rio-tinto-doubles-mcewen-copper-stake-for-228m/1003903798/"
     },
     {
-      "headline": "Metso lands €10M supply deal in Australia",
-      "summary": "Primary Gold, a subsidiary of Hanking Gold (HKEX: 3788), has ordered key processing equipment from Metso to support its Mt Bundy gold […] The post Metso lands €10M supply deal in Australia appeared first on Canadian…",
+      "headline": "Kinross’ Great Bear may spur new Red Lake gold boom",
+      "summary": "In the summer of 1925, after months of prospecting in the bush of northwestern Ontario, Lorne Howey and George McNeely spotted gold in a vein... The post Kinross’ Great Bear may spur new Red Lake gold boom appeared…",
       "category": "supply",
       "minerals": [],
-      "source": "Canadian Mining Journal",
+      "source": "The Northern Miner",
+      "date": "2026-12-22",
+      "link": "https://www.northernminer.com/news/kinross-great-bear-may-spur-new-red-lake-gold-boom/1003903755/"
+    },
+    {
+      "headline": "London Symposium Sponsored: Alamos CEO John McCluskey discusses growth plans",
+      "summary": "Alamos Gold CEO John McCluskey speaks with Refined Substance President Kimberly Darlington. This sponsored video is PROMOTED CONTENT paid for by Alamos Gold and produced... The post London Symposium Sponsored: Alamos…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-22",
+      "link": "https://www.northernminer.com/global-mining-symposium/london-symposium-sponsored-alamos-ceo-john-mccluskey-discusses-growth-plans/1003903710/"
+    },
+    {
+      "headline": "Boliden adds Low-Carbon Gold, Low-Carbon Silver to Green Transition Metals portfolio",
+      "summary": "Boliden is expanding its Green Transition Metals portfolio with Low-Carbon Gold and Low-Carbon Silver, offering customers precious metals with a lower carbon footprint than the global average, it says. Boliden’s…",
+      "category": "supply",
+      "minerals": [
+        "Silver"
+      ],
+      "source": "International Mining",
+      "date": "2026-12-22",
+      "link": "https://im-mining.com/2026/12/22/boliden-adds-low-carbon-gold-low-carbon-silver-to-green-transition-metals-portfolio/"
+    },
+    {
+      "headline": "Fireweed Metals secures more funding from US Department of War for Mactung tungsten project",
+      "summary": "Fireweed Metals Corp says it has secured up to $13.7 million in additional Defense Production Act (DPA) Title III funding to support continued advancement of its Mactung tungsten project in the Yukon of Canada. The…",
+      "category": "politics",
+      "minerals": [],
+      "source": "International Mining",
+      "date": "2026-12-22",
+      "link": "https://im-mining.com/2026/12/22/fireweed-metals-secures-more-funding-from-us-department-of-war-for-mactung-tungsten-project/"
+    },
+    {
+      "headline": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project",
+      "summary": "Argentina has granted investment incentives to Vista Energy (NYSE: VIST) for its $5.8 billion Bandurria Norte shale oil project in the Vaca Muerta shale formation . Economy Minister Luis Caputo announced the decision…",
+      "category": "funding",
+      "minerals": [],
+      "source": "MINING.com",
       "date": "2026-12-21",
-      "link": "https://www.canadianminingjournal.com/news/metso-lands-e10m-supply-deal-in-australia/"
+      "link": "https://www.mining.com/vista-energy-wins-argentinas-tax-breaks-for-5-8-billion-vaca-muerta-project/"
     },
     {
       "headline": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
@@ -47,33 +67,6 @@
       "source": "WSJ — World News",
       "date": "2026-12-19",
       "link": "https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews"
-    },
-    {
-      "headline": "US Department of Energy awards UTEP $2.5 million grant to fund master’s in mining",
-      "summary": "The U.S. Department of Energy (DOE) has awarded The University of Texas at El Paso $2.5 million to launch a Master of Engineering in Mining Engineering Management. The effort is part of a nationwide initiative to grow…",
-      "category": "funding",
-      "minerals": [],
-      "source": "MINING.com",
-      "date": "2026-12-18",
-      "link": "https://www.mining.com/us-department-of-energy-awards-utep-2-5-million-grant-to-fund-masters-in-mining/"
-    },
-    {
-      "headline": "Paramount wins Oregon gold permits in state first",
-      "summary": "Paramount Gold Nevada (NYSE-A: PZG) says its Grassy Mountain gold project is the first to clear Oregon’s 35-year-old permitting process for mines that use chemicals to extract metals. Shares rose. Oregon issued final…",
-      "category": "economic",
-      "minerals": [],
-      "source": "MINING.com",
-      "date": "2026-12-18",
-      "link": "https://www.mining.com/paramount-wins-oregon-gold-permits-in-state-first/"
-    },
-    {
-      "headline": "Magrathea advances US magnesium plant toward construction in Utah",
-      "summary": "US startup Magrathea has begun procuring major capital equipment for its first commercial demonstration plant in Utah, marking a step toward rebuilding domestic magnesium production. Founded in California, the…",
-      "category": "funding",
-      "minerals": [],
-      "source": "MINING.com",
-      "date": "2026-12-18",
-      "link": "https://www.mining.com/magrathea-advances-us-magnesium-plant-toward-construction-in-utah/"
     }
   ]
 }
