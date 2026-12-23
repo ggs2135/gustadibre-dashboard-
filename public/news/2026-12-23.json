@@ -1,0 +1,76 @@
+{
+  "generatedAt": "2026-12-23T14:37:54.360Z",
+  "items": [
+    {
+      "headline": "London Symposium: Atlantic Canada highlights critical minerals potential",
+      "summary": "Canada’s Atlantic provinces are seeking to attract mining investment by accelerating permitting, expanding mineral processing capacity and strengthening regional cooperation, government representatives said last…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-23",
+      "link": "https://www.northernminer.com/news/london-symposium-atlantic-canada-highlights-critical-minerals-potential/1003903830/"
+    },
+    {
+      "headline": "Climate risks could cut Chile copper projects value by 58%",
+      "summary": "Climate change and the policies aimed at curbing it could reduce the expected net present value of a hypothetical copper mine in northern Chile by 24% to 58%, according to a December study by GEM Mining Consulting .…",
+      "category": "supply",
+      "minerals": [
+        "Copper"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-23",
+      "link": "https://www.mining.com/climate-risks-could-cut-chile-copper-project-value-by-58/"
+    },
+    {
+      "headline": "Anglo American CEO faces Chile prosecutors over Los Bronces",
+      "summary": "Anglo American (LON: AAL) CEO Duncan Wanblad appeared before Chilean prosecutors on Wednesday as a suspect in a criminal investigation into spills from the Los Bronces copper mine that contaminated Santiago’s Mapocho…",
+      "category": "supply",
+      "minerals": [
+        "Copper"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-23",
+      "link": "https://www.mining.com/anglo-american-ceo-faces-prosecutors-over-los-bronces/"
+    },
+    {
+      "headline": "Opinion | It’s the Rare Earths, Stupid",
+      "summary": "China bested Trump in his trade war, and chip export controls were a casualty.",
+      "category": "politics",
+      "minerals": [
+        "Rare earths"
+      ],
+      "source": "WSJ — World News",
+      "date": "2026-12-22",
+      "link": "https://www.wsj.com/opinion/its-the-rare-earths-stupid-406b458f?mod=rss_worldnews"
+    },
+    {
+      "headline": "Australia slashes its own 2027 spodumene price forecast by almost a third on rising supply, EV doubts",
+      "summary": "Spodumene will average $1,588 a tonne in 2027, more than a third above December’s depressed level but 21% below this year’s average, according to new forecasts from Australia, the world’s largest lithium mining…",
+      "category": "supply",
+      "minerals": [
+        "Lithium"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-22",
+      "link": "https://www.mining.com/australia-slashes-its-own-2027-spodumene-price-forecast-by-almost-a-third-on-rising-supply-ev-doubts/"
+    },
+    {
+      "headline": "Fireweed Metals secures more funding from US Department of War for Mactung tungsten project",
+      "summary": "Fireweed Metals Corp says it has secured up to $13.7 million in additional Defense Production Act (DPA) Title III funding to support continued advancement of its Mactung tungsten project in the Yukon of Canada. The…",
+      "category": "politics",
+      "minerals": [],
+      "source": "International Mining",
+      "date": "2026-12-22",
+      "link": "https://im-mining.com/2026/12/22/fireweed-metals-secures-more-funding-from-us-department-of-war-for-mactung-tungsten-project/"
+    },
+    {
+      "headline": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project",
+      "summary": "Argentina has granted investment incentives to Vista Energy (NYSE: VIST) for its $5.8 billion Bandurria Norte shale oil project in the Vaca Muerta shale formation . Economy Minister Luis Caputo announced the decision…",
+      "category": "funding",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-12-21",
+      "link": "https://www.mining.com/vista-energy-wins-argentinas-tax-breaks-for-5-8-billion-vaca-muerta-project/"
+    }
+  ]
+}

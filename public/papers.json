@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:46:26.027Z",
+  "generatedAt": "2026-12-23T14:37:56.363Z",
   "items": [
     {
       "title": "Modernising Environmental Management in ISA: From Impact Assessment to Adoptive Governance",
@@ -59,37 +59,42 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Digging Beneath the “Blue Pacific”: China’s Seabed Mineral Diplomacy and the Geopolitics of the Deep Ocean",
+      "title": "Beyond Oil and Gas: Business Strategies for Energy Security Amid Maritime Chokepoints and the Global Energy Transition",
       "authors": [
-        "Sophia Sui",
-        "Lei Yu"
+        "Akriti Sharma",
+        "Gunjan Mohan Sharma",
+        "Yogesh Mehta",
+        "Narayanage Jayantha Dewasiri"
       ],
-      "venue": "Journal of Island and Marine Studies",
-      "date": "2026-12-21",
-      "abstract": "China’s engagement with South Pacific Island countries (PICs) on deep-sea mining is commonly viewed as another front in an extraction race for critical minerals. It is argued in this article that it is better understood as a layered strategy encompassing institutional positioning within the International Seabed…",
-      "link": "https://doi.org/10.59711/jims.12.110052",
+      "venue": "IGI Global eBooks",
+      "date": "2026-12-22",
+      "abstract": "Security in business energy has always been synonymous with access to oil and gas accessible safely at the hands of few maritime chokepoints like the Straits of Hormuz and Malacca. This agenda is broadening due to the global energy shift. Renewable electricity and batteries as well as hydrogen and electrified…",
+      "link": "https://doi.org/10.4018/979-8-2600-2926-8.ch002",
       "source": "OpenAlex"
     },
     {
-      "title": "The Supply Risk Behind the Energy and Compute Build-Out",
+      "title": "Geopolitical Risk, Energy Security, and Resilient Business Strategies in Critical Energy and Mineral Supply Chains",
       "authors": [
-        "Krishnaswamy Sankaran"
+        "Shubham Kumar",
+        "Aishwarya Vashishtha"
       ],
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-12-21",
-      "abstract": "Author version of an opinion article first published in World Energy Opinion, Energy Intelligence, 21 December 2026 (https://www.energyintel.com/000001a2-9840-dcf7-a1ff-b9df92ce0000). The article argues that time to replace, meaning how long a buyer needs to qualify a new supplier of a critical mineral, should sit…",
-      "link": "https://doi.org/10.5281/zenodo.25498439",
+      "venue": "IGI Global eBooks",
+      "date": "2026-12-22",
+      "abstract": "The idea of geopolitical risk has been of strategic concern mainly to businesses within the energy and critical minerals business, in renewable technology businesses and multi-national supplier networks. Trade limits, political issues, sanctions, resource nationalism, and changes in commodity prices and effects on…",
+      "link": "https://doi.org/10.4018/979-8-2600-2926-8.ch008",
       "source": "OpenAlex"
     },
     {
-      "title": "Global Climate Justice and Climate Diplomacy Panel Report",
+      "title": "Navigating Geopolitical and Trade Chokepoint Risks in Global Energy Supply Chains",
       "authors": [
-        "SSUA Global Policy Community"
+        "Mansi Panwar",
+        "Jesugnon E. Djima",
+        "Bhumika Ray"
       ],
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-12-21",
-      "abstract": "This report shows that the failure to reach consensus on the Antalya Pact during COP31—under Türkiye's presidency—exposed the fragility of global climate governance and North–South tensions. In the presentations by Prof. Dr. Pınar İpek and Asst. Prof. Dr. Ufuk Poyraz, the report highlights that the energy transition…",
-      "link": "https://doi.org/10.5281/zenodo.25497883",
+      "venue": "IGI Global eBooks",
+      "date": "2026-12-22",
+      "abstract": "Geopolitical instability, maritime insecurity, interdependence in supply-chains, and competition over strategic minerals, and disruption of strategically important trade routes are emerging as significant factors in global energy security. Old methods based on the need to obtain physical energy sources are no longer…",
+      "link": "https://doi.org/10.4018/979-8-2600-2926-8.ch012",
       "source": "OpenAlex"
     },
     {
@@ -173,17 +178,6 @@
       "date": "2026-12-11",
       "abstract": "Background Critical-mineral supply chains are becoming strategically important to energy security and industrial diversification. Under Vision 2030, Saudi Arabia is pursuing a policy mix encompassing mining regulation, domestic capabilities, public capital, and lower-carbon processing. The relationships among these…",
       "link": "https://doi.org/10.3389/fenvs.2026.2007339",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Recolonization Risks in Critical Minerals: China, Central Asia, and the Global South’s Responses",
-      "authors": [
-        "Naxi Lu"
-      ],
-      "venue": "Middle East Critique",
-      "date": "2026-12-10",
-      "abstract": "The global scramble for critical minerals, driven by the green transition and intensifying great-power competition, raises the question of whether resource-rich countries of the Global South face renewed forms of colonial subordination. Drawing on the theory of unequal exchange, dependency theory, and Gramsci’s…",
-      "link": "https://doi.org/10.1080/19436149.2026.2772685",
       "source": "OpenAlex"
     },
     {
@@ -285,6 +279,20 @@
       "date": "2026-10-27",
       "abstract": "",
       "link": "https://doi.org/10.1007/s40831-026-01728-0",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Hybrid-charge interlayer boosts acid-resistant NF membranes for lithium battery recycling",
+      "authors": [
+        "Pengfei Li",
+        "Mingzheng Bao",
+        "Liming Wang",
+        "Zhencan Hou"
+      ],
+      "venue": "Journal of Membrane Science",
+      "date": "2026-10-27",
+      "abstract": "",
+      "link": "https://doi.org/10.1016/j.memsci.2026.126341",
       "source": "OpenAlex"
     }
   ]
