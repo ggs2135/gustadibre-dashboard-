@@ -1,36 +1,83 @@
 {
-  "generatedAt": "2026-12-23T14:37:54.360Z",
+  "generatedAt": "2026-12-24T14:37:13.202Z",
   "items": [
     {
-      "headline": "London Symposium: Atlantic Canada highlights critical minerals potential",
-      "summary": "Canada’s Atlantic provinces are seeking to attract mining investment by accelerating permitting, expanding mineral processing capacity and strengthening regional cooperation, government representatives said last…",
+      "headline": "London Symposium: Brink sees gold price gaining over 9% annually from ‘reverse peace dividend’",
+      "summary": "The price of gold could outperform its average annual gain of 9% since 1971 as rising military spending and government deficits reverse the peace dividend... The post London Symposium: Brink sees gold price gaining…",
       "category": "supply",
       "minerals": [],
       "source": "The Northern Miner",
-      "date": "2026-12-23",
-      "link": "https://www.northernminer.com/news/london-symposium-atlantic-canada-highlights-critical-minerals-potential/1003903830/"
+      "date": "2026-12-24",
+      "link": "https://www.northernminer.com/news/london-symposium-brink-sees-gold-price-gaining-over-9-annually-from-reverse-peace-dividend/1003903872/"
     },
     {
-      "headline": "Climate risks could cut Chile copper projects value by 58%",
-      "summary": "Climate change and the policies aimed at curbing it could reduce the expected net present value of a hypothetical copper mine in northern Chile by 24% to 58%, according to a December study by GEM Mining Consulting .…",
+      "headline": "Gallium oxide detector achieves improved energy resolution",
+      "summary": "A new study has improved the energy resolution of a gallium oxide (Ga2O3)-based alpha-particle detector from 4.3% to 3.05%, further enhancing its spectroscopic performance.",
+      "category": "supply",
+      "minerals": [
+        "Gallium"
+      ],
+      "source": "Phys.org Chemistry",
+      "date": "2026-12-24",
+      "link": "https://phys.org/news/2026-12-gallium-oxide-detector-energy-resolution.html"
+    },
+    {
+      "headline": "Glencore CEO keeps door open to a deal with Rio Tinto in 2027",
+      "summary": "Glencore (LON: GLEN) CEO Gary Nagle still sees a case for a merger with Rio Tinto (ASX, LON: RIO), nearly a year after the two miners opened talks that ultimately foundered over valuation and control. The companies…",
+      "category": "economic",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-12-24",
+      "link": "https://www.mining.com/glencore-ceo-keeps-door-open-to-a-deal-with-rio-tinto-in-2027/"
+    },
+    {
+      "headline": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
+      "summary": "Microplastics can pick up dyes, drug residues and other chemicals as they move through water. The contamination makes the particles harder to recycle once they are captured.",
+      "category": "science",
+      "minerals": [
+        "Recycling"
+      ],
+      "source": "Phys.org Chemistry",
+      "date": "2026-12-24",
+      "link": "https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html"
+    },
+    {
+      "headline": "TIMELINE: Los Bronces spill — from power failure to mine shutdown",
+      "summary": "The Los Bronces spill could be summed up in one phrase: “Everything that could have gone wrong, did.” It started with a power failure that triggered the first spill into the San Francisco stream, a tributary of…",
+      "category": "supply",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-12-24",
+      "link": "https://www.mining.com/los-bronces-spill-from-power-failure-to-mine-shutdown/"
+    },
+    {
+      "headline": "Anglo American extends Los Bronces halt for 15 business days",
+      "summary": "Anglo American (LON: AAL) said Thursday it would keep its Los Bronces copper mine in Chile shut for 15 business days from Dec. 24 as crews repair the cathode plant’s water management system to prevent further…",
       "category": "supply",
       "minerals": [
         "Copper"
       ],
       "source": "MINING.com",
-      "date": "2026-12-23",
-      "link": "https://www.mining.com/climate-risks-could-cut-chile-copper-project-value-by-58/"
+      "date": "2026-12-24",
+      "link": "https://www.mining.com/anglo-american-extends-los-bronces-halt-for-15-business-days/"
     },
     {
-      "headline": "Anglo American CEO faces Chile prosecutors over Los Bronces",
-      "summary": "Anglo American (LON: AAL) CEO Duncan Wanblad appeared before Chilean prosecutors on Wednesday as a suspect in a criminal investigation into spills from the Los Bronces copper mine that contaminated Santiago’s Mapocho…",
-      "category": "supply",
-      "minerals": [
-        "Copper"
-      ],
-      "source": "MINING.com",
+      "headline": "NMMC starts building Hydrometallurgical Plant No. 8 for Muruntau",
+      "summary": "Uzbekistan’s Navoi Mining and Metallurgical Company (NMMC), one of the world’s largest gold producers, has held a groundbreaking ceremony for the investment project ‘Construction of Hydrometallurgical Plant No. 8 for…",
+      "category": "science",
+      "minerals": [],
+      "source": "International Mining",
       "date": "2026-12-23",
-      "link": "https://www.mining.com/anglo-american-ceo-faces-prosecutors-over-los-bronces/"
+      "link": "https://im-mining.com/2026/12/23/nmmc-starts-building-hydrometallurgical-plant-no-8-for-muruntau/"
+    },
+    {
+      "headline": "Blue Moon Metals closes $65M bought deal",
+      "summary": "Blue Moon Metals (TSXV: MOON; NASDAQ: BMM) has raised $65 million (US$45.19 million) through a bought deal private placement to advance its […] The post Blue Moon Metals closes $65M bought deal appeared first on…",
+      "category": "funding",
+      "minerals": [],
+      "source": "Canadian Mining Journal",
+      "date": "2026-12-23",
+      "link": "https://www.canadianminingjournal.com/news/blue-moon-metals-closes-65m-bought-deal/"
     },
     {
       "headline": "Opinion | It’s the Rare Earths, Stupid",
@@ -44,17 +91,6 @@
       "link": "https://www.wsj.com/opinion/its-the-rare-earths-stupid-406b458f?mod=rss_worldnews"
     },
     {
-      "headline": "Australia slashes its own 2027 spodumene price forecast by almost a third on rising supply, EV doubts",
-      "summary": "Spodumene will average $1,588 a tonne in 2027, more than a third above December’s depressed level but 21% below this year’s average, according to new forecasts from Australia, the world’s largest lithium mining…",
-      "category": "supply",
-      "minerals": [
-        "Lithium"
-      ],
-      "source": "MINING.com",
-      "date": "2026-12-22",
-      "link": "https://www.mining.com/australia-slashes-its-own-2027-spodumene-price-forecast-by-almost-a-third-on-rising-supply-ev-doubts/"
-    },
-    {
       "headline": "Fireweed Metals secures more funding from US Department of War for Mactung tungsten project",
       "summary": "Fireweed Metals Corp says it has secured up to $13.7 million in additional Defense Production Act (DPA) Title III funding to support continued advancement of its Mactung tungsten project in the Yukon of Canada. The…",
       "category": "politics",
@@ -62,15 +98,6 @@
       "source": "International Mining",
       "date": "2026-12-22",
       "link": "https://im-mining.com/2026/12/22/fireweed-metals-secures-more-funding-from-us-department-of-war-for-mactung-tungsten-project/"
-    },
-    {
-      "headline": "Vista Energy wins Argentina’s tax breaks for $5.8 billion Vaca Muerta project",
-      "summary": "Argentina has granted investment incentives to Vista Energy (NYSE: VIST) for its $5.8 billion Bandurria Norte shale oil project in the Vaca Muerta shale formation . Economy Minister Luis Caputo announced the decision…",
-      "category": "funding",
-      "minerals": [],
-      "source": "MINING.com",
-      "date": "2026-12-21",
-      "link": "https://www.mining.com/vista-energy-wins-argentinas-tax-breaks-for-5-8-billion-vaca-muerta-project/"
     }
   ]
 }

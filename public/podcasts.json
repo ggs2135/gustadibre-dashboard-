@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-23T14:37:55.092Z",
+  "generatedAt": "2026-12-24T14:37:13.854Z",
   "shows": [
     {
       "name": "Café da Manhã",
       "showUrl": "https://open.spotify.com/show/6WRTzGhq3uFxMrxHrHh1lo",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
       "latestEpisode": {
-        "title": "Definições e indefinições nos ministérios de Lula",
-        "date": "2026-12-23",
-        "url": "https://open.spotify.com/episode/4MQVM2UBTYWH2AxEKCGoMR",
+        "title": "As palavras de 2026",
+        "date": "2026-12-24",
+        "url": "https://open.spotify.com/episode/3mU38PafkUtCvLWWdV4nwg",
         "isNew": true
       }
     },
     {
       "name": "Posse de Bola",
       "showUrl": "https://open.spotify.com/show/5P157mPqe1KiFcrNX56YBz",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
       "latestEpisode": {
         "title": "#732: Corinthians faz acordo com Yuri Alberto! São Paulo sem  o Morumbi no Brasileirão?",
         "date": "2026-12-21",
         "url": "https://open.spotify.com/episode/76ySZyKw4Ftj91KUfpENtf",
-        "isNew": true
+        "isNew": false
       }
     },
     {
@@ -28,27 +28,27 @@
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "Commerce Delayed Blacklisting Dozens of Flagged Firms",
+        "title": "SpaceX Acknowledges Throttling Ukrainian Drones",
         "date": "2026-12-23",
-        "url": "https://open.spotify.com/episode/73YyyUmwjlND9AI36zgGOm",
+        "url": "https://open.spotify.com/episode/4m32dpTujgJqm3SpxWSacm",
         "isNew": true
       }
     },
     {
       "name": "Chain Reaction by ACS",
       "showUrl": "https://open.spotify.com/show/7dSHR4UqvZjX3I9mZ4rBlu",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af46957f9ffdf22624d5fc284",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af46957f9ffdf22624d5fc284",
       "latestEpisode": {
-        "title": "The Battery That Saved Electric Cars: The Fuels That Drive Us, Episode 3",
-        "date": "2026-12-17",
-        "url": "https://open.spotify.com/episode/1PfxHTon5hQbcJZse8Rbxa",
-        "isNew": false
+        "title": "The Case for Hydrogen: The Fuels That Drive Us, Episode 4",
+        "date": "2026-12-24",
+        "url": "https://open.spotify.com/episode/0GGXIQBfAbZKkak0iaF1Cx",
+        "isNew": true
       }
     },
     {
       "name": "Stereo Chemistry",
       "showUrl": "https://open.spotify.com/show/7LuXGgxffat3bQZ5uEHL3i",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a955863cfcb8371ef11f4142a",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a955863cfcb8371ef11f4142a",
       "latestEpisode": {
         "title": "Uncovered: Will Nanomaterials Make Data Centers Cool Enough?",
         "date": "2026-12-03",
