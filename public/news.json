@@ -1,25 +1,43 @@
 {
-  "generatedAt": "2026-12-24T14:37:13.202Z",
+  "generatedAt": "2026-12-25T14:29:30.782Z",
   "items": [
     {
-      "headline": "London Symposium: Brink sees gold price gaining over 9% annually from ‘reverse peace dividend’",
-      "summary": "The price of gold could outperform its average annual gain of 9% since 1971 as rising military spending and government deficits reverse the peace dividend... The post London Symposium: Brink sees gold price gaining…",
+      "headline": "London Symposium video: How Boyd built gold giant Agnico",
+      "summary": "Agnico Eagle Mines (TSX, NYSE: AEM) grew from a single Quebec mine into one of the world’s largest gold producers by following the geology and... The post London Symposium video: How Boyd built gold giant Agnico…",
       "category": "supply",
       "minerals": [],
       "source": "The Northern Miner",
-      "date": "2026-12-24",
-      "link": "https://www.northernminer.com/news/london-symposium-brink-sees-gold-price-gaining-over-9-annually-from-reverse-peace-dividend/1003903872/"
+      "date": "2026-12-25",
+      "link": "https://www.northernminer.com/news/london-symposium-how-boyd-built-gold-giant-agnico/1003903881/"
     },
     {
-      "headline": "Gallium oxide detector achieves improved energy resolution",
-      "summary": "A new study has improved the energy resolution of a gallium oxide (Ga2O3)-based alpha-particle detector from 4.3% to 3.05%, further enhancing its spectroscopic performance.",
+      "headline": "CiDi delivers first autonomous underground drill jumbo units",
+      "summary": "Recently, the first units of CiDi’s CT17-1S unmanned drill jumbo were delivered to customers. This is a key step for CiDi in extending its mine intelligence capabilities from open-pit transportation to underground…",
       "category": "supply",
-      "minerals": [
-        "Gallium"
-      ],
+      "minerals": [],
+      "source": "International Mining",
+      "date": "2026-12-24",
+      "link": "https://im-mining.com/2026/12/24/cidi-delivers-first-autonomous-underground-drill-jumbo-units/"
+    },
+    {
+      "headline": "Custom protein scaffolds guide crystal growth with atomic precision",
+      "summary": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with…",
+      "category": "supply",
+      "minerals": [],
       "source": "Phys.org Chemistry",
       "date": "2026-12-24",
-      "link": "https://phys.org/news/2026-12-gallium-oxide-detector-energy-resolution.html"
+      "link": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html"
+    },
+    {
+      "headline": "Gold Settles Higher as Oil Prices, Dollar Slip",
+      "summary": "Comex gold settled 0.8% higher and silver rose 2.3%, with both metals up for two consecutive sessions.",
+      "category": "supply",
+      "minerals": [
+        "Silver"
+      ],
+      "source": "WSJ — Markets",
+      "date": "2026-12-24",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main"
     },
     {
       "headline": "Glencore CEO keeps door open to a deal with Rio Tinto in 2027",
@@ -42,26 +60,6 @@
       "link": "https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html"
     },
     {
-      "headline": "TIMELINE: Los Bronces spill — from power failure to mine shutdown",
-      "summary": "The Los Bronces spill could be summed up in one phrase: “Everything that could have gone wrong, did.” It started with a power failure that triggered the first spill into the San Francisco stream, a tributary of…",
-      "category": "supply",
-      "minerals": [],
-      "source": "MINING.com",
-      "date": "2026-12-24",
-      "link": "https://www.mining.com/los-bronces-spill-from-power-failure-to-mine-shutdown/"
-    },
-    {
-      "headline": "Anglo American extends Los Bronces halt for 15 business days",
-      "summary": "Anglo American (LON: AAL) said Thursday it would keep its Los Bronces copper mine in Chile shut for 15 business days from Dec. 24 as crews repair the cathode plant’s water management system to prevent further…",
-      "category": "supply",
-      "minerals": [
-        "Copper"
-      ],
-      "source": "MINING.com",
-      "date": "2026-12-24",
-      "link": "https://www.mining.com/anglo-american-extends-los-bronces-halt-for-15-business-days/"
-    },
-    {
       "headline": "NMMC starts building Hydrometallurgical Plant No. 8 for Muruntau",
       "summary": "Uzbekistan’s Navoi Mining and Metallurgical Company (NMMC), one of the world’s largest gold producers, has held a groundbreaking ceremony for the investment project ‘Construction of Hydrometallurgical Plant No. 8 for…",
       "category": "science",
@@ -78,26 +76,6 @@
       "source": "Canadian Mining Journal",
       "date": "2026-12-23",
       "link": "https://www.canadianminingjournal.com/news/blue-moon-metals-closes-65m-bought-deal/"
-    },
-    {
-      "headline": "Opinion | It’s the Rare Earths, Stupid",
-      "summary": "China bested Trump in his trade war, and chip export controls were a casualty.",
-      "category": "politics",
-      "minerals": [
-        "Rare earths"
-      ],
-      "source": "WSJ — World News",
-      "date": "2026-12-22",
-      "link": "https://www.wsj.com/opinion/its-the-rare-earths-stupid-406b458f?mod=rss_worldnews"
-    },
-    {
-      "headline": "Fireweed Metals secures more funding from US Department of War for Mactung tungsten project",
-      "summary": "Fireweed Metals Corp says it has secured up to $13.7 million in additional Defense Production Act (DPA) Title III funding to support continued advancement of its Mactung tungsten project in the Yukon of Canada. The…",
-      "category": "politics",
-      "minerals": [],
-      "source": "International Mining",
-      "date": "2026-12-22",
-      "link": "https://im-mining.com/2026/12/22/fireweed-metals-secures-more-funding-from-us-department-of-war-for-mactung-tungsten-project/"
     }
   ]
 }

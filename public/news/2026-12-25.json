@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-12-25T14:29:30.782Z",
+  "items": [
+    {
+      "headline": "London Symposium video: How Boyd built gold giant Agnico",
+      "summary": "Agnico Eagle Mines (TSX, NYSE: AEM) grew from a single Quebec mine into one of the world’s largest gold producers by following the geology and... The post London Symposium video: How Boyd built gold giant Agnico…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-25",
+      "link": "https://www.northernminer.com/news/london-symposium-how-boyd-built-gold-giant-agnico/1003903881/"
+    },
+    {
+      "headline": "CiDi delivers first autonomous underground drill jumbo units",
+      "summary": "Recently, the first units of CiDi’s CT17-1S unmanned drill jumbo were delivered to customers. This is a key step for CiDi in extending its mine intelligence capabilities from open-pit transportation to underground…",
+      "category": "supply",
+      "minerals": [],
+      "source": "International Mining",
+      "date": "2026-12-24",
+      "link": "https://im-mining.com/2026/12/24/cidi-delivers-first-autonomous-underground-drill-jumbo-units/"
+    },
+    {
+      "headline": "Custom protein scaffolds guide crystal growth with atomic precision",
+      "summary": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with…",
+      "category": "supply",
+      "minerals": [],
+      "source": "Phys.org Chemistry",
+      "date": "2026-12-24",
+      "link": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html"
+    },
+    {
+      "headline": "Gold Settles Higher as Oil Prices, Dollar Slip",
+      "summary": "Comex gold settled 0.8% higher and silver rose 2.3%, with both metals up for two consecutive sessions.",
+      "category": "supply",
+      "minerals": [
+        "Silver"
+      ],
+      "source": "WSJ — Markets",
+      "date": "2026-12-24",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main"
+    },
+    {
+      "headline": "Glencore CEO keeps door open to a deal with Rio Tinto in 2027",
+      "summary": "Glencore (LON: GLEN) CEO Gary Nagle still sees a case for a merger with Rio Tinto (ASX, LON: RIO), nearly a year after the two miners opened talks that ultimately foundered over valuation and control. The companies…",
+      "category": "economic",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-12-24",
+      "link": "https://www.mining.com/glencore-ceo-keeps-door-open-to-a-deal-with-rio-tinto-in-2027/"
+    },
+    {
+      "headline": "Manufactured sponge traps microplastics and uses sunlight to clean them for recycling",
+      "summary": "Microplastics can pick up dyes, drug residues and other chemicals as they move through water. The contamination makes the particles harder to recycle once they are captured.",
+      "category": "science",
+      "minerals": [
+        "Recycling"
+      ],
+      "source": "Phys.org Chemistry",
+      "date": "2026-12-24",
+      "link": "https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html"
+    },
+    {
+      "headline": "NMMC starts building Hydrometallurgical Plant No. 8 for Muruntau",
+      "summary": "Uzbekistan’s Navoi Mining and Metallurgical Company (NMMC), one of the world’s largest gold producers, has held a groundbreaking ceremony for the investment project ‘Construction of Hydrometallurgical Plant No. 8 for…",
+      "category": "science",
+      "minerals": [],
+      "source": "International Mining",
+      "date": "2026-12-23",
+      "link": "https://im-mining.com/2026/12/23/nmmc-starts-building-hydrometallurgical-plant-no-8-for-muruntau/"
+    },
+    {
+      "headline": "Blue Moon Metals closes $65M bought deal",
+      "summary": "Blue Moon Metals (TSXV: MOON; NASDAQ: BMM) has raised $65 million (US$45.19 million) through a bought deal private placement to advance its […] The post Blue Moon Metals closes $65M bought deal appeared first on…",
+      "category": "funding",
+      "minerals": [],
+      "source": "Canadian Mining Journal",
+      "date": "2026-12-23",
+      "link": "https://www.canadianminingjournal.com/news/blue-moon-metals-closes-65m-bought-deal/"
+    }
+  ]
+}

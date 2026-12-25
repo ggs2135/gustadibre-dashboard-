@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:37:14.661Z",
+  "generatedAt": "2026-12-25T14:29:37.079Z",
   "items": [
     {
       "title": "Modernising Environmental Management in ISA: From Impact Assessment to Adoptive Governance",
@@ -59,6 +59,31 @@
       "source": "OpenAlex"
     },
     {
+      "title": "Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction",
+      "authors": [
+        "X. S. Li",
+        "Ping Chen",
+        "Yuan Jiang",
+        "Yanqiu Feng"
+      ],
+      "venue": "Science",
+      "date": "2026-12-24",
+      "abstract": "Bauxite residue (red mud) is a promising secondary resource for critical minerals, particularly gallium and rare earth elements (REEs) such as scandium. Using red mud from Jamaican bauxite as a case study, we developed a multiscale process mineralogy workflow to resolve how Bayer processing redistributes critical…",
+      "link": "https://doi.org/10.1126/science.aeh3926",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Green Transition or Green Colonialism? Ontological Conflicts, Rare Earths, and Climate Justice in Brazil",
+      "authors": [
+        "Magno Ferreira dos Santos"
+      ],
+      "venue": "Journal of Political Science: Bulletin of Yerevan University",
+      "date": "2026-12-24",
+      "abstract": "This article examines the structural paradox of the global energy transition through a case study of rare earth mining in the Volcanic Plateau of Poços de Caldas, southern Minas Gerais, Brazil, where Australian companies Meteoric Resources and Viridis Mining and Minerals are developing ionic clay rare earth projects.…",
+      "link": "https://doi.org/10.46991/jops/2026.si.1.057",
+      "source": "OpenAlex"
+    },
+    {
       "title": "Geopolitical extortion: Trump and the transactional business of war and peace",
       "authors": [
         "Raphael Deberdt",
@@ -68,29 +93,6 @@
       "date": "2026-12-23",
       "abstract": "The second Trump administration has reconfigured U.S. foreign policy by explicitly linking diplomatic support and military protection with access to natural resources, in effect transforming ‘peace and security’ into transactional commodities. This article conceptualizes this emerging mode of statecraft as…",
       "link": "https://doi.org/10.1016/j.polgeo.2026.103718",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Critical mineral production, foreign direct investment, and environmental sustainability in Mexico: Moderating role of governance quality",
-      "authors": [
-        "Abdulrahman Alomair",
-        "Hamid Muili"
-      ],
-      "venue": "Resources Policy",
-      "date": "2026-12-23",
-      "abstract": "",
-      "link": "https://doi.org/10.1016/j.resourpol.2026.106124",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Access Gates: Critical Minerals and the Limits of Geopolitical Leverage",
-      "authors": [
-        "Yassir Ghalloub"
-      ],
-      "venue": "Figshare",
-      "date": "2026-12-23",
-      "abstract": "لما اشتد تداخل التحول الطاقي والصناعات الدفاعية والاقتصاد الرقمي بالمعادن الحرجة، لم يعد أمن الإمدادات مقصورا على استيثاق وجود المواد الخام وكفاية مقاديرها، بل جاوز ذلك إلى إحكام اليد على مسالك بلوغها، ومواقع استخراجها، وما يتصل بها من أعمال المعالجة والتصدير والتداول. ومن هذا الوجه، تتناول هذه الدراسة ما يفضي إليه…",
-      "link": "https://doi.org/10.6084/m9.figshare.35479735",
       "source": "OpenAlex"
     },
     {
