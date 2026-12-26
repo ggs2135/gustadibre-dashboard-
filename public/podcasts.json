@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:29:35.998Z",
+  "generatedAt": "2026-12-26T13:56:44.959Z",
   "shows": [
     {
       "name": "Café da Manhã",
@@ -26,18 +26,24 @@
     {
       "name": "WSJ What's News",
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "Trump Is Weighing Strikes on Cuba",
-        "date": "2026-12-24",
-        "url": "https://open.spotify.com/episode/26GEDL52zRnQNLlOhcny0U",
+        "title": "Why Washington Is Pushing for Regime Change in Cuba",
+        "date": "2026-12-26",
+        "url": "https://open.spotify.com/episode/1hWPexkhnedkNEnRjcKi1T",
         "isNew": true
       }
     },
     {
       "name": "Chain Reaction by ACS",
       "showUrl": "https://open.spotify.com/show/7dSHR4UqvZjX3I9mZ4rBlu",
-      "latestEpisode": null
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af46957f9ffdf22624d5fc284",
+      "latestEpisode": {
+        "title": "The Case for Hydrogen: The Fuels That Drive Us, Episode 4",
+        "date": "2026-12-24",
+        "url": "https://open.spotify.com/episode/0GGXIQBfAbZKkak0iaF1Cx",
+        "isNew": true
+      }
     },
     {
       "name": "Stereo Chemistry",
