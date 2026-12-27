@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:56:46.524Z",
+  "generatedAt": "2026-12-27T14:11:09.707Z",
   "items": [
     {
       "title": "Modernising Environmental Management in ISA: From Impact Assessment to Adoptive Governance",
@@ -59,39 +59,36 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Bridging the mineral-security time gap: Temporal portfolio governance in India’s National Critical Mineral Mission",
+      "title": "Seq 697_ Critical Threshold of Centralized Legacy Infrastructure: Structural Audit of U.S.–China Physical Supply-Chain SPOFs, Cross-Border Regulatory Arbitrage, Post-Quantum \"Physical Mass\" Asset Migration, and Decentralized Topological Resilience Under HIC Provenance Hygiene",
       "authors": [
-        "Jianshan Chen"
+        "Yoko(洋子) Hasebe (長谷部)"
       ],
-      "venue": "Resources Policy",
-      "date": "2026-12-25",
-      "abstract": "",
-      "link": "https://doi.org/10.1016/j.resourpol.2026.106127",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-12-26",
+      "abstract": "This working monograph conducts an objective multi-layer structural risk, legal-compliance, and epistemic provenance audit under ALPII Sequence ID Seq 697_ examining the mid-May 2026 U.S. presidential and corporate executive delegation to Beijing—widely framed in public commentary around large-scale commercial…",
+      "link": "https://doi.org/10.5281/zenodo.25645842",
       "source": "OpenAlex"
     },
     {
-      "title": "Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction",
+      "title": "Reproducible Simulation Dataset, Verified References & 300-DPI Figures — Sustainable Critical-Mineral Hydrometallurgy (Companion Dataset to ChemRxiv Preprints P1–P3)",
       "authors": [
-        "X. S. Li",
-        "Ping Chen",
-        "Yuan Jiang",
-        "Yanqiu Feng"
+        "Mauricio Fagundes de Albuquerque Veiga"
       ],
-      "venue": "Science",
-      "date": "2026-12-24",
-      "abstract": "Bauxite residue (red mud) is a promising secondary resource for critical minerals, particularly gallium and rare earth elements (REEs) such as scandium. Using red mud from Jamaican bauxite as a case study, we developed a multiscale process mineralogy workflow to resolve how Bayer processing redistributes critical…",
-      "link": "https://doi.org/10.1126/science.aeh3926",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-12-26",
+      "abstract": "Open-science companion dataset containing deterministic simulation outputs, 71 verified scholarly DOIs from OpenAlex, 300-DPI publication figures, and SHA-256 provenance manifest supporting three preprints submitted to ChemRxiv: (P1) Kraft Lignin Quinones (DMBQ) as Redox-Poising Electron Shuttles to Break…",
+      "link": "https://doi.org/10.5281/zenodo.25646894",
       "source": "OpenAlex"
     },
     {
-      "title": "Green Transition or Green Colonialism? Ontological Conflicts, Rare Earths, and Climate Justice in Brazil",
+      "title": "CSI月報 第6号: 2026年11月測定点(無料版) — CSI (Chokepoint Share Index) Monthly Report No. 6, measurement point 2026-11 (free edition)",
       "authors": [
-        "Magno Ferreira dos Santos"
+        "グノモン総合研究所 (Gnomon Research Institute)"
       ],
-      "venue": "Journal of Political Science: Bulletin of Yerevan University",
-      "date": "2026-12-24",
-      "abstract": "This article examines the structural paradox of the global energy transition through a case study of rare earth mining in the Volcanic Plateau of Poços de Caldas, southern Minas Gerais, Brazil, where Australian companies Meteoric Resources and Viridis Mining and Minerals are developing ionic clay rare earth projects.…",
-      "link": "https://doi.org/10.46991/jops/2026.si.1.057",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-12-26",
+      "abstract": "CSI(Chokepoint Share Index)は、他国の判断で原料が止まる・細る・値上がるときに、何に、どこまで費用をかけて備えるか、という判断に要る根拠のうち、国全体の事実と事実から置く目安を、日本の輸入の全数記録から毎月測る計器です。本記録は CSI月報…",
+      "link": "https://doi.org/10.5281/zenodo.25641752",
       "source": "OpenAlex"
     },
     {
