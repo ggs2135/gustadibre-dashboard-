@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-27T14:11:08.917Z",
+  "generatedAt": "2026-12-28T17:28:09.482Z",
   "shows": [
     {
       "name": "Café da Manhã",
       "showUrl": "https://open.spotify.com/show/6WRTzGhq3uFxMrxHrHh1lo",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
       "latestEpisode": {
-        "title": "As palavras de 2026",
-        "date": "2026-12-24",
-        "url": "https://open.spotify.com/episode/3mU38PafkUtCvLWWdV4nwg",
-        "isNew": false
+        "title": "Você sabe descansar? ",
+        "date": "2026-12-28",
+        "url": "https://open.spotify.com/episode/0hmWvxnKRoQGOF6D0JfgAl",
+        "isNew": true
       }
     },
     {
@@ -20,13 +20,13 @@
         "title": "#733: Qual foi o maior pecado do futebol em 2026? O que esperar de 2027?",
         "date": "2026-12-25",
         "url": "https://open.spotify.com/episode/5tlmRbB4Iiti7CxMBKKc84",
-        "isNew": true
+        "isNew": false
       }
     },
     {
       "name": "WSJ What's News",
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
         "title": "The Stock Market Winners and Losers of 2026",
         "date": "2026-12-27",
@@ -48,7 +48,7 @@
     {
       "name": "Stereo Chemistry",
       "showUrl": "https://open.spotify.com/show/7LuXGgxffat3bQZ5uEHL3i",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a955863cfcb8371ef11f4142a",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a955863cfcb8371ef11f4142a",
       "latestEpisode": {
         "title": "Uncovered: Will Nanomaterials Make Data Centers Cool Enough?",
         "date": "2026-12-03",
