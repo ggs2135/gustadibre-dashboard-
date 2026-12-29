@@ -1,55 +1,45 @@
 {
-  "generatedAt": "2026-12-28T17:28:08.887Z",
+  "generatedAt": "2026-12-29T15:35:43.008Z",
   "items": [
     {
-      "headline": "Eagle’s slide nearly wipes out Noble Plains premium",
-      "summary": "Eagle Nuclear Energy (Nasdaq: NUCL) announced a definitive agreement Monday to buy Noble Plains Uranium (TSXV: NOBL; US-OTC: NBLXF) in a share swap worth about... The post Eagle’s slide nearly wipes out Noble Plains…",
+      "headline": "Peru smelter pollution plaintiffs secure $150 million payout after two-decade legal battle",
+      "summary": "A US federal court has authorized the distribution of a $150 million settlement to all 1,387 plaintiffs in a nearly two-decade legal battle over alleged exposure to toxic pollution from a metallurgical complex in La…",
       "category": "supply",
       "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-28",
-      "link": "https://www.northernminer.com/news/eagles-slide-nearly-wipes-out-noble-plains-premium/1003903906/"
+      "source": "MINING.com",
+      "date": "2026-12-29",
+      "link": "https://www.mining.com/peru-smelter-pollution-plaintiffs-secure-150-million-payout-after-two-decade-legal-battle/"
     },
     {
-      "headline": "Virtus lines up $475M as Congo bars cobalt exports",
-      "summary": "U.S.-based Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund to finish two copper and cobalt plants in the Democratic... The post Virtus lines up $475M as Congo…",
+      "headline": "The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026",
+      "summary": "Copper opened 2026 by touching $13,000 a tonne for the first time and is closing it at around $12,000, which makes the year sound a good deal quieter than it was. In between, the metal set all-time highs in January and…",
       "category": "supply",
       "minerals": [
-        "Cobalt",
         "Copper"
       ],
-      "source": "The Northern Miner",
+      "source": "MINING.com",
       "date": "2026-12-28",
-      "link": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/"
+      "link": "https://www.mining.com/copper-price-most-popular-stories-2026/"
     },
     {
-      "headline": "Africa forecast: States raise the price of mining access",
-      "summary": "African governments are heading into 2027 demanding larger mine stakes, more local processing and firmer control over mineral exports. Yet their ability to turn that bargaining power into lasting revenue will depend on…",
+      "headline": "Sherritt shares nearly double after US strikes Cuba",
+      "summary": "Sherritt International’s US-traded shares nearly doubled to around 28 US cents in late over-the-counter dealings on Monday, after American warplanes hit military targets in Havana and traders bet on a change in…",
       "category": "supply",
       "minerals": [],
       "source": "MINING.com",
       "date": "2026-12-28",
-      "link": "https://www.mining.com/africa-forecast-states-raise-the-price-of-mining-access/"
+      "link": "https://www.mining.com/sherritt-shares-nearly-double-after-us-strikes-cuba/"
     },
     {
-      "headline": "Gold, Silver Prices Fall in Post-Holiday Trading",
-      "summary": "Precious metals futures fell as the U.S. dollar firmed and the market maintained expectations of more Fed interest rate increases.",
-      "category": "economic",
-      "minerals": [
-        "Silver"
-      ],
-      "source": "WSJ — Markets",
-      "date": "2026-12-28",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main"
-    },
-    {
-      "headline": "Sponsored London Symposium video: New Found Gold aims to double Pine Cove capacity",
-      "summary": "New Found Gold CEO Keith Boyle speaks with The Northern Miner Editor-in-Chief Colin McClelland last month at The Northern Miner’s London Symposium This sponsored video... The post Sponsored London Symposium video: New…",
+      "headline": "Scientists build a nickel-based Prussian blue analog once thought impossible",
+      "summary": "A research team led by Kyushu University has synthesized the first Prussian blue analog (PBA) whose three-dimensional framework has nickel ions at every metal site, a structure long thought to be impossible. In lab…",
       "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
+      "minerals": [
+        "Nickel"
+      ],
+      "source": "Phys.org Chemistry",
       "date": "2026-12-28",
-      "link": "https://www.northernminer.com/precious-metals/sponsored-london-symposium-video-new-found-gold-aims-to-double-pine-cove-capacity/1003903910/"
+      "link": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html"
     }
   ]
 }

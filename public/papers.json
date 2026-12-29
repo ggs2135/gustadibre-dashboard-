@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:28:10.877Z",
+  "generatedAt": "2026-12-29T15:35:44.474Z",
   "items": [
     {
       "title": "Modernising Environmental Management in ISA: From Impact Assessment to Adoptive Governance",
@@ -48,6 +48,17 @@
       "source": "OpenAlex"
     },
     {
+      "title": "Reconstructing The Green Economy Paradigm Through Transformative Justice: Developing A Benefit-Sharing And Ecological Risk Distribution Model For Sustainable Development",
+      "authors": [
+        "Hamka"
+      ],
+      "venue": "IECON",
+      "date": "2026-12-31",
+      "abstract": "The implementation of the mainstream green economy paradigm, which relies heavily on neoliberal market mechanisms, frequently fails to address the structural roots of socio-ecological inequality and induces practices of green grabbing and green colonialism in developing nations. This dissertation aims to deconstruct…",
+      "link": "https://jurnal.amertainstitute.com/index.php/IECON/article/view/884",
+      "source": "OpenAlex"
+    },
+    {
       "title": "الجغرافيا السياسية للمعادن الحرجة: التنافس الأمريكي-الصيني وانعكاساته على مستقبل النظام الدولي",
       "authors": [
         "م.م. حسين عمران رحمان"
@@ -59,36 +70,25 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Seq 697_ Critical Threshold of Centralized Legacy Infrastructure: Structural Audit of U.S.–China Physical Supply-Chain SPOFs, Cross-Border Regulatory Arbitrage, Post-Quantum \"Physical Mass\" Asset Migration, and Decentralized Topological Resilience Under HIC Provenance Hygiene",
+      "title": "Do Vale do Jequitinhonha ao “Vale do Lítio”: uma breve análise da territorialização da transição energética",
       "authors": [
-        "Yoko(洋子) Hasebe (長谷部)"
+        "Mariá Fonseca Rodrigues"
       ],
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-12-26",
-      "abstract": "This working monograph conducts an objective multi-layer structural risk, legal-compliance, and epistemic provenance audit under ALPII Sequence ID Seq 697_ examining the mid-May 2026 U.S. presidential and corporate executive delegation to Beijing—widely framed in public commentary around large-scale commercial…",
-      "link": "https://doi.org/10.5281/zenodo.25645842",
+      "venue": "Revista Latinoamericana de Estudios Críticos Animales",
+      "date": "2026-12-28",
+      "abstract": "This article analyzes the “Lithium Valley” project in the Jequitinhonha Valley (Minas Gerais), seeking to understand its implications for the territory and its relationship with local communities’ development priorities. Based on a qualitative analysis of documents, literature, and evidence on the impacts of mining,…",
+      "link": "https://doi.org/10.65530/96gtnj58",
       "source": "OpenAlex"
     },
     {
-      "title": "Reproducible Simulation Dataset, Verified References & 300-DPI Figures — Sustainable Critical-Mineral Hydrometallurgy (Companion Dataset to ChemRxiv Preprints P1–P3)",
+      "title": "Rare Earth & Critical Mineral Excavation Across 20 Latin American Nations: Advanced Autonomous Earth Mining, High-Field NMR Spectroscopy, Quantum Machine Learning & 10-Year YoY Margin Valuation 1. FINITE MATHEMATICAL EQUATIONS & EXPLANATIONS 1.1 NMR Larmor Frequency & Lorentzian Resonance Spectrum: ω",
       "authors": [
-        "Mauricio Fagundes de Albuquerque Veiga"
+        "Cartik Sharma"
       ],
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-12-26",
-      "abstract": "Open-science companion dataset containing deterministic simulation outputs, 71 verified scholarly DOIs from OpenAlex, 300-DPI publication figures, and SHA-256 provenance manifest supporting three preprints submitted to ChemRxiv: (P1) Kraft Lignin Quinones (DMBQ) as Redox-Poising Electron Shuttles to Break…",
-      "link": "https://doi.org/10.5281/zenodo.25646894",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "CSI月報 第6号: 2026年11月測定点(無料版) — CSI (Chokepoint Share Index) Monthly Report No. 6, measurement point 2026-11 (free edition)",
-      "authors": [
-        "グノモン総合研究所 (Gnomon Research Institute)"
-      ],
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "date": "2026-12-26",
-      "abstract": "CSI(Chokepoint Share Index)は、他国の判断で原料が止まる・細る・値上がるときに、何に、どこまで費用をかけて備えるか、という判断に要る根拠のうち、国全体の事実と事実から置く目安を、日本の輸入の全数記録から毎月測る計器です。本記録は CSI月報…",
-      "link": "https://doi.org/10.5281/zenodo.25641752",
+      "venue": null,
+      "date": "2026-12-28",
+      "abstract": "",
+      "link": "https://doi.org/10.13140/rg.2.2.22476.45448",
       "source": "OpenAlex"
     },
     {

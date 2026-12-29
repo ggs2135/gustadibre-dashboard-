@@ -1,0 +1,45 @@
+{
+  "generatedAt": "2026-12-29T15:35:43.008Z",
+  "items": [
+    {
+      "headline": "Peru smelter pollution plaintiffs secure $150 million payout after two-decade legal battle",
+      "summary": "A US federal court has authorized the distribution of a $150 million settlement to all 1,387 plaintiffs in a nearly two-decade legal battle over alleged exposure to toxic pollution from a metallurgical complex in La…",
+      "category": "supply",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-12-29",
+      "link": "https://www.mining.com/peru-smelter-pollution-plaintiffs-secure-150-million-payout-after-two-decade-legal-battle/"
+    },
+    {
+      "headline": "The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026",
+      "summary": "Copper opened 2026 by touching $13,000 a tonne for the first time and is closing it at around $12,000, which makes the year sound a good deal quieter than it was. In between, the metal set all-time highs in January and…",
+      "category": "supply",
+      "minerals": [
+        "Copper"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-28",
+      "link": "https://www.mining.com/copper-price-most-popular-stories-2026/"
+    },
+    {
+      "headline": "Sherritt shares nearly double after US strikes Cuba",
+      "summary": "Sherritt International’s US-traded shares nearly doubled to around 28 US cents in late over-the-counter dealings on Monday, after American warplanes hit military targets in Havana and traders bet on a change in…",
+      "category": "supply",
+      "minerals": [],
+      "source": "MINING.com",
+      "date": "2026-12-28",
+      "link": "https://www.mining.com/sherritt-shares-nearly-double-after-us-strikes-cuba/"
+    },
+    {
+      "headline": "Scientists build a nickel-based Prussian blue analog once thought impossible",
+      "summary": "A research team led by Kyushu University has synthesized the first Prussian blue analog (PBA) whose three-dimensional framework has nickel ions at every metal site, a structure long thought to be impossible. In lab…",
+      "category": "supply",
+      "minerals": [
+        "Nickel"
+      ],
+      "source": "Phys.org Chemistry",
+      "date": "2026-12-28",
+      "link": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html"
+    }
+  ]
+}
