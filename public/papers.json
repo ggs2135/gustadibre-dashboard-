@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:35:44.474Z",
+  "generatedAt": "2026-12-30T14:51:56.745Z",
   "items": [
     {
       "title": "Modernising Environmental Management in ISA: From Impact Assessment to Adoptive Governance",
@@ -59,6 +59,34 @@
       "source": "OpenAlex"
     },
     {
+      "title": "Divergent financing responses in lithium exploration: descriptive time-series evidence from fiscal and enterprise channels (2015–2024)",
+      "authors": [
+        "YU yun",
+        "Jianfeng Yang",
+        "Haojie Liu",
+        "Benyan Xu"
+      ],
+      "venue": "Humanities and Social Sciences Communications",
+      "date": "2026-12-30",
+      "abstract": "Exploration investment in critical minerals is typically analysed as an aggregate process, leaving comparatively little evidence on how financing composition varies across institutional channels under changing commodity price conditions. Using annual data on lithium exploration during 2015–2024, this study…",
+      "link": "https://doi.org/10.1057/s41599-026-09378-z",
+      "source": "OpenAlex"
+    },
+    {
+      "title": "Toward sustainable mineral resource governance: policy implications of China’s 2024 Mineral Resources Law reform",
+      "authors": [
+        "Xinqian Li",
+        "Duo An",
+        "Jiangwei Wu",
+        "Ruyi Du"
+      ],
+      "venue": "Humanities and Social Sciences Communications",
+      "date": "2026-12-30",
+      "abstract": "China’s 2024 revision of the Mineral Resources Law seeks to integrate resource allocation, ecological governance, and strategic resource security within a single legal framework. This article examines the sustainability implications of the reform through an institutional-coupling framework that identifies how legal…",
+      "link": "https://doi.org/10.1057/s41599-026-09244-y",
+      "source": "OpenAlex"
+    },
+    {
       "title": "الجغرافيا السياسية للمعادن الحرجة: التنافس الأمريكي-الصيني وانعكاساته على مستقبل النظام الدولي",
       "authors": [
         "م.م. حسين عمران رحمان"
@@ -70,25 +98,16 @@
       "source": "OpenAlex"
     },
     {
-      "title": "Do Vale do Jequitinhonha ao “Vale do Lítio”: uma breve análise da territorialização da transição energética",
+      "title": "Geopolitical Risk, Energy Security, and the Problem of Transition to Sustainable Energy Systems",
       "authors": [
-        "Mariá Fonseca Rodrigues"
+        "Mohit Verma",
+        "Ravi Kumar",
+        "Amanjot Singh Syan"
       ],
-      "venue": "Revista Latinoamericana de Estudios Críticos Animales",
-      "date": "2026-12-28",
-      "abstract": "This article analyzes the “Lithium Valley” project in the Jequitinhonha Valley (Minas Gerais), seeking to understand its implications for the territory and its relationship with local communities’ development priorities. Based on a qualitative analysis of documents, literature, and evidence on the impacts of mining,…",
-      "link": "https://doi.org/10.65530/96gtnj58",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Rare Earth & Critical Mineral Excavation Across 20 Latin American Nations: Advanced Autonomous Earth Mining, High-Field NMR Spectroscopy, Quantum Machine Learning & 10-Year YoY Margin Valuation 1. FINITE MATHEMATICAL EQUATIONS & EXPLANATIONS 1.1 NMR Larmor Frequency & Lorentzian Resonance Spectrum: ω",
-      "authors": [
-        "Cartik Sharma"
-      ],
-      "venue": null,
-      "date": "2026-12-28",
-      "abstract": "",
-      "link": "https://doi.org/10.13140/rg.2.2.22476.45448",
+      "venue": "IGI Global eBooks",
+      "date": "2026-12-29",
+      "abstract": "A structural change of the international energy system is characterized by geopolitical turbulence, technological change, natural-resource limitation, economic situation, and the growing necessity to decarbonize it. This chapter analyses the impact of geopolitics risks on energy security and energy-transition…",
+      "link": "https://doi.org/10.4018/979-8-2600-6031-5.ch006",
       "source": "OpenAlex"
     },
     {
@@ -171,18 +190,6 @@
       "date": "2026-12-14",
       "abstract": "The article examines the digital passporting of mining products as a tool for enhancing the transparency of critical mineral supply chains. It identifies the specific features of mineral raw material data management arising from the splitting, consolidation and blending of production batches, changes in their…",
       "link": "https://doi.org/10.37405/2221-1187.2026.180-194",
-      "source": "OpenAlex"
-    },
-    {
-      "title": "Ownership and final-demand responsibility in critical mineral supply chains: Evidence from the Democratic Republic of the Congo and Guinea",
-      "authors": [
-        "Lawrence Adu Asamoah",
-        "George Boateng"
-      ],
-      "venue": "Resources Policy",
-      "date": "2026-12-12",
-      "abstract": "",
-      "link": "https://doi.org/10.1016/j.resourpol.2026.106122",
       "source": "OpenAlex"
     },
     {
