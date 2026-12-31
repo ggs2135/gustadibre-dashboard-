@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-30T14:51:55.601Z",
+  "generatedAt": "2026-12-31T15:01:50.501Z",
   "shows": [
     {
       "name": "Café da Manhã",
       "showUrl": "https://open.spotify.com/show/6WRTzGhq3uFxMrxHrHh1lo",
-      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
+      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
       "latestEpisode": {
-        "title": "EUA, Cuba, eleições e a geopolítica em 2027",
-        "date": "2026-12-30",
-        "url": "https://open.spotify.com/episode/03HUgiwKYNbEf2vTutnnEE",
+        "title": "IA: consolidação, regulação, disputas e apocalipse",
+        "date": "2026-12-31",
+        "url": "https://open.spotify.com/episode/003rdoVNRo1ZfacZAQq3NA",
         "isNew": true
       }
     },
@@ -26,23 +26,23 @@
     {
       "name": "WSJ What's News",
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "The Strait of Hormuz Is Getting Deadlier",
-        "date": "2026-12-29",
-        "url": "https://open.spotify.com/episode/2S7B8iVjKnYUZWFenrZcKO",
+        "title": "Investors Hunt for Clues About 2027’s Rate Hikes",
+        "date": "2026-12-30",
+        "url": "https://open.spotify.com/episode/0DmqJaqrHLmkGIk8Ywzqvx",
         "isNew": true
       }
     },
     {
       "name": "Chain Reaction by ACS",
       "showUrl": "https://open.spotify.com/show/7dSHR4UqvZjX3I9mZ4rBlu",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af46957f9ffdf22624d5fc284",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af46957f9ffdf22624d5fc284",
       "latestEpisode": {
-        "title": "The Case for Hydrogen: The Fuels That Drive Us, Episode 4",
-        "date": "2026-12-24",
-        "url": "https://open.spotify.com/episode/0GGXIQBfAbZKkak0iaF1Cx",
-        "isNew": false
+        "title": "[Bonus] From Poop to Power",
+        "date": "2026-12-31",
+        "url": "https://open.spotify.com/episode/4NDYRz8xr4LVyqEoHrIJ7H",
+        "isNew": true
       }
     },
     {

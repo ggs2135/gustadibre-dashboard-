@@ -1,23 +1,65 @@
 {
-  "generatedAt": "2026-12-30T14:51:53.323Z",
+  "generatedAt": "2026-12-31T15:01:49.482Z",
   "items": [
     {
-      "headline": "Fennell group eyes $69 million for Nunavut gold hunt",
-      "summary": "Reunion Gold founder David Fennell plans to take his latest venture public through a reverse takeover of Avidian Gold (TSXV: AVG) to explore around a Nunavut gold mine that’s been idle for four decades. The companies…",
-      "category": "supply",
+      "headline": "New year’s resolutions for miners navigating geopolitical risk in 2027",
+      "summary": "From a coming wave of arbitration claims to the pitfalls of sovereign backing and mounting exposure to illegal mining, Timothy Foden, partner and co-head of international arbitration group at Boies Schiller Flexner LLP…",
+      "category": "politics",
       "minerals": [],
       "source": "MINING.com",
-      "date": "2026-12-30",
-      "link": "https://www.mining.com/fennell-group-eyes-69-million-for-nunavut-gold-hunt/"
+      "date": "2026-12-31",
+      "link": "https://www.mining.com/new-years-resolutions-for-miners-navigating-geopolitical-risk-in-2027/"
     },
     {
-      "headline": "From dusty govt lists to $40 billion in deals: Most popular rare earth and critical minerals stories of 2026",
-      "summary": "Not so long ago critical minerals were mostly something governments made lists of, with Brussels drawing up its first in 2011 and Washington publishing its own in 2018, before the paperwork went into a drawer to gather…",
+      "headline": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
+      "summary": "Copper soared in New York and London on Thursday after President Donald Trump imposed a 15% tariff on US imports of refined metal, ending a year and a half of guesswork with barely a day’s notice. Comex copper for…",
+      "category": "economic",
+      "minerals": [
+        "Copper"
+      ],
+      "source": "MINING.com",
+      "date": "2026-12-31",
+      "link": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/"
+    },
+    {
+      "headline": "Anglo pledges $100M in Chile copper spill relief",
+      "summary": "Anglo American (LSE: AAL) has committed $100 million (C$144 million) in emergency aid after a series of spills from its Los Bronces copper mine in... The post Anglo pledges $100M in Chile copper spill relief appeared…",
+      "category": "supply",
+      "minerals": [
+        "Copper"
+      ],
+      "source": "The Northern Miner",
+      "date": "2026-12-30",
+      "link": "https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/"
+    },
+    {
+      "headline": "Podcast: Execution, fearlessness paramount for gold mining companies",
+      "summary": "This week’s episode features the executive closing panel, “Gold: Where to Now?”, from The Northern Miner’s International Metals Symposium in London on Nov. 30. Panelists... The post Podcast: Execution, fearlessness…",
       "category": "supply",
       "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-30",
+      "link": "https://www.northernminer.com/news/podcast-execution-fearlessness-paramount-for-gold-mining-companies/1003903928/"
+    },
+    {
+      "headline": "Op-Ed: Reko Diq exposes the limits of mineral wealth",
+      "summary": "Reko Diq has yet to ship its first commercial tonne of copper, but it already illustrates one of the mining industry’s greatest challenges: turning growing demand for metals into operating mines. On Dec. 5, Barrick…",
+      "category": "supply",
+      "minerals": [
+        "Copper"
+      ],
       "source": "MINING.com",
       "date": "2026-12-30",
-      "link": "https://www.mining.com/rare-earth-critical-minerals-most-popular-stories-2026/"
+      "link": "https://www.mining.com/op-ed-reko-diq-exposes-the-limits-of-mineral-wealth/"
+    },
+    {
+      "headline": "EDM jumps 80% after Nova Scotia zinc mine permit",
+      "summary": "EDM Resources (TSXV: EDM; US-OTC: EDMFF) shares have surged 80% in two trading sessions after the company received its final federal permit to restart the... The post EDM jumps 80% after Nova Scotia zinc mine permit…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2026-12-30",
+      "link": "https://www.northernminer.com/news/edm-jumps-80-after-nova-scotia-zinc-mine-permit/1003903933/"
     },
     {
       "headline": "Gold prices to average $4,200 in 2027, ease by 2030: report",
@@ -27,24 +69,6 @@
       "source": "MINING.com",
       "date": "2026-12-30",
       "link": "https://www.mining.com/gold-prices-to-average-4200-in-2027-easing-by-2030-report/"
-    },
-    {
-      "headline": "Metso and Swecon extend Baltic partnership to slurry handling solutions",
-      "summary": "Metso and Swecon are expanding their distribution partnership in the Baltic region to include Metso’s slurry handling solutions. The expanded agreement covers pumps, valves, hydrocyclones and slurry hoses, providing…",
-      "category": "supply",
-      "minerals": [],
-      "source": "International Mining",
-      "date": "2026-12-30",
-      "link": "https://im-mining.com/2026/12/30/metso-and-swecon-extend-baltic-partnership-to-slurry-handling-solutions/"
-    },
-    {
-      "headline": "Perpetua Resources orders $165.6 million Cat fleet for Stibnite Gold Project",
-      "summary": "On December 18, 2026, Perpetua Resources Idaho, Inc (PRII), a wholly owned subsidiary of Perpetua Resources Corp, entered into a Master Sale and Purchase of Equipment Agreement with Western States Equipment Company, an…",
-      "category": "supply",
-      "minerals": [],
-      "source": "International Mining",
-      "date": "2026-12-29",
-      "link": "https://im-mining.com/2026/12/29/perpetua-resources-orders-165-6-million-cat-fleet-for-stibnite-gold-project/"
     }
   ]
 }
