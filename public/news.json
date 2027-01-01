@@ -1,17 +1,68 @@
 {
-  "generatedAt": "2026-12-31T15:01:49.482Z",
+  "generatedAt": "2027-01-01T15:32:59.046Z",
   "items": [
     {
-      "headline": "New year’s resolutions for miners navigating geopolitical risk in 2027",
-      "summary": "From a coming wave of arbitration claims to the pitfalls of sovereign backing and mounting exposure to illegal mining, Timothy Foden, partner and co-head of international arbitration group at Boies Schiller Flexner LLP…",
-      "category": "politics",
+      "headline": "Opinion: Mining needs curiosity, not converts",
+      "summary": "I’ve always found it fascinating that a diamond can become a declaration of love, gold a symbol of permanence and marble an expression of architectural... The post Opinion: Mining needs curiosity, not converts appeared…",
+      "category": "supply",
       "minerals": [],
-      "source": "MINING.com",
-      "date": "2026-12-31",
-      "link": "https://www.mining.com/new-years-resolutions-for-miners-navigating-geopolitical-risk-in-2027/"
+      "source": "The Northern Miner",
+      "date": "2027-01-01",
+      "link": "https://www.northernminer.com/op-ed/opinion-mining-needs-curiosity-not-converts/1003903974/"
     },
     {
-      "headline": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
+      "headline": "London Symposium video: Durrett sees $8,000 gold",
+      "summary": "Gold could reach $8,000 per oz. and silver $200 per oz. as mounting government debt and the fragility of the U.S. bond market drive investors... The post London Symposium video: Durrett sees $8,000 gold appeared first…",
+      "category": "supply",
+      "minerals": [
+        "Silver"
+      ],
+      "source": "The Northern Miner",
+      "date": "2027-01-01",
+      "link": "https://www.northernminer.com/news/london-symposium-video-durrett-sees-8000-gold/1003903966/"
+    },
+    {
+      "headline": "How the top 20 miners fared in 2026",
+      "summary": "The world’s 50 most valuable miners have shed $827 billion (C$1.19 trillion) in market value since peaking at a record $2.75 trillion on Feb. 27,... The post How the top 20 miners fared in 2026 appeared first on The…",
+      "category": "supply",
+      "minerals": [],
+      "source": "The Northern Miner",
+      "date": "2027-01-01",
+      "link": "https://www.northernminer.com/news/how-the-top-20-miners-fared-in-2026/1003903978/"
+    },
+    {
+      "headline": "RocketDNA signs autonomous drone-in-a-box pact with BHP Mitsubishi Alliance",
+      "summary": "RocketDNA Ltd has signed a three-year framework agreement with BHP Mitsubishi Alliance Coal Operations Pty Ltd (BMA) under which BMA may order the company’s autonomous drone-in-a-box hardware, managed remote…",
+      "category": "supply",
+      "minerals": [],
+      "source": "International Mining",
+      "date": "2027-01-01",
+      "link": "https://im-mining.com/2027/01/01/rocketdna-signs-autonomous-drone-in-a-box-pact-with-bhp-mitsubishi-alliance/"
+    },
+    {
+      "headline": "ACG granted permit for Nussir copper mine portal & underground access tunnels",
+      "summary": "On December 2, ACG Metals Ltd announced the completion of the acquisition by its wholly-owned subsidiary, ACG Holdco 3 Limited, of 100% of Blue Moon Norway AS from Blue Moon Metals Inc in return for US$220 million in…",
+      "category": "funding",
+      "minerals": [
+        "Copper"
+      ],
+      "source": "International Mining",
+      "date": "2026-12-31",
+      "link": "https://im-mining.com/2026/12/31/acg-granted-permit-for-nussir-copper-mine-portal-underground-access-tunnels/"
+    },
+    {
+      "headline": "Copper soars in New York as Trump imposes tariff on refined metal",
+      "summary": "Copper soared in New York and London on Thursday after President Donald Trump imposed a 15% tariff on U.S. imports of refined metal, ending a... The post Copper soars in New York as Trump imposes tariff on refined…",
+      "category": "economic",
+      "minerals": [
+        "Copper"
+      ],
+      "source": "The Northern Miner",
+      "date": "2026-12-31",
+      "link": "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/"
+    },
+    {
+      "headline": "Copper price soars in New York as Trump imposes tariff on refined metal",
       "summary": "Copper soared in New York and London on Thursday after President Donald Trump imposed a 15% tariff on US imports of refined metal, ending a year and a half of guesswork with barely a day’s notice. Comex copper for…",
       "category": "economic",
       "minerals": [
@@ -22,44 +73,13 @@
       "link": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/"
     },
     {
-      "headline": "Anglo pledges $100M in Chile copper spill relief",
-      "summary": "Anglo American (LSE: AAL) has committed $100 million (C$144 million) in emergency aid after a series of spills from its Los Bronces copper mine in... The post Anglo pledges $100M in Chile copper spill relief appeared…",
-      "category": "supply",
-      "minerals": [
-        "Copper"
-      ],
-      "source": "The Northern Miner",
-      "date": "2026-12-30",
-      "link": "https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/"
-    },
-    {
-      "headline": "Podcast: Execution, fearlessness paramount for gold mining companies",
-      "summary": "This week’s episode features the executive closing panel, “Gold: Where to Now?”, from The Northern Miner’s International Metals Symposium in London on Nov. 30. Panelists... The post Podcast: Execution, fearlessness…",
-      "category": "supply",
+      "headline": "New year’s resolutions for miners navigating geopolitical risk in 2027",
+      "summary": "From a coming wave of arbitration claims to the pitfalls of sovereign backing and mounting exposure to illegal mining, Timothy Foden, partner and co-head of international arbitration group at Boies Schiller Flexner LLP…",
+      "category": "politics",
       "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-30",
-      "link": "https://www.northernminer.com/news/podcast-execution-fearlessness-paramount-for-gold-mining-companies/1003903928/"
-    },
-    {
-      "headline": "Op-Ed: Reko Diq exposes the limits of mineral wealth",
-      "summary": "Reko Diq has yet to ship its first commercial tonne of copper, but it already illustrates one of the mining industry’s greatest challenges: turning growing demand for metals into operating mines. On Dec. 5, Barrick…",
-      "category": "supply",
-      "minerals": [
-        "Copper"
-      ],
       "source": "MINING.com",
-      "date": "2026-12-30",
-      "link": "https://www.mining.com/op-ed-reko-diq-exposes-the-limits-of-mineral-wealth/"
-    },
-    {
-      "headline": "EDM jumps 80% after Nova Scotia zinc mine permit",
-      "summary": "EDM Resources (TSXV: EDM; US-OTC: EDMFF) shares have surged 80% in two trading sessions after the company received its final federal permit to restart the... The post EDM jumps 80% after Nova Scotia zinc mine permit…",
-      "category": "supply",
-      "minerals": [],
-      "source": "The Northern Miner",
-      "date": "2026-12-30",
-      "link": "https://www.northernminer.com/news/edm-jumps-80-after-nova-scotia-zinc-mine-permit/1003903933/"
+      "date": "2026-12-31",
+      "link": "https://www.mining.com/new-years-resolutions-for-miners-navigating-geopolitical-risk-in-2027/"
     },
     {
       "headline": "Gold prices to average $4,200 in 2027, ease by 2030: report",

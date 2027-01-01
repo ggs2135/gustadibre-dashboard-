@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T15:01:50.501Z",
+  "generatedAt": "2027-01-01T15:32:59.874Z",
   "shows": [
     {
       "name": "Café da Manhã",
       "showUrl": "https://open.spotify.com/show/6WRTzGhq3uFxMrxHrHh1lo",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8affeea777c80999404102c3be",
       "latestEpisode": {
         "title": "IA: consolidação, regulação, disputas e apocalipse",
         "date": "2026-12-31",
@@ -15,7 +15,7 @@
     {
       "name": "Posse de Bola",
       "showUrl": "https://open.spotify.com/show/5P157mPqe1KiFcrNX56YBz",
-      "coverArt": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
+      "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5659e718300ddc0acb4cd8dd",
       "latestEpisode": {
         "title": "#733: Qual foi o maior pecado do futebol em 2026? O que esperar de 2027?",
         "date": "2026-12-25",
@@ -28,9 +28,9 @@
       "showUrl": "https://open.spotify.com/show/59176gU8vcFho6Sc1dm3Lu",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a2f3e2e66fb7b5b2fc66ea9e6",
       "latestEpisode": {
-        "title": "Investors Hunt for Clues About 2027’s Rate Hikes",
-        "date": "2026-12-30",
-        "url": "https://open.spotify.com/episode/0DmqJaqrHLmkGIk8Ywzqvx",
+        "title": "Is Trump About to Dial Up the Iran War?",
+        "date": "2026-12-31",
+        "url": "https://open.spotify.com/episode/233Z2cfUSoWUn7sWlVxTPO",
         "isNew": true
       }
     },
@@ -39,9 +39,9 @@
       "showUrl": "https://open.spotify.com/show/7dSHR4UqvZjX3I9mZ4rBlu",
       "coverArt": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af46957f9ffdf22624d5fc284",
       "latestEpisode": {
-        "title": "[Bonus] From Poop to Power",
-        "date": "2026-12-31",
-        "url": "https://open.spotify.com/episode/4NDYRz8xr4LVyqEoHrIJ7H",
+        "title": "Want a Chain Reaction enamel pin? Take our year-end survey!",
+        "date": "2027-01-01",
+        "url": "https://open.spotify.com/episode/3FkORyih1wTci1lnlNWvpZ",
         "isNew": true
       }
     },
