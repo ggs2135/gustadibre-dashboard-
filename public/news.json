@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2027-01-01T15:32:59.046Z",
+  "generatedAt": "2027-01-02T14:14:16.776Z",
   "items": [
+    {
+      "headline": "LiuGong unveils 8600TE 60 t class permanent magnet hybrid wheel loader",
+      "summary": "On December 31, 2026, a launch ceremony was held in Liuzhou for what LiuGong describes as the world’s largest hybrid permanent magnet technology mining loader – the LiuGong 8600TE. This 60 t class flagship machine,…",
+      "category": "supply",
+      "minerals": [],
+      "source": "International Mining",
+      "date": "2027-01-02",
+      "link": "https://im-mining.com/2027/01/02/liugong-unveils-8600te-60-t-class-permanent-magnet-hybrid-wheel-loader/"
+    },
     {
       "headline": "Opinion: Mining needs curiosity, not converts",
       "summary": "I’ve always found it fascinating that a diamond can become a declaration of love, gold a symbol of permanence and marble an expression of architectural... The post Opinion: Mining needs curiosity, not converts appeared…",
@@ -22,22 +31,13 @@
       "link": "https://www.northernminer.com/news/london-symposium-video-durrett-sees-8000-gold/1003903966/"
     },
     {
-      "headline": "How the top 20 miners fared in 2026",
-      "summary": "The world’s 50 most valuable miners have shed $827 billion (C$1.19 trillion) in market value since peaking at a record $2.75 trillion on Feb. 27,... The post How the top 20 miners fared in 2026 appeared first on The…",
+      "headline": "How the top 50 miners fared in 2026",
+      "summary": "The world’s 50 most valuable miners have shed $827 billion (C$1.19 trillion) in market value since peaking at a record $2.75 trillion on Feb. 27,... The post How the top 50 miners fared in 2026 appeared first on The…",
       "category": "supply",
       "minerals": [],
       "source": "The Northern Miner",
       "date": "2027-01-01",
       "link": "https://www.northernminer.com/news/how-the-top-20-miners-fared-in-2026/1003903978/"
-    },
-    {
-      "headline": "RocketDNA signs autonomous drone-in-a-box pact with BHP Mitsubishi Alliance",
-      "summary": "RocketDNA Ltd has signed a three-year framework agreement with BHP Mitsubishi Alliance Coal Operations Pty Ltd (BMA) under which BMA may order the company’s autonomous drone-in-a-box hardware, managed remote…",
-      "category": "supply",
-      "minerals": [],
-      "source": "International Mining",
-      "date": "2027-01-01",
-      "link": "https://im-mining.com/2027/01/01/rocketdna-signs-autonomous-drone-in-a-box-pact-with-bhp-mitsubishi-alliance/"
     },
     {
       "headline": "ACG granted permit for Nussir copper mine portal & underground access tunnels",
@@ -80,15 +80,6 @@
       "source": "MINING.com",
       "date": "2026-12-31",
       "link": "https://www.mining.com/new-years-resolutions-for-miners-navigating-geopolitical-risk-in-2027/"
-    },
-    {
-      "headline": "Gold prices to average $4,200 in 2027, ease by 2030: report",
-      "summary": "Gold prices are forecast to average $4,200 an ounce in 2027, down 4.5% from the estimated 2026 average, as geopolitical risks and likelihood of another Federal Reserve raise remain high for next year, according to BMI,…",
-      "category": "politics",
-      "minerals": [],
-      "source": "MINING.com",
-      "date": "2026-12-30",
-      "link": "https://www.mining.com/gold-prices-to-average-4200-in-2027-easing-by-2030-report/"
     }
   ]
 }
